@@ -8528,6 +8528,7 @@ export const categories = [
           "Buy 600 ML Sharp Container manufactured by Sangam Plastic Industries. Made from high-quality random polypropylene for safe disposal of used needles, syringes and medical sharps.",
 
         model: "PWSC0.600",
+         price:"45",
 
         excerpt:
           "The 600 ML Sharp Container is designed for safe disposal of used needles, syringes, lancets and other medical sharps. Manufactured using high-quality random polypropylene for reliable puncture resistance and healthcare waste management.",
@@ -8634,6 +8635,7 @@ export const categories = [
           "Buy 800 ML Sharp Container manufactured by Sangam Plastic Industries. Made from high-quality random polypropylene for safe disposal of used needles, syringes, lancets and medical sharps.",
 
         model: "PWSC0.800",
+         price:"55",
 
         excerpt:
           "The 800 ML Sharp Container is designed for safe disposal of used needles, lancets, syringes and other medical sharps. Manufactured using high-quality random polypropylene, it offers puncture resistance and reliable biomedical waste management.",
@@ -8740,6 +8742,7 @@ export const categories = [
           "Buy 1L Sharp Container manufactured by Sangam Plastic Industries. Made from durable PPCP material for safe disposal of needles, syringes, lancets and other biomedical sharps.",
 
         model: "PWSC1",
+         price:"62",
 
         excerpt:
           "The 1L Sharp Container is designed for safe and hygienic disposal of medical sharps, including used needles, syringes and lancets. Manufactured using durable PPCP material, it provides reliable puncture resistance for biomedical waste management.",
@@ -8850,6 +8853,8 @@ export const categories = [
 
         model: "PWSC1.5",
 
+        price:"75",
+
         excerpt:
           "The 1.5L Sharp Container is designed for safe and hygienic disposal of used needles, syringes, lancets and other medical sharps. Manufactured using high-quality random polypropylene, it offers puncture resistance and reliable biomedical waste management.",
 
@@ -8959,6 +8964,7 @@ export const categories = [
           "Buy 3.5L Sharp Container manufactured by Sangam Plastic Industries. Durable transparent plastic container designed for safe disposal of used needles, syringes and other medical sharps.",
 
         model: "PWSC3.5",
+        price:"110",
 
         excerpt:
           "The 3.5L Sharp Container is designed for safe and hygienic collection and disposal of medical sharps such as used needles and syringes. Its durable transparent plastic construction allows easy monitoring of sharps levels while supporting reliable biomedical waste management.",
@@ -9069,6 +9075,7 @@ export const categories = [
           "Buy Puncture-Proof Box Container manufactured by Sangam Plastic Industries Pvt. Ltd. for ARVS. Durable plastic sharps disposal container designed for safe biomedical waste management in hospitals and healthcare facilities.",
 
         model: "PWSC5",
+        price:"110",
 
         excerpt:
           "The Puncture-Proof Box Container is designed for safe collection and disposal of used needles, syringes and other biomedical sharps. Manufactured using durable puncture-resistant plastic, it supports hygienic waste handling and safe biomedical waste management.",
@@ -9180,6 +9187,7 @@ export const categories = [
           "Buy 6L Waste Sharp Container manufactured by Sangam Plastic Industries. Durable transparent plastic container designed for safe disposal of used needles, syringes and other biomedical sharps.",
 
         model: "PWSC6",
+        price:"150",
 
         excerpt:
           "The 6L Waste Sharp Container is designed for safe collection and disposal of used needles, syringes and other medical sharps. Manufactured using durable puncture-resistant plastic, its transparent design allows easy monitoring of sharps levels in healthcare facilities.",
@@ -9293,6 +9301,7 @@ export const categories = [
           "Buy 10 L Plastic Biohazard Sharp Container manufactured by Sangam Plastic Industries. Durable blue plastic container with biohazard marking for safe disposal of needles, syringes, blades and other medical sharps.",
 
         model: "PWSC10",
+        price:"225",
 
         excerpt:
           "The Plastic Biohazard Sharp Container 10 L is designed for safe collection and disposal of used needles, syringes, lancets, blades and other medical sharps. Its durable plastic construction, blue color and biohazard marking support hygienic biomedical waste management.",
@@ -9408,6 +9417,8 @@ export const categories = [
 
         model: "PWSC12",
 
+        price:"275",
+
         excerpt:
           "The Plastic 12L Sharp Container is designed for safe collection and disposal of used needles, syringes, lancets and other medical sharps. Manufactured using durable plastic, its reusable construction makes it suitable for hospitals, laboratories and high-volume healthcare waste management applications.",
 
@@ -9519,6 +9530,7 @@ export const categories = [
           "Buy 26L Random Polypropylene Sharp Container manufactured by Sangam Plastic Industries. Durable puncture-resistant plastic container designed for safe disposal of needles, syringes and other biomedical sharps.",
 
         model: "PWSC26",
+        price:"910",
 
         excerpt:
           "The 26L Disposable Random Polypropylene Sharp Container is designed for safe collection and disposal of used needles, syringes, lancets and other medical sharps. Manufactured using high-quality random polypropylene, it offers durability and puncture resistance for high-volume biomedical waste management.",

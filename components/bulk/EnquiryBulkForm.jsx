@@ -240,6 +240,7 @@ export default function EnquiryBulkForm({ isOpen, onClose }) {
                 <option value="Outdoor Dustbin">Outdoor Dustbin</option>
 
                 <option value="Plastic Dustbin">Plastic Dustbin</option>
+                <option value="Sharp Container">Sharp Container</option>
               </select>
             </div>
           </div>

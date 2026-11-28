@@ -353,6 +353,7 @@ Contact: ${phone}`;
                 <option value="Plastic Waste Bin">
                   Plastic Waste Bin
                 </option>
+                <option value="Sharp Container">Sharp Container</option>
               </select>
             </div>
 

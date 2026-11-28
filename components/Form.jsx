@@ -321,6 +321,7 @@ Contact: ${phone}`;
                 "Garbage Dustbin",
                 "Outdoor Dustbin",
                 "Plastic Dustbin",
+                "Sharp Container"
               ].map((item) => (
                 <option key={item} value={item}>
                   {item}

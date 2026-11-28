@@ -200,6 +200,7 @@ Contact: ${phone}`;
                 <option value="Plastic Dustbin">
                   Plastic Dustbin
                 </option>
+                <option value="Sharp Container">Sharp Container</option>
               </select>
             </div>
             <div className="flex flex-col md:flex-row gap-4">

@@ -231,6 +231,7 @@ export default function BulkEnquiry() {
                   <option value="Outdoor Dustbin">Outdoor Dustbin</option>
 
                   <option value="Plastic Dustbin">Plastic Dustbin</option>
+                  <option value="Sharp Container">Sharp Container</option>
                 </select>
               </div>
             </div>

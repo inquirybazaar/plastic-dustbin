@@ -10119,7 +10119,7 @@ export const categories = [
 
     products: [
 
-        {
+      {
         id: "50l-bio-pedal-bin",
         name: "50L Bio Pedal Bin",
 
@@ -10662,10 +10662,10 @@ export const categories = [
       },
 
 
-     
 
 
- {
+
+      {
         id: "10l-15l-20l-bio-waste-bin",
         name: "10L, 15L & 20L Bio Waste Bin",
 
@@ -10676,7 +10676,7 @@ export const categories = [
           "Explore 10L, 15L and 20L Bio Waste Bins from Sangam Plastic Industries Pvt. Ltd. Designed with pedal-operated lids for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
 
         model: "PW10P / PW15P / PW20P",
-        price: 0,
+
 
         color: ["red", "yellow", "blue", "green", "black"],
 
@@ -10854,7 +10854,7 @@ export const categories = [
           "Explore 32L, 40L and 50L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed with foot-operated mechanisms for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
 
         model: "PW32P / PW40P / PW50P",
-        price: 0,
+
 
         color: [
           "red",
@@ -11040,7 +11040,7 @@ export const categories = [
           "Explore 65L and 90L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed with foot-operated mechanisms for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
 
         model: "PW65P / PW90P",
-        price: 0,
+
 
         color: [
           "red",
@@ -11221,7 +11221,7 @@ export const categories = [
           "Explore 80L, 120L and 240L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed for organised biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
 
         model: "PW80CP / PW120CP / Generic",
-        price: 0,
+
 
         color: ["red", "yellow", "blue", "green", "black"],
 
@@ -11657,13 +11657,13 @@ export const categories = [
       },
 
 
-    
 
 
 
-     
 
-       {
+
+
+      {
         id: "660-lit-bio-waste-bin",
         name: "660 Lit Bio Waste Bin",
 
@@ -11945,7 +11945,7 @@ export const categories = [
         metaDescription:
           "Buy Customized Bio Medical Dustbins from Sangam Plastic Industries Pvt. Ltd. Customizable plastic bins for hospitals, clinics, laboratories and healthcare facilities.",
         model: "Customized",
-        price: 0,
+
         color: ["Red", "Yellow", "Blue", "Green", "Black"],
         excerpt:
           "Customized Bio Medical Dustbins designed for hospitals, clinics, laboratories and healthcare facilities, with flexible options for capacity, colour and product specifications.",

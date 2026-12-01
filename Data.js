@@ -10119,561 +10119,7 @@ export const categories = [
 
     products: [
 
-      {
-        id: "660-lit-bio-waste-bin",
-        name: "660 Lit Bio Waste Bin",
-
-        metaTitle:
-          "660 Lit Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
-
-        metaDescription:
-          "Buy 660 Lit Bio Waste Bin from Sangam Plastic Industries Pvt. Ltd. A durable, high-capacity four-wheel biomedical waste bin designed for hygienic waste collection and transportation in hospitals, healthcare facilities and institutions.",
-
-        model: "PW660",
-
-        color: ["Red", "Yellow", "Blue", "Black", "Green"],
-
-        price: 24000,
-
-        excerpt:
-          "The 660 Lit Bio Waste Bin is a heavy-duty, high-capacity waste management solution designed for biomedical waste collection in hospitals, healthcare facilities, laboratories and institutions. Its durable plastic construction and four-wheel design support convenient movement and organised waste handling.",
-
-        description: [
-          {
-            type: "h2",
-            text: "660 Lit Bio Waste Bin – High-Capacity Biomedical Waste Management Solution",
-          },
-          {
-            type: "p",
-            text: "The 660 Lit Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare facilities, diagnostic laboratories and medical institutions. With its large 660-litre capacity, it provides an efficient solution for facilities generating substantial volumes of biomedical waste.",
-          },
-          {
-            type: "p",
-            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this heavy-duty bio waste bin features durable plastic construction and a four-wheel mobility system for convenient movement. Its spacious design supports efficient waste handling and helps healthcare facilities maintain organised waste management practices.",
-          },
-          {
-            type: "p",
-            text: "Available in multiple colour options, the 660 Lit Bio Waste Bin supports colour-coded biomedical waste segregation practices. Its robust construction makes it suitable for demanding healthcare, institutional and commercial environments.",
-          },
-
-          {
-            type: "h2",
-            text: "Product Overview",
-          },
-          {
-            type: "ul",
-            items: [
-              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
-              "Large 660-litre capacity for high-volume biomedical waste collection.",
-              "Designed for hospitals, healthcare facilities and medical institutions.",
-              "Durable plastic construction for regular waste management operations.",
-              "Four-wheel design for convenient movement and transportation.",
-              "Available in Red, Yellow, Blue, Black and Green colours.",
-              "Suitable for organised biomedical waste collection and handling.",
-              "Designed for institutional and large-scale waste management requirements.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Key Features",
-          },
-          {
-            type: "ul",
-            items: [
-              "660-litre high-capacity design for bulk biomedical waste collection.",
-              "Heavy-duty plastic body for durability and long-term use.",
-              "Four-wheel mobility system for smooth movement.",
-              "Convenient handling for healthcare and institutional environments.",
-              "Multiple colour options to support waste segregation requirements.",
-              "Spacious interior for large-volume waste collection.",
-              "Suitable for regular waste handling and transportation operations.",
-              "Designed for hospitals and high-volume healthcare facilities.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Applications",
-          },
-          {
-            type: "ul",
-            items: [
-              "Multi-speciality hospitals and healthcare facilities.",
-              "Medical colleges and healthcare institutions.",
-              "Diagnostic and pathology laboratories.",
-              "Clinics and nursing homes.",
-              "Healthcare waste collection and storage areas.",
-              "Biomedical waste management facilities.",
-              "Large institutional and commercial healthcare establishments.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Why Choose Sangam Plastic Industries?",
-          },
-          {
-            type: "ul",
-            items: [
-              "Experienced manufacturer of plastic waste management products.",
-              "Manufacturing expertise in biomedical waste collection solutions.",
-              "Durable plastic products designed for institutional requirements.",
-              "High-capacity solutions for hospitals and healthcare facilities.",
-              "Multiple product options for organised biomedical waste management.",
-              "Bulk manufacturing and supply capabilities.",
-              "Commitment to product quality and customer satisfaction.",
-            ],
-          },
-        ],
-
-        specs: [
-          { label: "Product Name", value: "660 Lit Bio Waste Bin" },
-          { label: "Material", value: "Plastic" },
-          {
-            label: "Usage/Application",
-            value: "Hospital, Healthcare Facilities, Medical Institutions",
-          },
-          { label: "Brand", value: "PolyWell" },
-          { label: "Capacity", value: "660 Litres" },
-          { label: "Height", value: "123 cm" },
-          { label: "Mobility", value: "Four Wheel" },
-          { label: "Spare Part", value: "Wheel" },
-          { label: "Availability", value: "In Stock" },
-        ],
-
-        image: [
-          {
-            src: "/product/1100L Pedal Garbage Bins/1.webp",
-            alt: "660 Lit Bio Waste Bin Front View",
-          },
-          {
-            src: "/product/660L Bio Bins/2.webp",
-            alt: "660 Lit Bio Waste Bin Side View",
-          },
-        ],
-      },
-
-
-      {
-        id: "1100l-lit-bio-waste-bin",
-        name: "1100L Lit Bio Waste Bin",
-
-        metaTitle:
-          "1100L Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
-
-        metaDescription:
-          "Buy 1100L Bio Waste Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Heavy-duty polypropylene biomedical waste bin with wheels and lid, designed for hospitals, healthcare facilities and large-scale waste management.",
-
-        model: "PW1100",
-        price: 30000,
-
-        color: ["Red", "Yellow", "Blue", "Black", "Green"],
-
-        excerpt:
-          "The 1100L Bio Waste Bin is a heavy-duty, high-capacity biomedical waste management solution designed for hospitals, healthcare facilities, medical institutions and large-scale waste collection environments. Manufactured using durable polypropylene (PP), it features a wheeled design for convenient movement and efficient waste handling.",
-
-        description: [
-          {
-            type: "h2",
-            text: "1100L Bio Waste Bin – Heavy-Duty Biomedical Waste Management Solution",
-          },
-          {
-            type: "p",
-            text: "The 1100L Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare facilities, medical institutions and large healthcare establishments. Its large 1100-litre capacity makes it suitable for facilities that generate substantial volumes of biomedical waste and require efficient waste handling solutions.",
-          },
-          {
-            type: "p",
-            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio waste bin is made using durable polypropylene (PP) material for strength and long-term performance. Its wheeled construction and integrated lid support convenient waste handling, movement and storage in demanding healthcare environments.",
-          },
-          {
-            type: "p",
-            text: "The four-wheel mobility system allows easy transportation, while the large-capacity body supports organised biomedical waste collection. Available in multiple colour options, the 1100L Bio Waste Bin can be selected according to applicable biomedical waste segregation requirements.",
-          },
-
-          {
-            type: "h2",
-            text: "Product Overview",
-          },
-          {
-            type: "ul",
-            items: [
-              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
-              "Large 1100-litre capacity for high-volume biomedical waste collection.",
-              "Manufactured using durable polypropylene (PP) material.",
-              "Designed for hospitals, healthcare facilities and medical institutions.",
-              "Wheeled construction for convenient movement and transportation.",
-              "Integrated lid for covered waste storage.",
-              "Suitable for organised biomedical waste collection and handling.",
-              "Designed for institutional and large-scale healthcare waste management requirements.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Key Features",
-          },
-          {
-            type: "ul",
-            items: [
-              "1100L high-capacity design for bulk biomedical waste collection.",
-              "High-quality polypropylene construction for durability.",
-              "Four-wheel mobility system for convenient transportation.",
-              "Integrated lid for covered waste storage.",
-              "Heavy-duty structure for demanding institutional applications.",
-              "Large storage capacity for healthcare waste management.",
-              "Multiple colour options for waste segregation requirements.",
-              "Designed for regular waste collection and handling operations.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Applications",
-          },
-          {
-            type: "ul",
-            items: [
-              "Multi-speciality hospitals and healthcare facilities.",
-              "Medical colleges and healthcare institutions.",
-              "Diagnostic and pathology laboratories.",
-              "Clinics and nursing homes.",
-              "Large healthcare campuses and medical centres.",
-              "Biomedical waste collection and storage areas.",
-              "Institutional healthcare waste management facilities.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Why Choose Sangam Plastic Industries?",
-          },
-          {
-            type: "ul",
-            items: [
-              "Experienced manufacturer of plastic waste management products.",
-              "Specialised solutions for biomedical waste collection requirements.",
-              "Durable polypropylene products for institutional applications.",
-              "High-capacity bio waste bins for hospitals and healthcare facilities.",
-              "Multiple product options for organised waste management.",
-              "Bulk manufacturing and supply capabilities.",
-              "Focus on product quality, durability and customer satisfaction.",
-            ],
-          },
-        ],
-
-        specs: [
-          { label: "Product Name", value: "1100L Lit Bio Waste Bin" },
-          { label: "Material", value: "Polypropylene (PP)" },
-          { label: "Capacity", value: "1100 Litres" },
-          { label: "Color", value: "Green" },
-          { label: "Brand", value: "PolyWell" },
-          { label: "Dimension", value: "136 x 106 x 137 cm" },
-          { label: "Model No.", value: "PW1100" },
-          { label: "Lid", value: "Yes" },
-          { label: "Wheels", value: "Yes" },
-          { label: "Availability", value: "In Stock" },
-        ],
-
-        image: [
-          {
-            src: "/product/1100L PP Wheeled Bio Bin/3.webp",
-            alt: "1100L Bio Waste Bin Front View",
-          },
-          {
-            src: "/product/1100L PP Wheeled Bio Bin/2.webp",
-            alt: "1100L Bio Waste Bin Side View",
-          },
-          {
-            src: "/product/1100L PP Wheeled Bio Bin/1.webp",
-            alt: "1100L Bio Waste Bin Wheels",
-          },
-        ],
-      },
-
-
-
-
-
-      {
-        id: "240l-wheeled-bio-waste-bin",
-        name: "240L Wheeled Bio Waste Bin",
-
-        metaTitle:
-          "240L Wheeled Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
-
-        metaDescription:
-          "Buy 240L Wheeled Bio Waste Bin from Sangam Plastic Industries Pvt. Ltd. Durable plastic biomedical waste bin with wheels, designed for hygienic waste collection and transportation in hospitals, clinics, laboratories and healthcare facilities.",
-
-        model: "Generic",
-        price: 4500,
-
-        color: ["Red", "Black", "Blue", "Yellow"],
-
-        excerpt:
-          "The 240L Wheeled Bio Waste Bin is designed for organised biomedical waste collection and transportation in hospitals, clinics, laboratories and healthcare facilities. Its durable plastic construction and wheeled design provide convenient mobility and efficient waste handling.",
-
-        description: [
-          {
-            type: "h2",
-            text: "240L Wheeled Bio Waste Bin – Efficient Biomedical Waste Management Solution",
-          },
-          {
-            type: "p",
-            text: "The 240L Wheeled Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare centres, clinics and medical institutions. Its 240-litre capacity makes it suitable for healthcare facilities requiring an efficient solution for regular biomedical waste collection and handling.",
-          },
-          {
-            type: "p",
-            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this wheeled bio waste bin features durable plastic construction for regular use in demanding healthcare environments. Its practical design and mobility system support convenient movement between waste collection points and designated storage areas.",
-          },
-          {
-            type: "p",
-            text: "Available in Red, Black, Blue and Yellow colour options, the 240L Wheeled Bio Waste Bin offers flexibility for healthcare waste management requirements. Its spacious body and wheeled structure make it suitable for hospitals, diagnostic laboratories, nursing homes and other healthcare establishments.",
-          },
-
-          {
-            type: "h2",
-            text: "Product Overview",
-          },
-          {
-            type: "ul",
-            items: [
-              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
-              "240-litre capacity for regular biomedical waste collection.",
-              "Durable plastic construction for healthcare applications.",
-              "Wheeled design for convenient movement and transportation.",
-              "Designed for hospitals, clinics and medical institutions.",
-              "Available in Red, Black, Blue and Yellow colour options.",
-              "Suitable for organised biomedical waste collection and handling.",
-              "Practical solution for healthcare and institutional waste management.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Key Features",
-          },
-          {
-            type: "ul",
-            items: [
-              "240L capacity for efficient biomedical waste collection.",
-              "Durable plastic body for regular waste management operations.",
-              "Wheeled construction for easy movement between collection areas.",
-              "Convenient handling in hospitals and healthcare facilities.",
-              "Multiple colour options for waste segregation requirements.",
-              "Spacious design for organised waste storage.",
-              "Suitable for healthcare and institutional applications.",
-              "Designed for convenient cleaning and routine maintenance.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Applications",
-          },
-          {
-            type: "ul",
-            items: [
-              "Hospitals and multi-speciality healthcare facilities.",
-              "Clinics and outpatient departments (OPDs).",
-              "Diagnostic and pathology laboratories.",
-              "Nursing homes and medical centres.",
-              "Operation theatres and patient care areas.",
-              "Medical colleges and healthcare institutions.",
-              "Biomedical waste collection and storage areas.",
-              "Healthcare facilities requiring wheeled waste collection solutions.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Why Choose Sangam Plastic Industries?",
-          },
-          {
-            type: "ul",
-            items: [
-              "Experienced manufacturer of plastic waste management products.",
-              "Specialised solutions for biomedical waste collection requirements.",
-              "Durable plastic products designed for institutional applications.",
-              "Practical wheeled bins for convenient healthcare waste handling.",
-              "Multiple product options for organised waste management.",
-              "Bulk manufacturing and supply capabilities.",
-              "Focus on product quality, durability and customer satisfaction.",
-            ],
-          },
-        ],
-
-        specs: [
-          { label: "Product Name", value: "240L Wheeled Bio Waste Bin" },
-          { label: "Material", value: "Plastic" },
-          { label: "Capacity", value: "240 Litres" },
-          { label: "Structure", value: "Wheeled" },
-          { label: "Brand", value: "PolyWell" },
-          { label: "Color", value: "Red, Black, Blue, Yellow" },
-          { label: "Usage/Application", value: "Hospital and Healthcare Facilities" },
-          { label: "Availability", value: "In Stock" },
-        ],
-
-        image: [
-          {
-            src: "/product/240L Hospitals Wheeled Bins/2.webp",
-            alt: "240L Wheeled Bio Waste Bin Front View",
-          },
-          {
-            src: "/product/240L Hospitals Wheeled Bins/1.webp",
-            alt: "240L Wheeled Bio Waste Bin Side View",
-          },
-          {
-            src: "/product/240L Hospitals Wheeled Bins/3.webp",
-            alt: "240L Wheeled Bio Waste Bin Wheels",
-          },
-          {
-            src: "/product/240L Hospitals Wheeled Bins/4.webp",
-            alt: "240L Wheeled Bio Waste Bin Hospital Use",
-          },
-        ],
-      },
-
-
-
-
-
-      {
-        id: "240l-pp-foot-wheeled-bio-waste-bin",
-        name: "240L PP Foot Wheeled Bio Waste Bin",
-
-        metaTitle:
-          "240L PP Foot Wheeled Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
-
-        metaDescription:
-          "Buy 240L PP Foot Wheeled Bio Waste Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Durable polypropylene biomedical waste bin with foot-operated mechanism, wheels and lid for hygienic waste collection in hospitals and healthcare facilities.",
-
-        model: "PW240FP",
-        color: ["Yellow", "Blue"],
-        price: 4500,
-
-        excerpt:
-          "The 240L PP Foot Wheeled Bio Waste Bin is designed for hygienic biomedical waste collection and handling in hospitals, clinics and healthcare facilities. Manufactured using durable polypropylene (PP), it features a foot-operated mechanism, wheels and a lid for convenient hands-free waste disposal.",
-
-        description: [
-          {
-            type: "h2",
-            text: "240L PP Foot Wheeled Bio Waste Bin – Hygienic Biomedical Waste Management Solution",
-          },
-          {
-            type: "p",
-            text: "The 240L PP Foot Wheeled Bio Waste Bin is designed for the safe and organised collection of biomedical waste in hospitals, healthcare centres, clinics and medical institutions. Its 240-litre capacity makes it suitable for healthcare environments requiring efficient waste collection and handling.",
-          },
-          {
-            type: "p",
-            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio waste bin is made using durable polypropylene (PP) material for strength and long-term performance. The foot-operated mechanism allows hands-free lid operation, helping reduce direct contact during waste disposal and supporting hygienic waste handling practices.",
-          },
-          {
-            type: "p",
-            text: "Equipped with wheels for convenient mobility, the 240L PP Foot Wheeled Bio Waste Bin can be moved easily between designated waste collection areas. Its practical design makes it suitable for hospitals, diagnostic laboratories, nursing homes and other healthcare facilities.",
-          },
-
-          {
-            type: "h2",
-            text: "Product Overview",
-          },
-          {
-            type: "ul",
-            items: [
-              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
-              "240-litre capacity for biomedical waste collection.",
-              "Made from durable polypropylene (PP) material.",
-              "Foot-operated mechanism for hands-free lid operation.",
-              "Wheeled design for convenient movement and transportation.",
-              "Lid-equipped construction for covered waste storage.",
-              "Available in Yellow and Blue colour options.",
-              "Designed for hospitals, clinics and healthcare institutions.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Key Features",
-          },
-          {
-            type: "ul",
-            items: [
-              "240L large-capacity design for healthcare waste collection.",
-              "High-quality polypropylene construction for durability.",
-              "Foot-operated pedal mechanism for hands-free waste disposal.",
-              "Wheeled construction for easy movement between collection areas.",
-              "Integrated lid for covered waste storage.",
-              "Convenient operation for healthcare and institutional environments.",
-              "Available in multiple colour options for waste segregation requirements.",
-              "Designed for regular biomedical waste management operations.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Applications",
-          },
-          {
-            type: "ul",
-            items: [
-              "Hospitals and multi-speciality healthcare facilities.",
-              "Clinics and outpatient departments (OPDs).",
-              "Diagnostic and pathology laboratories.",
-              "Nursing homes and medical centres.",
-              "Operation theatres and patient care areas.",
-              "Medical colleges and healthcare institutions.",
-              "Healthcare waste collection and storage areas.",
-              "Institutional facilities requiring convenient wheeled waste bins.",
-            ],
-          },
-
-          {
-            type: "h2",
-            text: "Why Choose Sangam Plastic Industries?",
-          },
-          {
-            type: "ul",
-            items: [
-              "Experienced manufacturer of plastic waste management products.",
-              "Specialised solutions for biomedical waste collection requirements.",
-              "Durable polypropylene products for healthcare applications.",
-              "Practical foot-operated designs for hygienic waste handling.",
-              "Wheeled waste bins for convenient transportation.",
-              "Multiple product options for institutional waste management.",
-              "Bulk manufacturing and supply capabilities.",
-              "Focus on product quality, durability and customer satisfaction.",
-            ],
-          },
-        ],
-
-        specs: [
-          { label: "Product Name", value: "240L PP Foot Wheeled Bio Waste Bin" },
-          { label: "Capacity", value: "240 Litres" },
-          { label: "Material", value: "Polypropylene (PP)" },
-          { label: "Color", value: "Yellow, Blue" },
-          { label: "Brand", value: "PolyWell" },
-          { label: "Model No.", value: "PW240FP" },
-          { label: "Dimensions", value: "As Per Product Specification" },
-          { label: "Operation", value: "Foot Operated" },
-          { label: "Wheels", value: "Yes" },
-          { label: "Lid", value: "Yes" },
-          { label: "Availability", value: "In Stock" },
-        ],
-
-        image: [
-          {
-            src: "/product/120L PP Pedal Bio Bin/1.webp",
-            alt: "240L PP Foot Wheeled Bio Waste Bin Front View",
-          },
-          {
-            src: "/product/120L PP Pedal Bio Bin/2.webp",
-            alt: "240L PP Foot Wheeled Bio Waste Bin Side View",
-          },
-        ],
-      },
-
-
-      {
+        {
         id: "50l-bio-pedal-bin",
         name: "50L Bio Pedal Bin",
 
@@ -11216,9 +10662,10 @@ export const categories = [
       },
 
 
+     
 
 
-      {
+ {
         id: "10l-15l-20l-bio-waste-bin",
         name: "10L, 15L & 20L Bio Waste Bin",
 
@@ -11927,6 +11374,563 @@ export const categories = [
           {
             src: "/80-120-240.webp",
             alt: "80L, 120L & 240L Bio Pedal Bin Side View",
+          },
+        ],
+      },
+
+
+      {
+        id: "240l-wheeled-bio-waste-bin",
+        name: "240L Wheeled Bio Waste Bin",
+
+        metaTitle:
+          "240L Wheeled Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 240L Wheeled Bio Waste Bin from Sangam Plastic Industries Pvt. Ltd. Durable plastic biomedical waste bin with wheels, designed for hygienic waste collection and transportation in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "Generic",
+        price: 4500,
+
+        color: ["Red", "Black", "Blue", "Yellow"],
+
+        excerpt:
+          "The 240L Wheeled Bio Waste Bin is designed for organised biomedical waste collection and transportation in hospitals, clinics, laboratories and healthcare facilities. Its durable plastic construction and wheeled design provide convenient mobility and efficient waste handling.",
+
+        description: [
+          {
+            type: "h2",
+            text: "240L Wheeled Bio Waste Bin – Efficient Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 240L Wheeled Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare centres, clinics and medical institutions. Its 240-litre capacity makes it suitable for healthcare facilities requiring an efficient solution for regular biomedical waste collection and handling.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this wheeled bio waste bin features durable plastic construction for regular use in demanding healthcare environments. Its practical design and mobility system support convenient movement between waste collection points and designated storage areas.",
+          },
+          {
+            type: "p",
+            text: "Available in Red, Black, Blue and Yellow colour options, the 240L Wheeled Bio Waste Bin offers flexibility for healthcare waste management requirements. Its spacious body and wheeled structure make it suitable for hospitals, diagnostic laboratories, nursing homes and other healthcare establishments.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "240-litre capacity for regular biomedical waste collection.",
+              "Durable plastic construction for healthcare applications.",
+              "Wheeled design for convenient movement and transportation.",
+              "Designed for hospitals, clinics and medical institutions.",
+              "Available in Red, Black, Blue and Yellow colour options.",
+              "Suitable for organised biomedical waste collection and handling.",
+              "Practical solution for healthcare and institutional waste management.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "240L capacity for efficient biomedical waste collection.",
+              "Durable plastic body for regular waste management operations.",
+              "Wheeled construction for easy movement between collection areas.",
+              "Convenient handling in hospitals and healthcare facilities.",
+              "Multiple colour options for waste segregation requirements.",
+              "Spacious design for organised waste storage.",
+              "Suitable for healthcare and institutional applications.",
+              "Designed for convenient cleaning and routine maintenance.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and multi-speciality healthcare facilities.",
+              "Clinics and outpatient departments (OPDs).",
+              "Diagnostic and pathology laboratories.",
+              "Nursing homes and medical centres.",
+              "Operation theatres and patient care areas.",
+              "Medical colleges and healthcare institutions.",
+              "Biomedical waste collection and storage areas.",
+              "Healthcare facilities requiring wheeled waste collection solutions.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for biomedical waste collection requirements.",
+              "Durable plastic products designed for institutional applications.",
+              "Practical wheeled bins for convenient healthcare waste handling.",
+              "Multiple product options for organised waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "240L Wheeled Bio Waste Bin" },
+          { label: "Material", value: "Plastic" },
+          { label: "Capacity", value: "240 Litres" },
+          { label: "Structure", value: "Wheeled" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Color", value: "Red, Black, Blue, Yellow" },
+          { label: "Usage/Application", value: "Hospital and Healthcare Facilities" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/240L Hospitals Wheeled Bins/2.webp",
+            alt: "240L Wheeled Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/240L Hospitals Wheeled Bins/1.webp",
+            alt: "240L Wheeled Bio Waste Bin Side View",
+          },
+          {
+            src: "/product/240L Hospitals Wheeled Bins/3.webp",
+            alt: "240L Wheeled Bio Waste Bin Wheels",
+          },
+          {
+            src: "/product/240L Hospitals Wheeled Bins/4.webp",
+            alt: "240L Wheeled Bio Waste Bin Hospital Use",
+          },
+        ],
+      },
+
+
+
+
+
+      {
+        id: "240l-pp-foot-wheeled-bio-waste-bin",
+        name: "240L PP Foot Wheeled Bio Waste Bin",
+
+        metaTitle:
+          "240L PP Foot Wheeled Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 240L PP Foot Wheeled Bio Waste Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Durable polypropylene biomedical waste bin with foot-operated mechanism, wheels and lid for hygienic waste collection in hospitals and healthcare facilities.",
+
+        model: "PW240FP",
+        color: ["Yellow", "Blue"],
+        price: 4500,
+
+        excerpt:
+          "The 240L PP Foot Wheeled Bio Waste Bin is designed for hygienic biomedical waste collection and handling in hospitals, clinics and healthcare facilities. Manufactured using durable polypropylene (PP), it features a foot-operated mechanism, wheels and a lid for convenient hands-free waste disposal.",
+
+        description: [
+          {
+            type: "h2",
+            text: "240L PP Foot Wheeled Bio Waste Bin – Hygienic Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 240L PP Foot Wheeled Bio Waste Bin is designed for the safe and organised collection of biomedical waste in hospitals, healthcare centres, clinics and medical institutions. Its 240-litre capacity makes it suitable for healthcare environments requiring efficient waste collection and handling.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio waste bin is made using durable polypropylene (PP) material for strength and long-term performance. The foot-operated mechanism allows hands-free lid operation, helping reduce direct contact during waste disposal and supporting hygienic waste handling practices.",
+          },
+          {
+            type: "p",
+            text: "Equipped with wheels for convenient mobility, the 240L PP Foot Wheeled Bio Waste Bin can be moved easily between designated waste collection areas. Its practical design makes it suitable for hospitals, diagnostic laboratories, nursing homes and other healthcare facilities.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "240-litre capacity for biomedical waste collection.",
+              "Made from durable polypropylene (PP) material.",
+              "Foot-operated mechanism for hands-free lid operation.",
+              "Wheeled design for convenient movement and transportation.",
+              "Lid-equipped construction for covered waste storage.",
+              "Available in Yellow and Blue colour options.",
+              "Designed for hospitals, clinics and healthcare institutions.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "240L large-capacity design for healthcare waste collection.",
+              "High-quality polypropylene construction for durability.",
+              "Foot-operated pedal mechanism for hands-free waste disposal.",
+              "Wheeled construction for easy movement between collection areas.",
+              "Integrated lid for covered waste storage.",
+              "Convenient operation for healthcare and institutional environments.",
+              "Available in multiple colour options for waste segregation requirements.",
+              "Designed for regular biomedical waste management operations.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and multi-speciality healthcare facilities.",
+              "Clinics and outpatient departments (OPDs).",
+              "Diagnostic and pathology laboratories.",
+              "Nursing homes and medical centres.",
+              "Operation theatres and patient care areas.",
+              "Medical colleges and healthcare institutions.",
+              "Healthcare waste collection and storage areas.",
+              "Institutional facilities requiring convenient wheeled waste bins.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for biomedical waste collection requirements.",
+              "Durable polypropylene products for healthcare applications.",
+              "Practical foot-operated designs for hygienic waste handling.",
+              "Wheeled waste bins for convenient transportation.",
+              "Multiple product options for institutional waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "240L PP Foot Wheeled Bio Waste Bin" },
+          { label: "Capacity", value: "240 Litres" },
+          { label: "Material", value: "Polypropylene (PP)" },
+          { label: "Color", value: "Yellow, Blue" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Model No.", value: "PW240FP" },
+          { label: "Dimensions", value: "As Per Product Specification" },
+          { label: "Operation", value: "Foot Operated" },
+          { label: "Wheels", value: "Yes" },
+          { label: "Lid", value: "Yes" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/120L PP Pedal Bio Bin/1.webp",
+            alt: "240L PP Foot Wheeled Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/120L PP Pedal Bio Bin/2.webp",
+            alt: "240L PP Foot Wheeled Bio Waste Bin Side View",
+          },
+        ],
+      },
+
+
+    
+
+
+
+     
+
+       {
+        id: "660-lit-bio-waste-bin",
+        name: "660 Lit Bio Waste Bin",
+
+        metaTitle:
+          "660 Lit Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 660 Lit Bio Waste Bin from Sangam Plastic Industries Pvt. Ltd. A durable, high-capacity four-wheel biomedical waste bin designed for hygienic waste collection and transportation in hospitals, healthcare facilities and institutions.",
+
+        model: "PW660",
+
+        color: ["Red", "Yellow", "Blue", "Black", "Green"],
+
+        price: 24000,
+
+        excerpt:
+          "The 660 Lit Bio Waste Bin is a heavy-duty, high-capacity waste management solution designed for biomedical waste collection in hospitals, healthcare facilities, laboratories and institutions. Its durable plastic construction and four-wheel design support convenient movement and organised waste handling.",
+
+        description: [
+          {
+            type: "h2",
+            text: "660 Lit Bio Waste Bin – High-Capacity Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 660 Lit Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare facilities, diagnostic laboratories and medical institutions. With its large 660-litre capacity, it provides an efficient solution for facilities generating substantial volumes of biomedical waste.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this heavy-duty bio waste bin features durable plastic construction and a four-wheel mobility system for convenient movement. Its spacious design supports efficient waste handling and helps healthcare facilities maintain organised waste management practices.",
+          },
+          {
+            type: "p",
+            text: "Available in multiple colour options, the 660 Lit Bio Waste Bin supports colour-coded biomedical waste segregation practices. Its robust construction makes it suitable for demanding healthcare, institutional and commercial environments.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "Large 660-litre capacity for high-volume biomedical waste collection.",
+              "Designed for hospitals, healthcare facilities and medical institutions.",
+              "Durable plastic construction for regular waste management operations.",
+              "Four-wheel design for convenient movement and transportation.",
+              "Available in Red, Yellow, Blue, Black and Green colours.",
+              "Suitable for organised biomedical waste collection and handling.",
+              "Designed for institutional and large-scale waste management requirements.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "660-litre high-capacity design for bulk biomedical waste collection.",
+              "Heavy-duty plastic body for durability and long-term use.",
+              "Four-wheel mobility system for smooth movement.",
+              "Convenient handling for healthcare and institutional environments.",
+              "Multiple colour options to support waste segregation requirements.",
+              "Spacious interior for large-volume waste collection.",
+              "Suitable for regular waste handling and transportation operations.",
+              "Designed for hospitals and high-volume healthcare facilities.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Multi-speciality hospitals and healthcare facilities.",
+              "Medical colleges and healthcare institutions.",
+              "Diagnostic and pathology laboratories.",
+              "Clinics and nursing homes.",
+              "Healthcare waste collection and storage areas.",
+              "Biomedical waste management facilities.",
+              "Large institutional and commercial healthcare establishments.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Manufacturing expertise in biomedical waste collection solutions.",
+              "Durable plastic products designed for institutional requirements.",
+              "High-capacity solutions for hospitals and healthcare facilities.",
+              "Multiple product options for organised biomedical waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Commitment to product quality and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "660 Lit Bio Waste Bin" },
+          { label: "Material", value: "Plastic" },
+          {
+            label: "Usage/Application",
+            value: "Hospital, Healthcare Facilities, Medical Institutions",
+          },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Capacity", value: "660 Litres" },
+          { label: "Height", value: "123 cm" },
+          { label: "Mobility", value: "Four Wheel" },
+          { label: "Spare Part", value: "Wheel" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/1100L Pedal Garbage Bins/1.webp",
+            alt: "660 Lit Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/660L Bio Bins/2.webp",
+            alt: "660 Lit Bio Waste Bin Side View",
+          },
+        ],
+      },
+
+
+      {
+        id: "1100l-lit-bio-waste-bin",
+        name: "1100L Lit Bio Waste Bin",
+
+        metaTitle:
+          "1100L Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 1100L Bio Waste Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Heavy-duty polypropylene biomedical waste bin with wheels and lid, designed for hospitals, healthcare facilities and large-scale waste management.",
+
+        model: "PW1100",
+        price: 30000,
+
+        color: ["Red", "Yellow", "Blue", "Black", "Green"],
+
+        excerpt:
+          "The 1100L Bio Waste Bin is a heavy-duty, high-capacity biomedical waste management solution designed for hospitals, healthcare facilities, medical institutions and large-scale waste collection environments. Manufactured using durable polypropylene (PP), it features a wheeled design for convenient movement and efficient waste handling.",
+
+        description: [
+          {
+            type: "h2",
+            text: "1100L Bio Waste Bin – Heavy-Duty Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 1100L Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare facilities, medical institutions and large healthcare establishments. Its large 1100-litre capacity makes it suitable for facilities that generate substantial volumes of biomedical waste and require efficient waste handling solutions.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio waste bin is made using durable polypropylene (PP) material for strength and long-term performance. Its wheeled construction and integrated lid support convenient waste handling, movement and storage in demanding healthcare environments.",
+          },
+          {
+            type: "p",
+            text: "The four-wheel mobility system allows easy transportation, while the large-capacity body supports organised biomedical waste collection. Available in multiple colour options, the 1100L Bio Waste Bin can be selected according to applicable biomedical waste segregation requirements.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "Large 1100-litre capacity for high-volume biomedical waste collection.",
+              "Manufactured using durable polypropylene (PP) material.",
+              "Designed for hospitals, healthcare facilities and medical institutions.",
+              "Wheeled construction for convenient movement and transportation.",
+              "Integrated lid for covered waste storage.",
+              "Suitable for organised biomedical waste collection and handling.",
+              "Designed for institutional and large-scale healthcare waste management requirements.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "1100L high-capacity design for bulk biomedical waste collection.",
+              "High-quality polypropylene construction for durability.",
+              "Four-wheel mobility system for convenient transportation.",
+              "Integrated lid for covered waste storage.",
+              "Heavy-duty structure for demanding institutional applications.",
+              "Large storage capacity for healthcare waste management.",
+              "Multiple colour options for waste segregation requirements.",
+              "Designed for regular waste collection and handling operations.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Multi-speciality hospitals and healthcare facilities.",
+              "Medical colleges and healthcare institutions.",
+              "Diagnostic and pathology laboratories.",
+              "Clinics and nursing homes.",
+              "Large healthcare campuses and medical centres.",
+              "Biomedical waste collection and storage areas.",
+              "Institutional healthcare waste management facilities.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for biomedical waste collection requirements.",
+              "Durable polypropylene products for institutional applications.",
+              "High-capacity bio waste bins for hospitals and healthcare facilities.",
+              "Multiple product options for organised waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "1100L Lit Bio Waste Bin" },
+          { label: "Material", value: "Polypropylene (PP)" },
+          { label: "Capacity", value: "1100 Litres" },
+          { label: "Color", value: "Green" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Dimension", value: "136 x 106 x 137 cm" },
+          { label: "Model No.", value: "PW1100" },
+          { label: "Lid", value: "Yes" },
+          { label: "Wheels", value: "Yes" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/1100L PP Wheeled Bio Bin/3.webp",
+            alt: "1100L Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/1100L PP Wheeled Bio Bin/2.webp",
+            alt: "1100L Bio Waste Bin Side View",
+          },
+          {
+            src: "/product/1100L PP Wheeled Bio Bin/1.webp",
+            alt: "1100L Bio Waste Bin Wheels",
           },
         ],
       },

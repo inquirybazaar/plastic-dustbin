@@ -8528,7 +8528,7 @@ export const categories = [
           "Buy 600 ML Sharp Container manufactured by Sangam Plastic Industries. Made from high-quality random polypropylene for safe disposal of used needles, syringes and medical sharps.",
 
         model: "PWSC0.600",
-         price:"45",
+        price: "45",
 
         excerpt:
           "The 600 ML Sharp Container is designed for safe disposal of used needles, syringes, lancets and other medical sharps. Manufactured using high-quality random polypropylene for reliable puncture resistance and healthcare waste management.",
@@ -8635,7 +8635,7 @@ export const categories = [
           "Buy 800 ML Sharp Container manufactured by Sangam Plastic Industries. Made from high-quality random polypropylene for safe disposal of used needles, syringes, lancets and medical sharps.",
 
         model: "PWSC0.800",
-         price:"55",
+        price: "55",
 
         excerpt:
           "The 800 ML Sharp Container is designed for safe disposal of used needles, lancets, syringes and other medical sharps. Manufactured using high-quality random polypropylene, it offers puncture resistance and reliable biomedical waste management.",
@@ -8742,7 +8742,7 @@ export const categories = [
           "Buy 1L Sharp Container manufactured by Sangam Plastic Industries. Made from durable PPCP material for safe disposal of needles, syringes, lancets and other biomedical sharps.",
 
         model: "PWSC1",
-         price:"62",
+        price: "62",
 
         excerpt:
           "The 1L Sharp Container is designed for safe and hygienic disposal of medical sharps, including used needles, syringes and lancets. Manufactured using durable PPCP material, it provides reliable puncture resistance for biomedical waste management.",
@@ -8853,7 +8853,7 @@ export const categories = [
 
         model: "PWSC1.5",
 
-        price:"75",
+        price: "75",
 
         excerpt:
           "The 1.5L Sharp Container is designed for safe and hygienic disposal of used needles, syringes, lancets and other medical sharps. Manufactured using high-quality random polypropylene, it offers puncture resistance and reliable biomedical waste management.",
@@ -8964,7 +8964,7 @@ export const categories = [
           "Buy 3.5L Sharp Container manufactured by Sangam Plastic Industries. Durable transparent plastic container designed for safe disposal of used needles, syringes and other medical sharps.",
 
         model: "PWSC3.5",
-        price:"110",
+        price: "110",
 
         excerpt:
           "The 3.5L Sharp Container is designed for safe and hygienic collection and disposal of medical sharps such as used needles and syringes. Its durable transparent plastic construction allows easy monitoring of sharps levels while supporting reliable biomedical waste management.",
@@ -9075,7 +9075,7 @@ export const categories = [
           "Buy Puncture-Proof Box Container manufactured by Sangam Plastic Industries Pvt. Ltd. for ARVS. Durable plastic sharps disposal container designed for safe biomedical waste management in hospitals and healthcare facilities.",
 
         model: "PWSC5",
-        price:"110",
+        price: "110",
 
         excerpt:
           "The Puncture-Proof Box Container is designed for safe collection and disposal of used needles, syringes and other biomedical sharps. Manufactured using durable puncture-resistant plastic, it supports hygienic waste handling and safe biomedical waste management.",
@@ -9187,7 +9187,7 @@ export const categories = [
           "Buy 6L Waste Sharp Container manufactured by Sangam Plastic Industries. Durable transparent plastic container designed for safe disposal of used needles, syringes and other biomedical sharps.",
 
         model: "PWSC6",
-        price:"150",
+        price: "150",
 
         excerpt:
           "The 6L Waste Sharp Container is designed for safe collection and disposal of used needles, syringes and other medical sharps. Manufactured using durable puncture-resistant plastic, its transparent design allows easy monitoring of sharps levels in healthcare facilities.",
@@ -9301,7 +9301,7 @@ export const categories = [
           "Buy 10 L Plastic Biohazard Sharp Container manufactured by Sangam Plastic Industries. Durable blue plastic container with biohazard marking for safe disposal of needles, syringes, blades and other medical sharps.",
 
         model: "PWSC10",
-        price:"225",
+        price: "225",
 
         excerpt:
           "The Plastic Biohazard Sharp Container 10 L is designed for safe collection and disposal of used needles, syringes, lancets, blades and other medical sharps. Its durable plastic construction, blue color and biohazard marking support hygienic biomedical waste management.",
@@ -9417,7 +9417,7 @@ export const categories = [
 
         model: "PWSC12",
 
-        price:"275",
+        price: "275",
 
         excerpt:
           "The Plastic 12L Sharp Container is designed for safe collection and disposal of used needles, syringes, lancets and other medical sharps. Manufactured using durable plastic, its reusable construction makes it suitable for hospitals, laboratories and high-volume healthcare waste management applications.",
@@ -9520,6 +9520,116 @@ export const categories = [
       },
 
 
+      {
+        id: "25l-disposable-random-polypropylene-sharp-container",
+        name: "25L Disposable Random Polypropylene Sharp Container",
+        metaTitle:
+          "25L Random Polypropylene Sharp Container Manufacturer | PolyWell",
+        metaDescription:
+          "Buy 25L Random Polypropylene Sharp Container manufactured by Sangam Plastic Industries. Durable puncture-resistant plastic container designed for safe disposal of needles, syringes and other biomedical sharps.",
+
+        model: "PWSC25",
+        price: "850",
+
+        excerpt:
+          "The 25L Disposable Random Polypropylene Sharp Container is designed for safe collection and disposal of used needles, syringes, lancets and other medical sharps. Manufactured using high-quality random polypropylene, it offers durability and puncture resistance for high-volume biomedical waste management.",
+
+        description: [
+          {
+            type: "h2",
+            text: "25L Random Polypropylene Sharp Container – High-Capacity Biomedical Waste Disposal Solution",
+          },
+          {
+            type: "p",
+            text: "The 25L Random Polypropylene Sharp Container is designed for the safe collection and disposal of medical sharps, including used needles, syringes and lancets. Its large capacity makes it suitable for hospitals, clinics, diagnostic laboratories and healthcare facilities handling high volumes of biomedical waste.",
+          },
+          {
+            type: "p",
+            text: "Manufactured using high-quality random polypropylene, this container offers durability and puncture resistance for safer sharps handling. Its spacious design supports organized biomedical waste collection, while its construction is suitable for demanding healthcare environments.",
+          },
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries, with over 50 years of expertise in biomedical waste management.",
+              "Designed for safe disposal of medical sharps, including needles, syringes and lancets.",
+              "Constructed from high-quality random polypropylene for puncture resistance.",
+              "Large 25-litre capacity suitable for hospital wards and diagnostic laboratories.",
+              "Compatible with needle destroyers for complete sharps disposal solutions.",
+              "Designed to support efficient biomedical waste collection and handling.",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "25 L capacity for high-volume sharps collection.",
+              "Random polypropylene construction for strength and durability.",
+              "Puncture-resistant material for safer sharps handling.",
+              "Disposable container design.",
+              "Suitable for biomedical waste collection in healthcare facilities.",
+              "Large dimensions for convenient waste storage.",
+              "Designed for biomedical waste management applications.",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and healthcare facilities.",
+              "Clinics and OPD units.",
+              "Diagnostic and pathology laboratories.",
+              "Vaccination centers.",
+              "Medical colleges and research laboratories.",
+              "Healthcare facilities using needle destroyers for sharps management.",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries",
+          },
+          {
+            type: "ul",
+            items: [
+              "Over 30 years of experience in biomedical waste management solutions.",
+              "High-quality random polypropylene material.",
+              "Large-capacity containers suitable for hospital requirements.",
+              "Durable construction for demanding healthcare environments.",
+              "Products designed for healthcare waste management requirements.",
+              "Integrated solutions with hub cutters and needle destroyers.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Capacity", value: "25 L" },
+          { label: "Material", value: "Random Polypropylene" },
+          { label: "Container Type", value: "Disposable" },
+          { label: "Disposability", value: "Reusable" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Model No.", value: "PWSC25" },
+          { label: "Dimensions", value: "L - 30.5 x W - 23.5 x H - 40 cm" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/sharp-container-product/26L Disposable Random Polypropylene Sharp Container.webp",
+            alt: "25L PolyWell Random Polypropylene Sharp Container",
+          },
+        ],
+      },
+
+
 
       {
         id: "26l-disposable-random-polypropylene-sharp-container",
@@ -9530,7 +9640,7 @@ export const categories = [
           "Buy 26L Random Polypropylene Sharp Container manufactured by Sangam Plastic Industries. Durable puncture-resistant plastic container designed for safe disposal of needles, syringes and other biomedical sharps.",
 
         model: "PWSC26",
-        price:"910",
+        price: "910",
 
         excerpt:
           "The 26L Disposable Random Polypropylene Sharp Container is designed for safe collection and disposal of used needles, syringes, lancets and other medical sharps. Manufactured using high-quality random polypropylene, it offers durability and puncture resistance for high-volume biomedical waste management.",
@@ -9854,6 +9964,117 @@ export const categories = [
 
 
 
+      {
+        id: "customised-size-sharp-container",
+        name: "Customised Size Sharp Container",
+
+        metaTitle:
+          "Customised Size Sharp Container Manufacturer | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy Customised Size Sharp Containers manufactured by Sangam Plastic Industries. Custom-designed plastic sharps disposal containers for safe collection of needles, syringes, blades and other biomedical waste, available in different sizes and capacities.",
+
+        model: "Customised Size Sharp Container",
+
+        excerpt:
+          "Customised Size Sharp Containers are designed to meet specific biomedical waste disposal requirements of hospitals, clinics and healthcare facilities. Available in different sizes and capacities, these containers provide a practical solution for collecting and managing used needles, syringes, lancets, blades and other medical sharps.",
+
+        image: [
+          {
+            src: "/sharp-container-product/Plastic Hospital Sharp Containers.webp",
+            alt: "Yellow Plastic Hospital Sharp Containers",
+          },
+        ],
+        description: [
+          {
+            type: "h2",
+            text: "Customised Size Sharp Container – Tailored Biomedical Waste Disposal Solution",
+          },
+          {
+            type: "p",
+            text: "Customised Size Sharp Containers are designed to meet the specific sharps disposal requirements of hospitals, clinics, diagnostic laboratories and other healthcare facilities. Available in customised dimensions and capacities, they offer flexibility for healthcare organisations with different biomedical waste collection needs.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries, these containers are developed for the safe collection and handling of used needles, syringes, lancets, blades and other medical sharps. Customisation options allow healthcare facilities to select suitable container sizes and designs according to their operational requirements.",
+          },
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries for biomedical waste management applications.",
+              "Customised sizes and dimensions to meet specific healthcare requirements.",
+              "Designed for the collection and disposal of needles, syringes, lancets and blades.",
+              "Manufactured using suitable durable plastic materials.",
+              "Flexible capacity options according to customer requirements.",
+              "Practical design for convenient biomedical sharps collection.",
+              "Suitable for hospitals, clinics and diagnostic laboratories.",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "Customised dimensions according to specific requirements.",
+              "Flexible capacity options for different waste collection needs.",
+              "Durable plastic construction.",
+              "Designed for biomedical sharps disposal applications.",
+              "Customised shape and design options, subject to manufacturing feasibility.",
+              "Suitable for institutional and bulk requirements.",
+              "Designed for organised medical sharps collection and handling.",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and multi-speciality healthcare facilities.",
+              "Clinics and outpatient departments (OPDs).",
+              "Diagnostic and pathology laboratories.",
+              "Nursing homes and medical centres.",
+              "Vaccination and immunisation centres.",
+              "Medical colleges and research institutes.",
+              "Healthcare facilities with specialised biomedical waste disposal requirements.",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of biomedical waste management products.",
+              "Customised container sizes to meet different operational requirements.",
+              "Flexible manufacturing options for institutional buyers.",
+              "Focus on durable plastic construction and practical designs.",
+              "Solutions for hospitals, healthcare institutions and bulk buyers.",
+              "Wide range of biomedical waste management products.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Material", value: "Plastic" },
+          { label: "Container Type", value: "Sharp Disposal Container" },
+          { label: "Size", value: "Customised" },
+          { label: "Dimensions", value: "As Per Requirement" },
+          { label: "Capacity", value: "Customised" },
+          { label: "Shape", value: "As Per Requirement" },
+          { label: "Color", value: "As Per Requirement" },
+          { label: "Usage/Application", value: "Hospital and Healthcare Facilities" },
+          { label: "Availability", value: "In Stock" },
+        ],
+      },
 
 
 
@@ -9870,6 +10091,1929 @@ export const categories = [
 
 
 
+
+
+
+
+
+    ]
+  }
+
+
+  ,
+
+
+
+
+
+
+
+  {
+    id: "bio-medical-waste-bin",
+    name: "Bio Medical Waste Bin",
+
+    metaTitle: "Bio Medical Waste Bin Manufacturer | PolyWell",
+
+    metaDescription:
+      "PolyWell is a trusted Bio Medical Waste Bin Manufacturer offering durable biomedical waste containers for safe collection, segregation and disposal of medical waste in hospitals, clinics, laboratories and healthcare facilities.",
+
+    products: [
+
+      {
+        id: "660-lit-bio-waste-bin",
+        name: "660 Lit Bio Waste Bin",
+
+        metaTitle:
+          "660 Lit Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 660 Lit Bio Waste Bin from Sangam Plastic Industries Pvt. Ltd. A durable, high-capacity four-wheel biomedical waste bin designed for hygienic waste collection and transportation in hospitals, healthcare facilities and institutions.",
+
+        model: "PW660",
+
+        color: ["Red", "Yellow", "Blue", "Black", "Green"],
+
+        price: 24000,
+
+        excerpt:
+          "The 660 Lit Bio Waste Bin is a heavy-duty, high-capacity waste management solution designed for biomedical waste collection in hospitals, healthcare facilities, laboratories and institutions. Its durable plastic construction and four-wheel design support convenient movement and organised waste handling.",
+
+        description: [
+          {
+            type: "h2",
+            text: "660 Lit Bio Waste Bin – High-Capacity Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 660 Lit Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare facilities, diagnostic laboratories and medical institutions. With its large 660-litre capacity, it provides an efficient solution for facilities generating substantial volumes of biomedical waste.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this heavy-duty bio waste bin features durable plastic construction and a four-wheel mobility system for convenient movement. Its spacious design supports efficient waste handling and helps healthcare facilities maintain organised waste management practices.",
+          },
+          {
+            type: "p",
+            text: "Available in multiple colour options, the 660 Lit Bio Waste Bin supports colour-coded biomedical waste segregation practices. Its robust construction makes it suitable for demanding healthcare, institutional and commercial environments.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "Large 660-litre capacity for high-volume biomedical waste collection.",
+              "Designed for hospitals, healthcare facilities and medical institutions.",
+              "Durable plastic construction for regular waste management operations.",
+              "Four-wheel design for convenient movement and transportation.",
+              "Available in Red, Yellow, Blue, Black and Green colours.",
+              "Suitable for organised biomedical waste collection and handling.",
+              "Designed for institutional and large-scale waste management requirements.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "660-litre high-capacity design for bulk biomedical waste collection.",
+              "Heavy-duty plastic body for durability and long-term use.",
+              "Four-wheel mobility system for smooth movement.",
+              "Convenient handling for healthcare and institutional environments.",
+              "Multiple colour options to support waste segregation requirements.",
+              "Spacious interior for large-volume waste collection.",
+              "Suitable for regular waste handling and transportation operations.",
+              "Designed for hospitals and high-volume healthcare facilities.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Multi-speciality hospitals and healthcare facilities.",
+              "Medical colleges and healthcare institutions.",
+              "Diagnostic and pathology laboratories.",
+              "Clinics and nursing homes.",
+              "Healthcare waste collection and storage areas.",
+              "Biomedical waste management facilities.",
+              "Large institutional and commercial healthcare establishments.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Manufacturing expertise in biomedical waste collection solutions.",
+              "Durable plastic products designed for institutional requirements.",
+              "High-capacity solutions for hospitals and healthcare facilities.",
+              "Multiple product options for organised biomedical waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Commitment to product quality and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "660 Lit Bio Waste Bin" },
+          { label: "Material", value: "Plastic" },
+          {
+            label: "Usage/Application",
+            value: "Hospital, Healthcare Facilities, Medical Institutions",
+          },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Capacity", value: "660 Litres" },
+          { label: "Height", value: "123 cm" },
+          { label: "Mobility", value: "Four Wheel" },
+          { label: "Spare Part", value: "Wheel" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/1100L Pedal Garbage Bins/1.webp",
+            alt: "660 Lit Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/660L Bio Bins/2.webp",
+            alt: "660 Lit Bio Waste Bin Side View",
+          },
+        ],
+      },
+
+
+      {
+        id: "1100l-lit-bio-waste-bin",
+        name: "1100L Lit Bio Waste Bin",
+
+        metaTitle:
+          "1100L Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 1100L Bio Waste Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Heavy-duty polypropylene biomedical waste bin with wheels and lid, designed for hospitals, healthcare facilities and large-scale waste management.",
+
+        model: "PW1100",
+        price: 30000,
+
+        color: ["Red", "Yellow", "Blue", "Black", "Green"],
+
+        excerpt:
+          "The 1100L Bio Waste Bin is a heavy-duty, high-capacity biomedical waste management solution designed for hospitals, healthcare facilities, medical institutions and large-scale waste collection environments. Manufactured using durable polypropylene (PP), it features a wheeled design for convenient movement and efficient waste handling.",
+
+        description: [
+          {
+            type: "h2",
+            text: "1100L Bio Waste Bin – Heavy-Duty Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 1100L Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare facilities, medical institutions and large healthcare establishments. Its large 1100-litre capacity makes it suitable for facilities that generate substantial volumes of biomedical waste and require efficient waste handling solutions.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio waste bin is made using durable polypropylene (PP) material for strength and long-term performance. Its wheeled construction and integrated lid support convenient waste handling, movement and storage in demanding healthcare environments.",
+          },
+          {
+            type: "p",
+            text: "The four-wheel mobility system allows easy transportation, while the large-capacity body supports organised biomedical waste collection. Available in multiple colour options, the 1100L Bio Waste Bin can be selected according to applicable biomedical waste segregation requirements.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "Large 1100-litre capacity for high-volume biomedical waste collection.",
+              "Manufactured using durable polypropylene (PP) material.",
+              "Designed for hospitals, healthcare facilities and medical institutions.",
+              "Wheeled construction for convenient movement and transportation.",
+              "Integrated lid for covered waste storage.",
+              "Suitable for organised biomedical waste collection and handling.",
+              "Designed for institutional and large-scale healthcare waste management requirements.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "1100L high-capacity design for bulk biomedical waste collection.",
+              "High-quality polypropylene construction for durability.",
+              "Four-wheel mobility system for convenient transportation.",
+              "Integrated lid for covered waste storage.",
+              "Heavy-duty structure for demanding institutional applications.",
+              "Large storage capacity for healthcare waste management.",
+              "Multiple colour options for waste segregation requirements.",
+              "Designed for regular waste collection and handling operations.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Multi-speciality hospitals and healthcare facilities.",
+              "Medical colleges and healthcare institutions.",
+              "Diagnostic and pathology laboratories.",
+              "Clinics and nursing homes.",
+              "Large healthcare campuses and medical centres.",
+              "Biomedical waste collection and storage areas.",
+              "Institutional healthcare waste management facilities.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for biomedical waste collection requirements.",
+              "Durable polypropylene products for institutional applications.",
+              "High-capacity bio waste bins for hospitals and healthcare facilities.",
+              "Multiple product options for organised waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "1100L Lit Bio Waste Bin" },
+          { label: "Material", value: "Polypropylene (PP)" },
+          { label: "Capacity", value: "1100 Litres" },
+          { label: "Color", value: "Green" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Dimension", value: "136 x 106 x 137 cm" },
+          { label: "Model No.", value: "PW1100" },
+          { label: "Lid", value: "Yes" },
+          { label: "Wheels", value: "Yes" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/1100L PP Wheeled Bio Bin/3.webp",
+            alt: "1100L Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/1100L PP Wheeled Bio Bin/2.webp",
+            alt: "1100L Bio Waste Bin Side View",
+          },
+          {
+            src: "/product/1100L PP Wheeled Bio Bin/1.webp",
+            alt: "1100L Bio Waste Bin Wheels",
+          },
+        ],
+      },
+
+
+
+
+
+      {
+        id: "240l-wheeled-bio-waste-bin",
+        name: "240L Wheeled Bio Waste Bin",
+
+        metaTitle:
+          "240L Wheeled Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 240L Wheeled Bio Waste Bin from Sangam Plastic Industries Pvt. Ltd. Durable plastic biomedical waste bin with wheels, designed for hygienic waste collection and transportation in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "Generic",
+        price: 4500,
+
+        color: ["Red", "Black", "Blue", "Yellow"],
+
+        excerpt:
+          "The 240L Wheeled Bio Waste Bin is designed for organised biomedical waste collection and transportation in hospitals, clinics, laboratories and healthcare facilities. Its durable plastic construction and wheeled design provide convenient mobility and efficient waste handling.",
+
+        description: [
+          {
+            type: "h2",
+            text: "240L Wheeled Bio Waste Bin – Efficient Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 240L Wheeled Bio Waste Bin is designed for the organised collection, storage and transportation of biomedical waste in hospitals, healthcare centres, clinics and medical institutions. Its 240-litre capacity makes it suitable for healthcare facilities requiring an efficient solution for regular biomedical waste collection and handling.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this wheeled bio waste bin features durable plastic construction for regular use in demanding healthcare environments. Its practical design and mobility system support convenient movement between waste collection points and designated storage areas.",
+          },
+          {
+            type: "p",
+            text: "Available in Red, Black, Blue and Yellow colour options, the 240L Wheeled Bio Waste Bin offers flexibility for healthcare waste management requirements. Its spacious body and wheeled structure make it suitable for hospitals, diagnostic laboratories, nursing homes and other healthcare establishments.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "240-litre capacity for regular biomedical waste collection.",
+              "Durable plastic construction for healthcare applications.",
+              "Wheeled design for convenient movement and transportation.",
+              "Designed for hospitals, clinics and medical institutions.",
+              "Available in Red, Black, Blue and Yellow colour options.",
+              "Suitable for organised biomedical waste collection and handling.",
+              "Practical solution for healthcare and institutional waste management.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "240L capacity for efficient biomedical waste collection.",
+              "Durable plastic body for regular waste management operations.",
+              "Wheeled construction for easy movement between collection areas.",
+              "Convenient handling in hospitals and healthcare facilities.",
+              "Multiple colour options for waste segregation requirements.",
+              "Spacious design for organised waste storage.",
+              "Suitable for healthcare and institutional applications.",
+              "Designed for convenient cleaning and routine maintenance.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and multi-speciality healthcare facilities.",
+              "Clinics and outpatient departments (OPDs).",
+              "Diagnostic and pathology laboratories.",
+              "Nursing homes and medical centres.",
+              "Operation theatres and patient care areas.",
+              "Medical colleges and healthcare institutions.",
+              "Biomedical waste collection and storage areas.",
+              "Healthcare facilities requiring wheeled waste collection solutions.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for biomedical waste collection requirements.",
+              "Durable plastic products designed for institutional applications.",
+              "Practical wheeled bins for convenient healthcare waste handling.",
+              "Multiple product options for organised waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "240L Wheeled Bio Waste Bin" },
+          { label: "Material", value: "Plastic" },
+          { label: "Capacity", value: "240 Litres" },
+          { label: "Structure", value: "Wheeled" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Color", value: "Red, Black, Blue, Yellow" },
+          { label: "Usage/Application", value: "Hospital and Healthcare Facilities" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/240L Hospitals Wheeled Bins/2.webp",
+            alt: "240L Wheeled Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/240L Hospitals Wheeled Bins/1.webp",
+            alt: "240L Wheeled Bio Waste Bin Side View",
+          },
+          {
+            src: "/product/240L Hospitals Wheeled Bins/3.webp",
+            alt: "240L Wheeled Bio Waste Bin Wheels",
+          },
+          {
+            src: "/product/240L Hospitals Wheeled Bins/4.webp",
+            alt: "240L Wheeled Bio Waste Bin Hospital Use",
+          },
+        ],
+      },
+
+
+
+
+
+      {
+        id: "240l-pp-foot-wheeled-bio-waste-bin",
+        name: "240L PP Foot Wheeled Bio Waste Bin",
+
+        metaTitle:
+          "240L PP Foot Wheeled Bio Waste Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 240L PP Foot Wheeled Bio Waste Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Durable polypropylene biomedical waste bin with foot-operated mechanism, wheels and lid for hygienic waste collection in hospitals and healthcare facilities.",
+
+        model: "PW240FP",
+        color: ["Yellow", "Blue"],
+        price: 4500,
+
+        excerpt:
+          "The 240L PP Foot Wheeled Bio Waste Bin is designed for hygienic biomedical waste collection and handling in hospitals, clinics and healthcare facilities. Manufactured using durable polypropylene (PP), it features a foot-operated mechanism, wheels and a lid for convenient hands-free waste disposal.",
+
+        description: [
+          {
+            type: "h2",
+            text: "240L PP Foot Wheeled Bio Waste Bin – Hygienic Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 240L PP Foot Wheeled Bio Waste Bin is designed for the safe and organised collection of biomedical waste in hospitals, healthcare centres, clinics and medical institutions. Its 240-litre capacity makes it suitable for healthcare environments requiring efficient waste collection and handling.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio waste bin is made using durable polypropylene (PP) material for strength and long-term performance. The foot-operated mechanism allows hands-free lid operation, helping reduce direct contact during waste disposal and supporting hygienic waste handling practices.",
+          },
+          {
+            type: "p",
+            text: "Equipped with wheels for convenient mobility, the 240L PP Foot Wheeled Bio Waste Bin can be moved easily between designated waste collection areas. Its practical design makes it suitable for hospitals, diagnostic laboratories, nursing homes and other healthcare facilities.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "240-litre capacity for biomedical waste collection.",
+              "Made from durable polypropylene (PP) material.",
+              "Foot-operated mechanism for hands-free lid operation.",
+              "Wheeled design for convenient movement and transportation.",
+              "Lid-equipped construction for covered waste storage.",
+              "Available in Yellow and Blue colour options.",
+              "Designed for hospitals, clinics and healthcare institutions.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "240L large-capacity design for healthcare waste collection.",
+              "High-quality polypropylene construction for durability.",
+              "Foot-operated pedal mechanism for hands-free waste disposal.",
+              "Wheeled construction for easy movement between collection areas.",
+              "Integrated lid for covered waste storage.",
+              "Convenient operation for healthcare and institutional environments.",
+              "Available in multiple colour options for waste segregation requirements.",
+              "Designed for regular biomedical waste management operations.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and multi-speciality healthcare facilities.",
+              "Clinics and outpatient departments (OPDs).",
+              "Diagnostic and pathology laboratories.",
+              "Nursing homes and medical centres.",
+              "Operation theatres and patient care areas.",
+              "Medical colleges and healthcare institutions.",
+              "Healthcare waste collection and storage areas.",
+              "Institutional facilities requiring convenient wheeled waste bins.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for biomedical waste collection requirements.",
+              "Durable polypropylene products for healthcare applications.",
+              "Practical foot-operated designs for hygienic waste handling.",
+              "Wheeled waste bins for convenient transportation.",
+              "Multiple product options for institutional waste management.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "240L PP Foot Wheeled Bio Waste Bin" },
+          { label: "Capacity", value: "240 Litres" },
+          { label: "Material", value: "Polypropylene (PP)" },
+          { label: "Color", value: "Yellow, Blue" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Model No.", value: "PW240FP" },
+          { label: "Dimensions", value: "As Per Product Specification" },
+          { label: "Operation", value: "Foot Operated" },
+          { label: "Wheels", value: "Yes" },
+          { label: "Lid", value: "Yes" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/120L PP Pedal Bio Bin/1.webp",
+            alt: "240L PP Foot Wheeled Bio Waste Bin Front View",
+          },
+          {
+            src: "/product/120L PP Pedal Bio Bin/2.webp",
+            alt: "240L PP Foot Wheeled Bio Waste Bin Side View",
+          },
+        ],
+      },
+
+
+      {
+        id: "50l-bio-pedal-bin",
+        name: "50L Bio Pedal Bin",
+
+        metaTitle:
+          "50L Bio Pedal Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 50L Bio Pedal Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Durable pedal-operated biomedical waste bin designed for hygienic waste collection in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "PW50P",
+        price: 1700,
+
+        color: [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Black",
+          "Green",
+          "White",
+          "Gray",
+        ],
+
+        excerpt:
+          "The 50L Bio Pedal Bin is a medium-capacity biomedical waste collection solution designed for hospitals, clinics, laboratories and healthcare facilities. Its durable construction and hands-free pedal mechanism support hygienic waste disposal and convenient everyday operation.",
+
+        description: [
+          {
+            type: "h2",
+            text: "50L Bio Pedal Bin – Hygienic Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 50L Bio Pedal Bin is designed for hygienic and organised biomedical waste collection in hospitals, healthcare centres, clinics, diagnostic laboratories and medical institutions. Its 50-litre capacity makes it suitable for healthcare environments requiring convenient waste disposal and efficient waste segregation.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio pedal bin features a practical foot-operated mechanism that allows hands-free lid operation. This helps reduce direct hand contact during waste disposal and supports better hygiene practices in healthcare environments.",
+          },
+          {
+            type: "p",
+            text: "Its durable construction and practical design make the 50L Bio Pedal Bin suitable for regular use in hospitals, nursing homes, laboratories and other institutional healthcare facilities. Available in multiple colour options, it offers flexibility for different waste segregation requirements.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "50-litre capacity for biomedical waste collection.",
+              "Foot-operated pedal mechanism for hands-free waste disposal.",
+              "Durable plastic construction for regular healthcare applications.",
+              "Designed for hospitals, clinics and diagnostic laboratories.",
+              "Available in multiple colour options for waste segregation requirements.",
+              "Practical design for convenient waste collection and handling.",
+              "Suitable for healthcare and institutional waste management applications.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "50L capacity for organised biomedical waste collection.",
+              "Hands-free pedal operation for hygienic waste disposal.",
+              "Durable plastic construction for regular use.",
+              "Foot-operated lid mechanism helps minimise direct hand contact.",
+              "Convenient design for healthcare and institutional environments.",
+              "Multiple colour options for waste segregation practices.",
+              "Easy-to-maintain construction for routine cleaning.",
+              "Suitable for hospitals, clinics and laboratory applications.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and multi-speciality healthcare facilities.",
+              "Clinics and outpatient departments (OPDs).",
+              "Diagnostic and pathology laboratories.",
+              "Nursing homes and medical centres.",
+              "Operation theatres and patient care areas.",
+              "Medical colleges and healthcare institutions.",
+              "Vaccination and healthcare centres.",
+              "Institutional facilities requiring hygienic pedal-operated waste bins.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for healthcare waste collection requirements.",
+              "Durable plastic products designed for regular institutional use.",
+              "Practical pedal-operated designs for hygienic waste disposal.",
+              "Multiple colour options for different waste management requirements.",
+              "Wide range of biomedical and general waste collection products.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "50L Bio Pedal Bin" },
+          { label: "Capacity", value: "50 Litres" },
+          { label: "Material", value: "Plastic" },
+          { label: "Operation", value: "Foot Operated" },
+          { label: "Usage/Application", value: "Hospital and Healthcare Facilities" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Model No.", value: "PW50P" },
+          { label: "Dimensions", value: "402 x 412 x 619 MM" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/50L PW50P Pedal Dustbin/3.webp",
+            alt: "50L Bio Pedal Bin Top View",
+          },
+          {
+            src: "/product/50L PW50P Pedal Dustbin/1.webp",
+            alt: "50L Bio Pedal Bin Front View",
+          },
+          {
+            src: "/product/50L PW50P Pedal Dustbin/2.webp",
+            alt: "50L Bio Pedal Bin Side View",
+          },
+        ],
+      },
+
+
+      {
+        id: "60l-bio-pedal-bin",
+        name: "60L Bio Pedal Bin",
+
+        metaTitle:
+          "60L Bio Pedal Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+
+        metaDescription:
+          "Buy 60L Bio Pedal Bin manufactured by Sangam Plastic Industries Pvt. Ltd. Durable foot-operated biomedical waste bin designed for hygienic waste collection in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "PW60P",
+        price: 2400,
+
+        color: ["Red", "Yellow", "Blue", "Green", "Black", "White"],
+
+        excerpt:
+          "The 60L Bio Pedal Bin is a medium-capacity biomedical waste collection solution designed for hospitals, clinics, laboratories and healthcare facilities. Its durable plastic construction and hands-free pedal mechanism support hygienic waste disposal and convenient everyday operation.",
+
+        description: [
+          {
+            type: "h2",
+            text: "60L Bio Pedal Bin – Hygienic Biomedical Waste Management Solution",
+          },
+          {
+            type: "p",
+            text: "The 60L Bio Pedal Bin is designed for hygienic and organised biomedical waste collection in hospitals, healthcare centres, clinics, diagnostic laboratories and medical institutions. Its 60-litre capacity makes it suitable for healthcare environments requiring convenient waste disposal and efficient waste segregation.",
+          },
+          {
+            type: "p",
+            text: "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand, this bio pedal bin features a practical foot-operated mechanism that allows hands-free lid operation. This helps reduce direct hand contact during waste disposal and supports better hygiene practices in healthcare environments.",
+          },
+          {
+            type: "p",
+            text: "Its durable plastic construction and practical design make the 60L Bio Pedal Bin suitable for regular use in hospitals, nursing homes, laboratories and other institutional healthcare facilities. Available in multiple colour options, it offers flexibility for different waste segregation requirements.",
+          },
+
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd. under the PolyWell brand.",
+              "60-litre capacity for biomedical waste collection.",
+              "Foot-operated pedal mechanism for hands-free waste disposal.",
+              "Durable plastic construction for regular healthcare applications.",
+              "Designed for hospitals, clinics and diagnostic laboratories.",
+              "Available in Red, Yellow, Blue, Green, Black and White colours.",
+              "Practical design for convenient waste collection and handling.",
+              "Suitable for healthcare and institutional waste management applications.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              "60L capacity for organised biomedical waste collection.",
+              "Hands-free pedal operation for hygienic waste disposal.",
+              "Durable plastic construction for regular use.",
+              "Foot-operated lid mechanism helps minimise direct hand contact.",
+              "Convenient design for healthcare and institutional environments.",
+              "Multiple colour options for waste segregation practices.",
+              "Easy-to-maintain construction for routine cleaning.",
+              "Suitable for hospitals, clinics and laboratory applications.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and multi-speciality healthcare facilities.",
+              "Clinics and outpatient departments (OPDs).",
+              "Diagnostic and pathology laboratories.",
+              "Nursing homes and medical centres.",
+              "Operation theatres and patient care areas.",
+              "Medical colleges and healthcare institutions.",
+              "Vaccination and healthcare centres.",
+              "Institutional facilities requiring hygienic pedal-operated waste bins.",
+            ],
+          },
+
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic Industries?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Experienced manufacturer of plastic waste management products.",
+              "Specialised solutions for healthcare waste collection requirements.",
+              "Durable plastic products designed for regular institutional use.",
+              "Practical pedal-operated designs for hygienic waste disposal.",
+              "Multiple colour options for different waste management requirements.",
+              "Wide range of biomedical and general waste collection products.",
+              "Bulk manufacturing and supply capabilities.",
+              "Focus on product quality, durability and customer satisfaction.",
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "60L Bio Pedal Bin" },
+          { label: "Capacity", value: "60 Litres" },
+          { label: "Material", value: "Plastic" },
+          { label: "Operation", value: "Foot Operated" },
+          { label: "Usage/Application", value: "Hospital and Healthcare Facilities" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Model No.", value: "PW60P" },
+          { label: "Dimensions", value: "406 x 395 x 724 mm" },
+          { label: "Availability", value: "In Stock" },
+        ],
+
+        image: [
+          {
+            src: "/product/60 L Foot Operated Dustbin/3.webp",
+            alt: "60L Bio Pedal Bin Front View",
+          },
+          {
+            src: "/product/60 L Foot Operated Dustbin/2.webp",
+            alt: "60L Bio Pedal Bin Side View",
+          },
+          {
+            src: "/product/60 L Foot Operated Dustbin/1.webp",
+            alt: "60L Bio Pedal Bin Open Lid",
+          },
+        ],
+      },
+
+
+      {
+        id: "65l-pp-bio-pedal-bin",
+        name: "65L PP Bio Pedal Bin",
+        metaTitle:
+          "65L PP Bio Pedal Bin Manufacturer | PolyWell | Sangam Plastic Industries",
+        metaDescription:
+          "Buy a durable 65L PP Bio Pedal Bin from Sangam Plastic Industries. Designed with a foot-operated mechanism for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
+        model: "PW65P",
+        price: "2000",
+        color: ["Red", "Yellow", "Blue", "Green", "Black", "White"],
+        excerpt:
+          "The 65L PP Bio Pedal Bin is designed for hygienic biomedical waste collection. Made from polypropylene (PP), it features a foot-operated lid mechanism that helps users dispose of waste without direct hand contact.",
+
+        description: [
+          {
+            type: "h2",
+            text: "65L PP Bio Pedal Bin",
+          },
+          {
+            type: "p",
+            text: "The 65L PP Bio Pedal Bin from Sangam Plastic Industries is designed to support hygienic biomedical waste collection and disposal in healthcare environments. Its 65-litre capacity makes it suitable for hospitals, clinics, laboratories and other medical facilities.",
+          },
+          {
+            type: "h2",
+            text: "Durable Polypropylene Construction",
+          },
+          {
+            type: "p",
+            text: "Manufactured using polypropylene (PP), this bio pedal bin is designed for regular use in healthcare and institutional environments. Its practical design supports convenient waste collection and everyday handling.",
+          },
+          {
+            type: "h2",
+            text: "Foot-Operated Lid Mechanism",
+          },
+          {
+            type: "p",
+            text: "The foot-operated mechanism allows users to open the lid without touching it directly by hand. This helps maintain hygienic waste-handling practices and makes routine disposal more convenient.",
+          },
+          {
+            type: "h2",
+            text: "Applications of 65L PP Bio Pedal Bin",
+          },
+          {
+            type: "ul",
+            items: [
+              "Hospitals and healthcare facilities",
+              "Medical clinics and nursing homes",
+              "Diagnostic and pathology laboratories",
+              "Healthcare institutions",
+              "Medical treatment and examination areas",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose the 65L PP Bio Pedal Bin?",
+          },
+          {
+            type: "ul",
+            items: [
+              "65-litre waste collection capacity",
+              "Polypropylene (PP) construction",
+              "Convenient foot-operated lid mechanism",
+              "Designed for hygienic waste disposal",
+              "Suitable for healthcare and institutional environments",
+              "Available in multiple colour options",
+            ],
+          },
+        ],
+
+        specs: [
+          {
+            label: "Product Name",
+            value: "65L PP Bio Pedal Bin",
+          },
+          {
+            label: "Model",
+            value: "PW65P",
+          },
+          {
+            label: "Capacity",
+            value: "65 Litres",
+          },
+          {
+            label: "Material",
+            value: "Polypropylene (PP)",
+          },
+          {
+            label: "Operation",
+            value: "Foot Operated",
+          },
+          {
+            label: "Lid",
+            value: "Yes",
+          },
+          {
+            label: "Colour Options",
+            value: "Red, Yellow, Blue, Green, Black, White",
+          },
+          {
+            label: "Application",
+            value:
+              "Biomedical Waste Collection, Hospitals, Clinics and Laboratories",
+          },
+          {
+            label: "Manufacturer",
+            value: "Sangam Plastic Industries Pvt. Ltd.",
+          },
+          {
+            label: "Brand",
+            value: "PolyWell",
+          },
+        ],
+
+        image: [
+          {
+            src: "/product/65L PP Pedal Bio Bin/1.png",
+            alt: "65L PP Pedal Bio Bin Front View",
+          },
+          {
+            src: "/product/65L PP Pedal Bio Bin/2.png",
+            alt: "65L PP Pedal Bio Bin Side View",
+          },
+          {
+            src: "/product/65L PP Pedal Bio Bin/3.png",
+            alt: "65L PP Pedal Bio Bin Top View",
+          },
+          {
+            src: "/product/65L PP Pedal Bio Bin/4.png",
+            alt: "65L PP Pedal Bio Bin Hospital Use",
+          },
+        ],
+      },
+
+
+      {
+        id: "90l-bio-pedal-bin",
+        name: "90L Bio Pedal Bin",
+        metaTitle:
+          "90L Bio Pedal Bin PW90P | Biomedical Waste Bin Manufacturer | Sangam Plastic Industries",
+        metaDescription:
+          "Buy 90L Bio Pedal Bin Model PW90P from Sangam Plastic Industries Pvt. Ltd. Designed for hygienic biomedical waste collection with a hands-free pedal mechanism. Suitable for hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "pw90p",
+        price: 2500,
+        color: ["red", "yellow", "blue", "green", "black"],
+
+        excerpt:
+          "The 90L Bio Pedal Bin is a large-capacity biomedical waste collection solution featuring a hands-free pedal mechanism for hygienic waste disposal in hospitals, clinics and healthcare facilities.",
+
+        description: [
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              `The 90L Bio Pedal Bin Model PW90P is designed for hygienic biomedical waste collection in hospitals, healthcare centres, clinics, laboratories and institutional facilities.`,
+
+              `Manufactured by Sangam Plastic Industries Pvt. Ltd., a trusted <a href="https://plasticdustbinmanufacturer.com/" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer</strong></a>, this bio pedal bin provides a practical solution for organised waste collection and disposal.`,
+
+              `The hands-free pedal mechanism allows users to open the lid without touching it directly, helping reduce hand contact during waste disposal and supporting hygienic waste-handling practices.`,
+
+              `With a 90-litre capacity, this Bio Pedal Bin is suitable for healthcare environments and other facilities that require a larger waste collection capacity.`,
+
+              `Its practical design supports convenient handling and everyday use in hospitals, nursing homes, diagnostic centres, laboratories and commercial healthcare spaces.`,
+
+              `Available in Red, Yellow, Blue, Green and Black colour options, the 90L Bio Pedal Bin can support organised waste segregation practices according to the facility's waste management requirements.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              `The 90-litre capacity provides ample space for collecting biomedical and other designated waste in healthcare and institutional environments.`,
+
+              `The foot-operated pedal mechanism enables hands-free lid operation and helps minimise direct hand contact during waste disposal.`,
+
+              `Designed for regular use in hospitals, clinics, nursing homes, laboratories and other healthcare facilities.`,
+
+              `The sturdy plastic body supports everyday waste collection and handling requirements.`,
+
+              `Available in multiple colour options to support organised waste segregation practices.`,
+
+              `The practical design makes the bin suitable for healthcare, institutional and commercial waste management applications.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              `Hospitals and healthcare facilities for designated biomedical waste collection.`,
+
+              `Clinics, nursing homes and medical centres requiring hygienic waste disposal solutions.`,
+
+              `Diagnostic centres and pathology laboratories for organised waste collection.`,
+
+              `Medical colleges, healthcare institutions and treatment facilities.`,
+
+              `Pharmaceutical and research laboratories requiring dedicated waste collection arrangements.`,
+
+              `Other institutional and commercial facilities where large-capacity pedal-operated waste bins are required.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic as a Plastic Dustbin Manufacturer?",
+          },
+          {
+            type: "ul",
+            items: [
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <strong>Plastic Dustbin Manufacturer</strong> offering practical waste management products for healthcare, commercial and institutional applications.`,
+
+              `The company offers a range of plastic pedal bins, biomedical waste bins and other waste collection solutions designed for everyday use.`,
+
+              `A focus on functional product design and manufacturing quality helps meet the waste collection requirements of different industries.`,
+
+              `Multiple product options and colour choices support different waste management and segregation requirements.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. offers competitive pricing, bulk supply capabilities and customer support for business and institutional buyers.`,
+
+              `With its manufacturing experience and product range, the company serves customers looking for a reliable <a href="https://plasticdustbinmanufacturer.com/plastic-dustbin-manufacturer-in-delhi" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer in Delhi</strong></a>.`
+            ],
+          },
+        ],
+
+        specs: [
+          { label: "Product Name", value: "90L Bio Pedal Bin" },
+          { label: "Capacity", value: "90 L" },
+          { label: "Material", value: "Plastic" },
+          { label: "Operation", value: "Foot Operated" },
+          { label: "Lid", value: "Yes" },
+          { label: "Usage/Application", value: "Biomedical Waste Collection" },
+          { label: "Brand", value: "Polywell" },
+          { label: "Model No", value: "PW90P" },
+          { label: "Dimensions", value: "L-35.0 X W-47.0 X H-73.5 cms" },
+          { label: "Colour Options", value: "Red, Yellow, Blue, Green, Black" },
+          { label: "Manufacturer", value: "Sangam Plastic Industries Pvt. Ltd." },
+        ],
+
+        image: [
+          {
+            src: "/product/90L Plastic Pedal Dustbin/1.webp",
+            alt: "90L Bio Pedal Bin Front View",
+          },
+          {
+            src: "/product/90L Plastic Pedal Dustbin/2.webp",
+            alt: "90L Bio Pedal Bin Side View",
+          },
+        ],
+      },
+
+
+
+
+      {
+        id: "10l-15l-20l-bio-waste-bin",
+        name: "10L, 15L & 20L Bio Waste Bin",
+
+        metaTitle:
+          "10L, 15L & 20L Bio Waste Bin | Biomedical Waste Bin Manufacturer | Sangam Plastic Industries",
+
+        metaDescription:
+          "Explore 10L, 15L and 20L Bio Waste Bins from Sangam Plastic Industries Pvt. Ltd. Designed with pedal-operated lids for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "PW10P / PW15P / PW20P",
+        price: 0,
+
+        color: ["red", "yellow", "blue", "green", "black"],
+
+        excerpt:
+          "The 10L, 15L & 20L Bio Waste Bin range offers compact and convenient pedal-operated waste collection solutions for hospitals, clinics, laboratories and healthcare facilities. Available in three capacity options to suit different waste management requirements.",
+
+        description: [
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              `The 10L, 15L & 20L Bio Waste Bin range from Sangam Plastic Industries Pvt. Ltd. is designed for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.`,
+
+              `As a trusted <a href="https://plasticdustbinmanufacturer.com" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer</strong></a>, Sangam Plastic Industries offers practical pedal-operated waste collection solutions for healthcare and institutional environments.`,
+
+              `These Bio Waste Bins feature a foot-operated pedal mechanism that allows users to open the lid without direct hand contact, helping maintain hygienic waste disposal practices.`,
+
+              `Available in three capacity options of 10 litres, 15 litres and 20 litres, this product range provides flexibility for different waste collection requirements and available installation spaces.`,
+
+              `The compact design makes these bins suitable for patient rooms, examination areas, clinics, laboratories, medical centres and other healthcare environments.`,
+
+              `Multiple colour options are available to support organised waste segregation according to applicable biomedical waste management requirements.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Available Capacity Options",
+          },
+          {
+            type: "ul",
+            items: [
+              `10L Bio Waste Bin – Model PW10P, suitable for compact waste collection requirements.`,
+
+              `15L Bio Waste Bin – Model PW15P, suitable for small and medium-sized healthcare spaces.`,
+
+              `20L Bio Waste Bin – Model PW20P, suitable for facilities requiring additional waste collection capacity.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              `Available in 10L, 15L and 20L capacity options to suit different waste collection requirements.`,
+
+              `Foot-operated pedal mechanism for convenient hands-free lid opening.`,
+
+              `Designed for hygienic biomedical waste collection in healthcare environments.`,
+
+              `Compact structure suitable for patient rooms, clinics, laboratories and medical facilities.`,
+
+              `Multiple colour options to support organised waste segregation practices.`,
+
+              `Practical design for everyday waste collection and disposal requirements.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              `Hospitals and healthcare facilities for designated biomedical waste collection.`,
+
+              `Clinics, nursing homes and medical centres requiring hygienic waste disposal solutions.`,
+
+              `Diagnostic centres and pathology laboratories for organised waste collection.`,
+
+              `Patient rooms, examination areas and medical treatment facilities.`,
+
+              `Medical colleges, healthcare institutions and research facilities.`,
+
+              `Other institutional environments requiring compact pedal-operated waste collection bins.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic as a Plastic Dustbin Manufacturer?",
+          },
+          {
+            type: "ul",
+            items: [
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <strong>Plastic Dustbin Manufacturer</strong> offering waste management products for healthcare, commercial and institutional applications.`,
+
+              `The company offers different capacities of pedal-operated dustbins and biomedical waste collection bins.`,
+
+              `Multiple capacity and colour options help customers select suitable products for their waste management requirements.`,
+
+              `The product range focuses on practical design, convenient operation and everyday waste collection needs.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. offers bulk supply options, competitive pricing and customer support for institutional and commercial buyers.`,
+
+              `With manufacturing experience and a wide product portfolio, the company serves customers looking for a reliable <a href="https://plasticdustbinmanufacturer.com/plastic-dustbin-manufacturer-in-delhi" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer in Delhi</strong></a>.`
+            ],
+          },
+        ],
+
+        specs: [
+          {
+            label: "Product Name",
+            value: "10L, 15L & 20L Bio Waste Bin",
+          },
+          {
+            label: "Available Capacities",
+            value: "10 L, 15 L, 20 L",
+          },
+          {
+            label: "Models",
+            value: "PW10P, PW15P, PW20P",
+          },
+          {
+            label: "Material",
+            value: "Plastic",
+          },
+          {
+            label: "Operation",
+            value: "Foot Operated",
+          },
+          {
+            label: "Usage/Application",
+            value: "Biomedical Waste Collection",
+          },
+          {
+            label: "Brand",
+            value: "PolyWell",
+          },
+          {
+            label: "10L Dimensions",
+            value: "26.8 x 24.2 x 28.5 cm",
+          },
+          {
+            label: "15L Dimensions",
+            value: "29 x 27.8 x 33.8 cm",
+          },
+          {
+            label: "20L Dimensions",
+            value: "To be confirmed",
+          },
+          {
+            label: "Colour Options",
+            value: "Red, Yellow, Blue, Green, Black",
+          },
+          {
+            label: "Manufacturer",
+            value: "Sangam Plastic Industries Pvt. Ltd.",
+          },
+        ],
+
+        image: [
+          {
+            src: "/10-15-20-2.webp",
+            alt: "10L 15L  20L  Bio Waste Bin Front View",
+          },
+
+        ],
+      },
+
+
+
+
+      {
+        id: "32l-40l-50l-bio-pedal-bin",
+        name: "32L, 40L & 50L Bio Pedal Bin",
+
+        metaTitle:
+          "32L, 40L & 50L Bio Pedal Bin | Biomedical Waste Bin Manufacturer | Sangam Plastic Industries",
+
+        metaDescription:
+          "Explore 32L, 40L and 50L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed with foot-operated mechanisms for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "PW32P / PW40P / PW50P",
+        price: 0,
+
+        color: [
+          "red",
+          "yellow",
+          "blue",
+          "green",
+          "black",
+          "white",
+          "gray",
+        ],
+
+        excerpt:
+          "The 32L, 40L & 50L Bio Pedal Bin range offers practical, hands-free biomedical waste collection solutions for hospitals, clinics, laboratories and healthcare facilities. Available in three capacity options to meet different waste management requirements.",
+
+        description: [
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              `The 32L, 40L & 50L Bio Pedal Bin range from Sangam Plastic Industries Pvt. Ltd. is designed for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <a href="https://plasticdustbinmanufacturer.com/" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer</strong></a> offering practical pedal-operated waste management solutions for healthcare, commercial and institutional applications.`,
+
+              `These Bio Pedal Bins feature a hands-free pedal mechanism that allows users to open the lid without directly touching it, helping reduce hand contact during waste disposal.`,
+
+              `Available in 32-litre, 40-litre and 50-litre capacities, this product range provides flexibility for different biomedical waste collection requirements and healthcare environments.`,
+
+              `The bins are suitable for patient care units, operation theatres, ICUs, laboratories, hospital corridors, clinics and other medical facilities requiring organised waste collection.`,
+
+              `Multiple colour options are available across the range to support organised waste segregation according to applicable biomedical waste management guidelines.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Available Capacity Options",
+          },
+          {
+            type: "ul",
+            items: [
+              `32L Bio Pedal Bin – Model PW32P, suitable for medium-capacity biomedical waste collection.`,
+
+              `40L Bio Pedal Bin – Model PW40P, suitable for healthcare facilities requiring additional waste collection capacity.`,
+
+              `50L Bio Pedal Bin – Model PW50P, suitable for larger waste collection requirements in hospitals and institutional environments.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              `Available in three capacity options: 32L, 40L and 50L.`,
+
+              `Foot-operated pedal mechanism for convenient hands-free lid opening.`,
+
+              `Designed for hygienic biomedical waste collection in healthcare environments.`,
+
+              `Practical plastic construction for regular waste collection requirements.`,
+
+              `Multiple colour options to support organised waste segregation practices.`,
+
+              `Suitable for hospitals, clinics, laboratories and institutional facilities.`,
+
+              `Different capacity options help accommodate varying waste collection requirements.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              `Hospitals and healthcare centres for designated biomedical waste collection.`,
+
+              `Operation theatres, ICUs and patient care units requiring organised waste disposal.`,
+
+              `Clinics, nursing homes and medical institutions for hygienic waste collection.`,
+
+              `Diagnostic centres, pathology laboratories and research facilities.`,
+
+              `Pharmaceutical companies and healthcare environments requiring dedicated waste collection arrangements.`,
+
+              `Institutional and commercial facilities requiring practical pedal-operated waste bins.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic as a Plastic Dustbin Manufacturer?",
+          },
+          {
+            type: "ul",
+            items: [
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <strong>Plastic Dustbin Manufacturer</strong> offering waste management products for healthcare, commercial and institutional applications.`,
+
+              `The company offers different capacities of pedal-operated dustbins and biomedical waste collection bins.`,
+
+              `Multiple capacity and colour options help customers select suitable products for their waste management requirements.`,
+
+              `The product range focuses on practical design, convenient operation and everyday waste collection needs.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. offers bulk supply options, competitive pricing and customer support for institutional and commercial buyers.`,
+
+              `With manufacturing experience and a wide product portfolio, the company serves customers looking for a reliable <a href="https://plasticdustbinmanufacturer.com/plastic-dustbin-manufacturer-in-delhi" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer in Delhi</strong></a>.`
+            ],
+          },
+        ],
+
+        specs: [
+          {
+            label: "Product Name",
+            value: "32L, 40L & 50L Bio Pedal Bin",
+          },
+          {
+            label: "Available Capacities",
+            value: "32 L, 40 L, 50 L",
+          },
+          {
+            label: "Model Numbers",
+            value: "PW32P, PW40P, PW50P",
+          },
+          {
+            label: "Material",
+            value: "Plastic",
+          },
+          {
+            label: "Operation",
+            value: "Foot Operated",
+          },
+          {
+            label: "Usage/Application",
+            value: "Biomedical Waste Collection",
+          },
+          {
+            label: "Brand",
+            value: "PolyWell",
+          },
+          {
+            label: "32L Dimensions",
+            value: "39.3 x 39.6 x 41.2 cm",
+          },
+          {
+            label: "40L Dimensions",
+            value: "To be confirmed",
+          },
+          {
+            label: "50L Dimensions",
+            value: "402 x 412 x 619 mm",
+          },
+          {
+            label: "Colour Options",
+            value: "Red, Yellow, Blue, Green, Black, White, Gray",
+          },
+          {
+            label: "Manufacturer",
+            value: "Sangam Plastic Industries Pvt. Ltd.",
+          },
+        ],
+
+        image: [
+          {
+            src: "/32-40-50.webp",
+            alt: "32L ,40L ,50L Bio Pedal Bin Front View",
+          },
+
+        ],
+      },
+
+
+      {
+        id: "65l-90l-bio-pedal-bins",
+        name: "65L & 90L Bio Pedal Bins",
+
+        metaTitle:
+          "65L & 90L Bio Pedal Bins | Biomedical Waste Bin Manufacturer | Sangam Plastic Industries",
+
+        metaDescription:
+          "Explore 65L and 90L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed with foot-operated mechanisms for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "PW65P / PW90P",
+        price: 0,
+
+        color: [
+          "red",
+          "yellow",
+          "blue",
+          "green",
+          "black",
+          "white",
+        ],
+
+        excerpt:
+          "The 65L & 90L Bio Pedal Bins offer high-capacity, hands-free waste collection solutions designed for hospitals, clinics, laboratories and healthcare facilities. Available in two capacity options for convenient biomedical waste management.",
+
+        description: [
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              `The 65L & 90L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. are designed for hygienic biomedical waste collection in hospitals, clinics, healthcare centres and medical institutions.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <a href="https://plasticdustbinmanufacturer.com/" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer</strong></a> offering practical waste management solutions for healthcare, commercial and institutional applications.`,
+
+              `These Bio Pedal Bins feature a hands-free pedal mechanism that allows users to open the lid without direct hand contact, helping maintain hygienic waste disposal practices.`,
+
+              `Available in 65-litre and 90-litre capacities, this product range provides flexibility for healthcare facilities with different biomedical waste collection requirements.`,
+
+              `The high-capacity design makes these bins suitable for hospitals, patient care units, operation theatres, ICUs, diagnostic laboratories, nursing stations and other medical facilities.`,
+
+              `The bins are available in multiple colour options to support organised waste segregation according to applicable biomedical waste management guidelines.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Available Capacity Options",
+          },
+          {
+            type: "ul",
+            items: [
+              `65L Bio Pedal Bin – Model PW65P, suitable for high-capacity biomedical waste collection in hospitals and healthcare facilities.`,
+
+              `90L Bio Pedal Bin – Model PW90P, suitable for larger waste collection requirements in hospitals, commercial healthcare spaces and institutional environments.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              `Available in two capacity options: 65L and 90L.`,
+
+              `Foot-operated pedal mechanism for convenient hands-free lid opening.`,
+
+              `Designed for hygienic biomedical waste collection and disposal.`,
+
+              `Practical plastic construction for regular waste collection requirements.`,
+
+              `Multiple colour options to support organised waste segregation practices.`,
+
+              `Suitable for hospitals, clinics, laboratories and large healthcare facilities.`,
+
+              `High-capacity design for environments with regular waste collection requirements.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              `Hospitals and healthcare centres for designated biomedical waste collection.`,
+
+              `Operation theatres, ICUs and patient care units requiring organised waste disposal.`,
+
+              `Clinics, nursing homes and medical institutions for hygienic waste collection.`,
+
+              `Diagnostic centres, pathology laboratories and research facilities.`,
+
+              `Pharmaceutical companies and healthcare environments requiring dedicated waste collection arrangements.`,
+
+              `Commercial and institutional facilities requiring high-capacity pedal-operated waste bins.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic as a Plastic Dustbin Manufacturer?",
+          },
+          {
+            type: "ul",
+            items: [
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <strong>Plastic Dustbin Manufacturer</strong> offering waste management products for healthcare, commercial and institutional applications.`,
+
+              `The company offers different capacities of pedal-operated dustbins and biomedical waste collection bins.`,
+
+              `Multiple capacity and colour options help customers select suitable products for their waste management requirements.`,
+
+              `The product range focuses on practical design, convenient operation and everyday waste collection needs.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. offers bulk supply options, competitive pricing and customer support for institutional and commercial buyers.`,
+
+              `With manufacturing experience and a wide product portfolio, the company serves customers looking for a reliable <a href="https://plasticdustbinmanufacturer.com/plastic-dustbin-manufacturer-in-delhi" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline text-blue-600"><strong>Plastic Dustbin Manufacturer in Delhi</strong></a>.`
+            ],
+          },
+        ],
+
+        specs: [
+          {
+            label: "Product Name",
+            value: "65L & 90L Bio Pedal Bins",
+          },
+          {
+            label: "Available Capacities",
+            value: "65 L, 90 L",
+          },
+          {
+            label: "Model Numbers",
+            value: "PW65P, PW90P",
+          },
+          {
+            label: "Material",
+            value: "Plastic",
+          },
+          {
+            label: "Operation",
+            value: "Foot Operated",
+          },
+          {
+            label: "Usage/Application",
+            value: "Biomedical Waste Collection",
+          },
+          {
+            label: "Brand",
+            value: "PolyWell",
+          },
+          {
+            label: "65L Dimensions",
+            value: "To be confirmed",
+          },
+          {
+            label: "90L Dimensions",
+            value: "35 x 47 x 73.5 cm",
+          },
+          {
+            label: "Colour Options",
+            value: "Red, Yellow, Blue, Green, Black, White",
+          },
+          {
+            label: "Manufacturer",
+            value: "Sangam Plastic Industries Pvt. Ltd.",
+          },
+        ],
+
+        image: [
+          {
+            src: "/65-90.webp",
+            alt: "65L , 90L Bio Pedal Bin Front View",
+          },
+
+        ],
+      },
+
+
+
+
+      {
+        id: "80l-120l-240l-bio-pedal-bin",
+        name: "80L, 120L & 240L Bio Pedal Bin",
+
+        metaTitle:
+          "80L, 120L & 240L Bio Pedal Bin | Biomedical Waste Bin Manufacturer | Sangam Plastic Industries",
+
+        metaDescription:
+          "Explore 80L, 120L and 240L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed for organised biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
+
+        model: "PW80CP / PW120CP / Generic",
+        price: 0,
+
+        color: ["red", "yellow", "blue", "green", "black"],
+
+        excerpt:
+          "The 80L, 120L & 240L Bio Pedal Bin range offers high-capacity waste collection solutions for hospitals, clinics, laboratories and healthcare facilities. Available in multiple capacities to support different biomedical waste management requirements.",
+
+        description: [
+          {
+            type: "h2",
+            text: "Product Overview",
+          },
+          {
+            type: "ul",
+            items: [
+              `The 80L, 120L & 240L Bio Pedal Bin range from Sangam Plastic Industries Pvt. Ltd. is designed for organised biomedical waste collection in hospitals, clinics, laboratories, healthcare centres and institutional environments.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <a href="https://plasticdustbinmanufacturer.com/" target="_blank" rel="noopener noreferrer" class="font-bold text-blue-600 hover:underline"><strong>Plastic Dustbin Manufacturer</strong></a> offering practical waste management solutions for healthcare, commercial and institutional applications.`,
+
+              `The range includes central pedal-operated wheeled bins in 80L and 120L capacities, designed to support hands-free waste disposal and convenient movement within healthcare facilities.`,
+
+              `The 240L option provides a larger-capacity wheeled waste collection solution for facilities requiring bulk waste handling and organised disposal arrangements.`,
+
+              `Available in three capacity options, these Bio Waste Bins help healthcare facilities choose suitable waste collection solutions according to their space and operational requirements.`,
+
+              `Multiple colour options are available across the range to support organised waste segregation according to applicable biomedical waste management guidelines.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Available Capacity Options",
+          },
+          {
+            type: "ul",
+            items: [
+              `80L Bio Pedal Bin – Model PW80CP, featuring a central pedal mechanism and wheeled design for convenient biomedical waste collection.`,
+
+              `120L Bio Pedal Bin – Model PW120CP, designed for higher-capacity waste collection with a central pedal mechanism and wheeled construction.`,
+
+              `240L Bio Waste Bin – Large-capacity wheeled bin designed for bulk waste collection in hospitals and institutional environments.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Key Features",
+          },
+          {
+            type: "ul",
+            items: [
+              `Available in three capacity options: 80L, 120L and 240L.`,
+
+              `Central pedal-operated mechanism available in the 80L and 120L models for hands-free lid operation.`,
+
+              `Wheeled construction for convenient movement and handling.`,
+
+              `Designed for organised biomedical waste collection in healthcare environments.`,
+
+              `Multiple colour options across the range to support waste segregation practices.`,
+
+              `High-capacity options suitable for hospitals, clinics, laboratories and institutional facilities.`,
+
+              `Different bin sizes help accommodate varying waste collection volumes and operational requirements.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications",
+          },
+          {
+            type: "ul",
+            items: [
+              `Hospitals and healthcare centres for designated biomedical waste collection.`,
+
+              `Operation theatres, ICUs, nursing stations and patient care units.`,
+
+              `Clinics, nursing homes and medical institutions requiring organised waste disposal.`,
+
+              `Diagnostic centres, pathology laboratories and research facilities.`,
+
+              `Pharmaceutical companies and healthcare environments requiring dedicated waste collection arrangements.`,
+
+              `Commercial, institutional and public utility facilities requiring large-capacity wheeled waste bins.`
+            ],
+          },
+          {
+            type: "h2",
+            text: "Why Choose Sangam Plastic as a Plastic Dustbin Manufacturer?",
+          },
+          {
+            type: "ul",
+            items: [
+              `Sangam Plastic Industries Pvt. Ltd. is a trusted <strong>Plastic Dustbin Manufacturer</strong> offering waste management products for healthcare, commercial and institutional applications.`,
+
+              `The company offers different capacities of pedal-operated and wheeled biomedical waste bins.`,
+
+              `Multiple capacity and colour options help customers select suitable products for their waste management requirements.`,
+
+              `The product range focuses on practical design, convenient handling and everyday waste collection needs.`,
+
+              `Sangam Plastic Industries Pvt. Ltd. offers bulk supply options, competitive pricing and customer support for institutional and commercial buyers.`,
+
+              `With manufacturing experience and a wide product portfolio, the company serves customers looking for a reliable <a href="https://plasticdustbinmanufacturer.com/plastic-dustbin-manufacturer-in-delhi" target="_blank" rel="noopener noreferrer" class="font-bold text-blue-600 hover:underline"><strong>Plastic Dustbin Manufacturer in Delhi</strong></a>.`
+            ],
+          },
+        ],
+
+        specs: [
+          {
+            label: "Product Name",
+            value: "80L, 120L & 240L Bio Pedal Bin",
+          },
+          {
+            label: "Available Capacities",
+            value: "80 L, 120 L, 240 L",
+          },
+          {
+            label: "Model Numbers",
+            value: "PW80CP, PW120CP, Generic",
+          },
+          {
+            label: "Material",
+            value: "Plastic",
+          },
+          {
+            label: "Operation",
+            value: "Central Pedal (80L & 120L)",
+          },
+          {
+            label: "Structure",
+            value: "Wheeled Bin",
+          },
+          {
+            label: "Usage/Application",
+            value: "Biomedical Waste Collection",
+          },
+          {
+            label: "Brand",
+            value: "PolyWell",
+          },
+          {
+            label: "Colour Options",
+            value: "Red, Yellow, Blue, Green, Black",
+          },
+          {
+            label: "Manufacturer",
+            value: "Sangam Plastic Industries Pvt. Ltd.",
+          },
+        ],
+
+        image: [
+          {
+            src: "/80-120-240.webp",
+            alt: "80L, 120L & 240L Bio Pedal Bin Side View",
+          },
+        ],
+      },
+
+
+
+      {
+        id: "customized-bio-medical-dustbin",
+        name: "Customized Bio Medical Dustbin",
+        metaTitle:
+          "Customized Bio Medical Dustbin Manufacturer | PolyWell | Sangam Plastic Industries",
+        metaDescription:
+          "Buy Customized Bio Medical Dustbins from Sangam Plastic Industries Pvt. Ltd. Customizable plastic bins for hospitals, clinics, laboratories and healthcare facilities.",
+        model: "Customized",
+        price: 0,
+        color: ["Red", "Yellow", "Blue", "Green", "Black"],
+        excerpt:
+          "Customized Bio Medical Dustbins designed for hospitals, clinics, laboratories and healthcare facilities, with flexible options for capacity, colour and product specifications.",
+        description: [
+          {
+            type: "h2",
+            text: "Customized Bio Medical Dustbin for Healthcare Facilities",
+          },
+          {
+            type: "p",
+            text: "The <strong>Customized Bio Medical Dustbin</strong> from <strong>Sangam Plastic Industries Pvt. Ltd.</strong> is designed for hospitals, clinics, nursing homes, diagnostic centres and laboratories that require practical biomedical waste collection solutions. These bins can be customized according to specific requirements, including capacity, colour and design preferences.",
+          },
+          {
+            type: "p",
+            text: "Manufactured under the <strong>PolyWell</strong> brand, customized bio medical dustbins provide a convenient solution for organizing waste collection areas. Different colour options can support waste segregation practices according to applicable biomedical waste management guidelines.",
+          },
+          {
+            type: "h2",
+            text: "Customization Options",
+          },
+          {
+            type: "ul",
+            items: [
+              "Customizable bin capacity as per requirement",
+              "Multiple colour options for waste segregation",
+              "Customized product design and specifications",
+              "Suitable for hospitals, clinics and laboratories",
+              "Options based on application and installation requirements",
+            ],
+          },
+          {
+            type: "h2",
+            text: "Applications of Customized Bio Medical Dustbins",
+          },
+          {
+            type: "p",
+            text: "Customized bio medical dustbins are suitable for healthcare environments where organized waste collection is essential. They can be used in hospitals, medical colleges, nursing homes, pathology laboratories, diagnostic centres, clinics and other healthcare facilities.",
+          },
+          {
+            type: "h2",
+            text: "Why Choose PolyWell Customized Bio Medical Dustbins?",
+          },
+          {
+            type: "ul",
+            items: [
+              "Customization according to specific requirements",
+              "Multiple colour and capacity options",
+              "Suitable for different healthcare environments",
+              "Manufactured by Sangam Plastic Industries Pvt. Ltd.",
+              "Designed to support organized biomedical waste collection",
+            ],
+          },
+        ],
+        specs: [
+          { label: "Product Name", value: "Customized Bio Medical Dustbin" },
+          { label: "Product Type", value: "Biomedical Waste Bin" },
+          { label: "Material", value: "Plastic (subject to confirmation)" },
+          { label: "Capacity", value: "As per customization" },
+          { label: "Colour", value: "As per requirement" },
+          { label: "Design", value: "Customizable" },
+          { label: "Usage/Application", value: "Hospitals, Clinics, Laboratories" },
+          { label: "Brand", value: "PolyWell" },
+          { label: "Manufacturer", value: "Sangam Plastic Industries Pvt. Ltd." },
+        ],
+        image: [
+          {
+            src: "/customized.webp",
+            alt: "Customized Bio Medical Dustbin Manufacturer - PolyWell",
+          },
+
+        ],
+      }
 
 
     ]
@@ -10217,3 +12361,4 @@ export const serviceLocations = [
   { href: "/plastic-dustbin-manufacturer-in-anand", label: "Anand", id: 99 },
   { href: "/plastic-dustbin-manufacturer-in-rewari", label: "Rewari", id: 100 },
 ];
+

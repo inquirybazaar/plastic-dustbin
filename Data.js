@@ -9753,6 +9753,8 @@ export const categories = [
 
         model: "Plastic Hospital Sharp Containers",
 
+        price:300,
+
         excerpt:
           "Plastic Hospital Sharp Containers are designed for safe collection and disposal of used needles, syringes, blades and lancets. Manufactured using durable puncture-resistant plastic, their rectangular design and high-visibility yellow color support hygienic biomedical waste management.",
 
@@ -9860,6 +9862,7 @@ export const categories = [
           "Buy Plastic Sharp Disposal Containers manufactured by Sangam Plastic Industries. Durable puncture-resistant red plastic containers with an open-top design for safe disposal of needles, syringes, blades and other biomedical sharps.",
 
         model: "Plastic Sharp Disposal Containers",
+        price:250,
 
         excerpt:
           "Plastic Sharp Disposal Containers are designed for safe collection and disposal of used needles, syringes, lancets and blades. Manufactured using puncture-resistant plastic, their open-top structure and stable square design support convenient biomedical waste handling.",
@@ -9975,6 +9978,8 @@ export const categories = [
           "Buy Customised Size Sharp Containers manufactured by Sangam Plastic Industries. Custom-designed plastic sharps disposal containers for safe collection of needles, syringes, blades and other biomedical waste, available in different sizes and capacities.",
 
         model: "Customised Size Sharp Container",
+
+        price:350,
 
         excerpt:
           "Customised Size Sharp Containers are designed to meet specific biomedical waste disposal requirements of hospitals, clinics and healthcare facilities. Available in different sizes and capacities, these containers provide a practical solution for collecting and managing used needles, syringes, lancets, blades and other medical sharps.",

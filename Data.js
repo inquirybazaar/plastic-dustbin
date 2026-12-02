@@ -10677,6 +10677,8 @@ export const categories = [
 
         model: "PW10P / PW15P / PW20P",
 
+        price:625,
+
 
         color: ["red", "yellow", "blue", "green", "black"],
 
@@ -10854,6 +10856,7 @@ export const categories = [
           "Explore 32L, 40L and 50L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed with foot-operated mechanisms for hygienic biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
 
         model: "PW32P / PW40P / PW50P",
+        price:2100,
 
 
         color: [
@@ -11041,6 +11044,8 @@ export const categories = [
 
         model: "PW65P / PW90P",
 
+        price:2000,
+
 
         color: [
           "red",
@@ -11221,6 +11226,8 @@ export const categories = [
           "Explore 80L, 120L and 240L Bio Pedal Bins from Sangam Plastic Industries Pvt. Ltd. Designed for organised biomedical waste collection in hospitals, clinics, laboratories and healthcare facilities.",
 
         model: "PW80CP / PW120CP / Generic",
+
+        price:3250,
 
 
         color: ["red", "yellow", "blue", "green", "black"],
@@ -11945,6 +11952,7 @@ export const categories = [
         metaDescription:
           "Buy Customized Bio Medical Dustbins from Sangam Plastic Industries Pvt. Ltd. Customizable plastic bins for hospitals, clinics, laboratories and healthcare facilities.",
         model: "Customized",
+        price:450,
 
         color: ["Red", "Yellow", "Blue", "Green", "Black"],
         excerpt:

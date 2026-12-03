@@ -225,10 +225,15 @@ Contact: ${phone}`;
                   <h4 className="text-lg font-semibold text-[#0B2545] mb-1">
                     Address:
                   </h4>
-                  <p className="text-black text-lg leading-snug">
+                  <a
+                    href="https://www.google.com/maps?cid=7750430781503441740&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-black text-lg leading-snug hover:underline"
+                  >
                     Address - 110, Satya Bhawan, 36 Community Center, Wazirpur
                     Industrial Area, New Delhi-110052
-                  </p>
+                  </a>
                 </div>
               </div>
 
@@ -254,7 +259,12 @@ Contact: ${phone}`;
                   <h4 className="text-lg font-semibold text-[#0B2545] mb-1">
                     Email:
                   </h4>
-                  <p className="text-lg text-black">info@polywell.co.in</p>
+                  <a
+                    href="mailto:info@polywell.co.in"
+                    className="text-lg text-black hover:underline"
+                  >
+                    info@polywell.co.in
+                  </a>
                 </div>
               </div>
             </div>

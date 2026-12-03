@@ -67,14 +67,14 @@ export default function Header() {
             <LuPhoneCall size={20} />
           </a>
           <a
-            href="https://wa.link/5alazl"
+            href="https://wa.me/918810422935"
             className="sm:hidden bg-white p-2 rounded-xl text-[#0F5D3F]"
           >
             <LiaWhatsapp size={22} />
           </a>
 
           <a
-            href="https://wa.link/5alazl"
+            href="https://wa.me/918810422935"
             className="hidden md:block bg-white p-2 rounded-xl text-[#0F5D3F]"
           >
             <LiaWhatsapp size={26} />

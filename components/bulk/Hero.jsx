@@ -69,7 +69,7 @@ export default function Hero() {
               </button>
 
               <a
-                href="https://wa.link/5alazl"
+                href="https://wa.me/918810422935"
                 className="flex items-center justify-center gap-2 rounded-lg bg-[#16241F] px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-[#23362f]"
               >
                 WhatsApp Bulk

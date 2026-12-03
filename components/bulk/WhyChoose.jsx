@@ -218,7 +218,7 @@ export default function WhyChoose() {
 
         <div className=" mt-10 flex justify-center items-center">
           <Link
-            href="https://wa.link/5alazl"
+            href="https://wa.me/918810422935"
             className="bg-green-500 py-3 md:w-[35%] bg-gray-50 text-center text-white whitespace-nowrap px-12 font-semibold rounded-full shadow hover:bg-green-600  transition hover:border "
           >
             Check Bulk Prices Instantly

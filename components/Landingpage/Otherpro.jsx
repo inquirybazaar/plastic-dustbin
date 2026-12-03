@@ -70,7 +70,7 @@ export default function ProductsManufacturing({ inquiry, setIsOpen }) {
 
                   {/* WhatsApp Button */}
                   <a
-                                href="https://wa.link/5alazl"
+                                href="https://wa.me/918810422935"
 
                     target="_blank"
                     rel="noopener noreferrer"
@@ -107,7 +107,7 @@ export default function ProductsManufacturing({ inquiry, setIsOpen }) {
 
                   {/* WhatsApp Button */}
                   <a
-                    href="https://wa.link/5alazl"
+                    href="https://wa.me/918810422935"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-block bg-white text-green-600 font-semibold px-4 py-2 rounded-md hover:bg-green-100 transition"

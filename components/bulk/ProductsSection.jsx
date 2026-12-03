@@ -179,7 +179,7 @@ function Card({ item }) {
               MIN. ORDER: 100 UNITS
             </span>
             <a
-  href="https://wa.link/5alazl"
+  href="https://wa.me/918810422935"
   target="_blank"
   rel="noopener noreferrer"
    onClick={(e) => e.stopPropagation()}

@@ -8,7 +8,7 @@ const Whatsapp = () => {
     <>
       {/* WhatsApp Floating Button (Right side) */}
       <a onClick={() => handleWhatsappClick({ source: "Website home page", obj: "N/A" })}
-        href="https://wa.link/5alazl"
+        href="https://wa.me/918810422935"
 
         target="_blank"
         rel="noopener noreferrer"

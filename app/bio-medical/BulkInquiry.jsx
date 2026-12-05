@@ -1,0 +1,30 @@
+import BulkCTA from '@/components/bio/BulkCTA'
+import BulkEnquiry from '@/components/bio/BulkEnquiry'
+import Header from '@/components/bio/Header'
+import Hero from '@/components/bio/Hero'
+import ProductsSection from '@/components/bio/ProductsSection'
+import StatsSection from '@/components/bio/StatsSection'
+import TestimonialsModern from '@/components/bio/TestimonialsModern'
+import WhyChoose from '@/components/bio/WhyChoose'
+import WhyChoose2 from '@/components/bio/WhyChoose2'
+import Certificates from '@/components/Landingpage/Certificates'
+import FooterInquiry from '@/components/Landingpage/FooterInquiry'
+import React from 'react'
+
+export default function BulkInquiry() {
+  return (
+    <>
+    <Header/>
+    <Hero/>
+    <StatsSection/>
+    <Certificates/>
+    <ProductsSection/>
+    <WhyChoose/>
+    <BulkEnquiry/>
+    <WhyChoose2/>
+    <TestimonialsModern/>
+    <BulkCTA/>
+    <FooterInquiry />
+    </>
+  )
+}

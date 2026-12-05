@@ -14,7 +14,7 @@ export default function ProductPage({ params }) {
   const [isFormOpen, setIsFormOpen] = useState(false);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setIsFormOpen(true), 1500);
+    const timer = window.setTimeout(() => setIsFormOpen(true), 5000);
     return () => window.clearTimeout(timer);
   }, [productId]);
 

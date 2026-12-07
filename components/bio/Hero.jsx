@@ -22,7 +22,7 @@ export default function Hero() {
 
             {/* Heading */}
             <h1 className="text-3xl font-black lg:leading-12 text-[#16241F]  lg:text-5xl">
-              Bulk Plastic Dustbins.
+              Bulk Bio Medical Bins.
               <br />
               <span className="text-lime-700">Factory-Direct</span>{" "}
               <span className="text-[#16241F]">Pricing.</span>
@@ -30,10 +30,7 @@ export default function Hero() {
 
             {/* Description */}
             <p className="mt-4 lg:mt-6 max-w-xl text-lg md:leading-9 text-slate-600">
-              We manufacture premium plastic dustbins and waste-management
-              solutions for municipalities, hospitals, industries and
-              distributors across India. GeM-approved, tender-ready and built
-              for large-scale supply.
+              We manufacture high-grade, color-coded bio-medical waste bins for hospitals, clinics, diagnostic labs, and healthcare distributors across India. GeM-approved and ready for large-scale bulk supply.
             </p>
 
             {/* Notice Card */}

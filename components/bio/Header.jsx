@@ -36,7 +36,7 @@ export default function Header() {
         <div className="flex items-center gap-2  md:gap-3">
           {/* Phone */}
           <a
-            href="tel:+918810422935"
+            href="tel:+919810057441"
             className="hidden sm:flex items-center gap-2 text-white hover:text-lime-300 transition text-sm md:text-base"
           >
             <svg
@@ -55,13 +55,13 @@ export default function Header() {
             </svg>
 
             <span className="font-medium whitespace-nowrap">
-              +91 88104 22935
+              +91 98100 57441
             </span>
           </a>
 
           {/* Mobile Phone Icon Only */}
           <a
-            href="tel:+918810422935"
+            href="tel:+919810057441"
             className="sm:hidden bg-white p-2 rounded-xl text-[#0F5D3F]"
           >
             <LuPhoneCall size={20} />

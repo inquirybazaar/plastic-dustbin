@@ -37,10 +37,10 @@ export default function BulkCTA() {
 
           {/* Call Button */}
           <a
-            href="tel:+918810422935"
+            href="tel:+919810057441"
             className="border border-white text-white px-8 py-3 rounded-md hover:bg-white hover:text-black transition w-full sm:w-auto text-center"
           >
-            CALL +91 88104 22935
+            CALL +91 98100 57441
           </a>
         </div>
       </div>

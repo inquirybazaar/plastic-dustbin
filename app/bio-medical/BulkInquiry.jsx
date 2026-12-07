@@ -1,5 +1,7 @@
+import BioWasteBins from '@/components/bio/BioWasteBins'
 import BulkCTA from '@/components/bio/BulkCTA'
 import BulkEnquiry from '@/components/bio/BulkEnquiry'
+import CustomBioMedicalBins from '@/components/bio/CustomBioMedicalBins'
 import Header from '@/components/bio/Header'
 import Hero from '@/components/bio/Hero'
 import ProductsSection from '@/components/bio/ProductsSection'
@@ -18,7 +20,9 @@ export default function BulkInquiry() {
     <Hero/>
     <StatsSection/>
     <Certificates/>
+    <BioWasteBins/>
     <ProductsSection/>
+    <CustomBioMedicalBins/>
     <WhyChoose/>
     <BulkEnquiry/>
     <WhyChoose2/>

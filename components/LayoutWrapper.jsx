@@ -14,6 +14,7 @@ export default function LayoutWrapper({ children }) {
     pathname.startsWith("/login") ||
     pathname.startsWith("/inquiry") ||
     pathname.startsWith("/home2") ||
+    pathname.startsWith("/bio-medical") ||
     pathname.startsWith("/bulk-inquiry");
   const isHomePage = pathname === "/";
 

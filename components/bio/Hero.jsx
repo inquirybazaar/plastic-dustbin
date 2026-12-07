@@ -15,7 +15,7 @@ export default function Hero() {
           {/* Left Content */}
           <div>
             {/* Top Label */}
-            <div className="mb-6 flex items-center gap-3 text-sm uppercase tracking-[0.3em] text-amber-700">
+            <div className="hidden md:block mb-6 flex items-center gap-3 text-sm uppercase tracking-[0.3em] text-amber-700">
               <span className="h-[2px] w-10 bg-amber-700"></span>
               <span>Plastic Dustbin Manufacturer • Est. 1988</span>
             </div>
@@ -29,12 +29,12 @@ export default function Hero() {
             </h1>
 
             {/* Description */}
-            <p className="mt-4 lg:mt-6 max-w-xl text-lg md:leading-9 text-slate-600">
+            <p className="mt-4 lg:mt-6 max-w-xl leading-6 text-lg md:leading-9 text-slate-600">
               We manufacture high-grade, color-coded bio-medical waste bins for hospitals, clinics, diagnostic labs, and healthcare distributors across India. GeM-approved and ready for large-scale bulk supply.
             </p>
 
             {/* Notice Card */}
-            <div className="mt-5 md:mt-10 rounded-xl border border-neutral-300 bg-white shadow-sm">
+            <div className="hidden md:block mt-5 md:mt-10 rounded-xl border border-neutral-300 bg-white shadow-sm">
               <div className="border-l-4 border-lime-700 p-4 lg:p-6">
                 <div className="flex items-start gap-4">
                   <div className="flex h-10 w-10 items-center p-2 justify-center rounded-lg bg-amber-100 text-xl">
@@ -55,11 +55,25 @@ export default function Hero() {
               </div>
             </div>
 
+
+             <div className="relative md:hiden mt-4">
+            {/* Shadow Card */}
+            <div className="absolute inset-4   lg:w-[590px] right-2  lg:h-[505px] top-6 rounded-2xl bg-[#24443A]"></div>
+
+            <div className="relative overflow-hidden rounded-3xl bg-white shadow-2xl">
+              <img
+                src="/realimg2.webp"
+                alt="Plastic Dustbins"
+                className="h-[300px] w-full object-contain sm:h-[450px] lg:h-[500px]"
+              />
+            </div>
+          </div>
+
             {/* Buttons */}
-            <div className="mt-5 md:mt-10 flex flex-col gap-4 sm:flex-row">
+            <div className="mt-5 md:mt-10 flex md:flex-col justify-between gap-2 md:gap-4 sm:flex-row">
               <button
                 onClick={() => setIsOpen(true)}
-                className="flex items-center justify-center gap-2 rounded-lg bg-lime-700 px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-lime-900"
+                className="flex text-sm md:text-sm items-center justify-center gap-1 rounded-lg bg-lime-700 px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-lime-900"
               >
                 Get Bulk Pricing
                 <ArrowDown size={18} />
@@ -67,7 +81,7 @@ export default function Hero() {
 
               <a
                 href="https://wa.me/918810422935"
-                className="flex items-center justify-center gap-2 rounded-lg bg-[#16241F] px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-[#23362f]"
+                className="flex text-sm md:text-sm items-center justify-center gap-1 rounded-lg bg-[#16241F] px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-[#23362f]"
               >
                 WhatsApp Bulk
                 <SiWhatsapp size={18} />
@@ -76,15 +90,15 @@ export default function Hero() {
           </div>
 
           {/* Right Image */}
-          <div className="relative">
+          <div className="relative hidden md:block">
             {/* Shadow Card */}
             <div className="absolute inset-4   lg:w-[590px] right-2  lg:h-[505px] top-6 rounded-2xl bg-[#24443A]"></div>
 
             <div className="relative overflow-hidden rounded-3xl bg-white shadow-2xl">
               <img
-                src="/customized.webp"
+                src="/realimg2.webp"
                 alt="Plastic Dustbins"
-                className="h-[300px] w-full object-cover sm:h-[450px] lg:h-[500px]"
+                className="h-[300px] w-full object-contain sm:h-[450px] lg:h-[500px]"
               />
             </div>
           </div>

@@ -23,7 +23,7 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function CustomBioMedicalBins({
   whatsappNumber = "918810422935",
   phoneNumber = "+919810057441",
-  productImage = "/customized.webp",
+  productImage = "/realimg.webp",
   productsLink = "/categories/bio-medical-waste-bin",
 }) {
   const [formData, setFormData] = useState({
@@ -192,7 +192,7 @@ export default function CustomBioMedicalBins({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="relative flex flex-col justify-center overflow-hidden rounded-[24px] bg-[#104f38] p-5 text-white sm:p-8 lg:p-10"
+            className="hidden md:block relative  flex-col justify-center overflow-hidden rounded-[24px] bg-[#104f38] p-5 text-white sm:p-8 lg:p-10"
           >
             {/* Background Decorations */}
             <div className="pointer-events-none absolute -right-28 -top-28 h-80 w-80 rounded-full border-[35px] border-white/5" />

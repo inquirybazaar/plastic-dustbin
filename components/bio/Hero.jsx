@@ -11,7 +11,7 @@ export default function Hero() {
   return (
     <section className="bg-[#F5F6EF] py-8 mt-15 md:mt-20 lg:py-14">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="grid items-center gap-14 lg:grid-cols-2">
+        <div className="grid items-center gap-5 md:gap-14 lg:grid-cols-2">
           {/* Left Content */}
           <div>
             {/* Top Label */}
@@ -34,7 +34,7 @@ export default function Hero() {
             </p>
 
             {/* Notice Card */}
-            <div className="mt-10 rounded-xl border border-neutral-300 bg-white shadow-sm">
+            <div className="mt-5 md:mt-10 rounded-xl border border-neutral-300 bg-white shadow-sm">
               <div className="border-l-4 border-lime-700 p-4 lg:p-6">
                 <div className="flex items-start gap-4">
                   <div className="flex h-10 w-10 items-center p-2 justify-center rounded-lg bg-amber-100 text-xl">
@@ -56,7 +56,7 @@ export default function Hero() {
             </div>
 
             {/* Buttons */}
-            <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+            <div className="mt-5 md:mt-10 flex flex-col gap-4 sm:flex-row">
               <button
                 onClick={() => setIsOpen(true)}
                 className="flex items-center justify-center gap-2 rounded-lg bg-lime-700 px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-lime-900"

@@ -39,7 +39,7 @@ export default function ProductsSection() {
           — BIO MEDICAL WASTE MANAGEMENT PRODUCTS
         </p>
 
-        <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-10 leading-tight">
+        <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-5 md:mb-10 leading-tight">
           Safer biomedical waste solutions. <br /> Supplied at scale.
         </h2>
 
@@ -186,7 +186,7 @@ function Card({ item, onOpenEnquiry }) {
               {item.title}
             </h3>
 
-        <p className="hidden md:block line-clamp-2! text-sm text-white mb-3 md:mb-4">
+        <p className="hidden! md:block line-clamp-2! text-sm text-white mb-3 md:mb-4">
   {item.desc}
 </p>
           </div>

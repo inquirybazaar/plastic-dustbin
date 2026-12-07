@@ -52,15 +52,15 @@ export default function WhyChoose2() {
   ];
 
   return (
-    <section className="bg-[#0c2b22] text-white py-16 px-6 md:px-12 lg:px-20">
+    <section className="bg-[#0c2b22] text-white py-6 md:py-12 px-6 md:px-12 lg:px-20">
       
       {/* Top Label */}
-      <p className="text-xs tracking-[0.3em] text-yellow-500 mb-6 uppercase">
+      <p className="text-xs tracking-[0.3em] text-yellow-500 mb-3 md:mb-6 uppercase">
         — Why Institutional Buyers Choose Polywell
       </p>
 
       {/* Heading */}
-      <h2 className="text-3xl md:text-5xl font-extrabold leading-tight max-w-3xl mb-12">
+      <h2 className="text-3xl md:text-5xl font-extrabold leading-tight max-w-3xl mb-5 md:mb-12">
         Scale, compliance and execution certainty since 1988.
       </h2>
 

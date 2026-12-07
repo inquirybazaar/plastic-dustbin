@@ -55,7 +55,7 @@ export default function WhyChoose() {
     <section className="bg-[#f4f6f3] py-8 md:py-12 px-4 md:px-8">
       <div className="max-w-6xl mx-auto px-2 sm:px-4">
         {/* 2 Column Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-0 md:gap-12 items-start">
           {/* LEFT SIDE (Heading) */}
           <div>
             <p className="text-[10px] sm:text-xs md:text-sm tracking-[0.15em] md:tracking-[0.2em] text-[#a67c52] mb-3 sm:mb-4 uppercase">
@@ -69,7 +69,7 @@ export default function WhyChoose() {
         md:text-5xl 
         font-bold 
         text-[#1e2d24] 
-        leading-snug md:leading-tight
+        md:leading-snug md:leading-tight
       "
             >
               You won the tender. Now you need a supplier who won't cost you the
@@ -137,10 +137,10 @@ export default function WhyChoose() {
         </div>
       </div>
 
-      <section className="bg-[#f4f6f3] pt-16 px-4 md:px-12">
+      <section className="bg-[#f4f6f3] pt-6 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
           {/* Heading */}
-          <h2 className="text-2xl md:text-4xl font-bold text-[#1e2d24] mb-8">
+          <h2 className="text-2xl md:text-4xl font-bold text-[#1e2d24] mb-4 md:mb-8">
             Our Categories
           </h2>
 
@@ -216,7 +216,7 @@ export default function WhyChoose() {
           </div>
         </div>
 
-        <div className=" mt-10 flex justify-center items-center">
+        <div className=" mt-5 md:mt-10 flex justify-center items-center">
           <Link
             href="https://wa.me/918810422935"
             className="bg-green-500 py-3 md:w-[35%] bg-gray-50 text-center text-white whitespace-nowrap px-12 font-semibold rounded-full shadow hover:bg-green-600  transition hover:border "

@@ -311,7 +311,7 @@ export default function BioWasteBins({
   return (
     <section
       id="bio-waste-bins"
-      className="relative overflow-hidden bg-[#f4f7f4] py-8 sm:py-14 lg:py-16"
+      className="relative overflow-hidden bg-[#f4f7f4] pt-8 pb-4 sm:py-14 lg:py-16"
     >
       {/* Background Decorations */}
       <div className="pointer-events-none absolute -right-40 -top-40 h-[450px] w-[450px] rounded-full border-[50px] border-[#e9f0ea]" />
@@ -420,7 +420,7 @@ export default function BioWasteBins({
           viewport={{ once: true }}
           variants={fadeUp}
           transition={{ duration: 0.6 }}
-          className="mt-5 grid grid-cols-1 gap-3 border-t border-[#104f38]/10 pt-5 sm:mt-8 sm:grid-cols-3 sm:gap-5 sm:pt-7"
+          className="mt-5 grid grid-cols-1 gap-2 border-t border-[#104f38]/10 pt-2 sm:mt-8 sm:grid-cols-3 sm:gap-5 sm:pt-7"
         >
           {benefits.map((benefit) => {
             const Icon = benefit.icon;
@@ -428,7 +428,7 @@ export default function BioWasteBins({
             return (
               <div
                 key={benefit.title}
-                className="group flex items-center gap-3 rounded-xl border border-[#dce7df] bg-white p-3 transition-all duration-300 hover:border-[#25a45e] sm:p-4"
+                className="group flex items-center gap-3 rounded-xl border border-[#dce7df] bg-white p-2 transition-all duration-300 hover:border-[#25a45e] sm:p-4"
               >
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#104f38]/5 text-[#23854f] transition-all duration-300 group-hover:bg-[#104f38] group-hover:text-white sm:h-12 sm:w-12">
                   <Icon

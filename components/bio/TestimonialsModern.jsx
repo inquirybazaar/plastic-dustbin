@@ -42,7 +42,7 @@ export default function TestimonialsModern() {
       </p>
 
       {/* Heading */}
-      <h2 className="text-3xl md:text-5xl font-extrabold text-[#1b2a24] leading-tight max-w-3xl mb-14">
+      <h2 className="text-3xl md:text-5xl font-extrabold text-[#1b2a24] leading-tight max-w-3xl mb-5 md:mb-14">
         Why buyers choose <br />
         Sangam Plastic Industries.
       </h2>

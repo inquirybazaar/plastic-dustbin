@@ -96,7 +96,7 @@ export default function BulkEnquiry() {
     }
   };
   return (
-    <section className="bg-[#0f5d3f] py-12 px-4 md:px-10">
+    <section className="bg-[#0f5d3f] py-6 md:py-12 px-4 md:px-10">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
         {/* LEFT CONTENT */}
         <div className="text-white">

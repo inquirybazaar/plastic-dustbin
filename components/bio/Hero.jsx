@@ -56,7 +56,7 @@ export default function Hero() {
             </div>
 
 
-             <div className="relative md:hiden mt-4">
+             <div className="relative md:hidden! mt-4">
             {/* Shadow Card */}
             <div className="absolute inset-4   lg:w-[590px] right-2  lg:h-[505px] top-6 rounded-2xl bg-[#24443A]"></div>
 
@@ -70,10 +70,10 @@ export default function Hero() {
           </div>
 
             {/* Buttons */}
-            <div className="mt-5 md:mt-10 flex md:flex-col justify-between gap-2 md:gap-4 sm:flex-row">
+            <div className="mt-5 md:mt-10 flex md:flex-row! justify-between md:justify-around gap-2 md:gap-4 sm:flex-row">
               <button
                 onClick={() => setIsOpen(true)}
-                className="flex text-sm md:text-sm items-center justify-center gap-1 rounded-lg bg-lime-700 px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-lime-900"
+                className="flex text-sm md:text-lg items-center justify-center gap-1 rounded-lg bg-lime-700 px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-lime-900"
               >
                 Get Bulk Pricing
                 <ArrowDown size={18} />
@@ -81,7 +81,7 @@ export default function Hero() {
 
               <a
                 href="https://wa.me/918810422935"
-                className="flex text-sm md:text-sm items-center justify-center gap-1 rounded-lg bg-[#16241F] px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-[#23362f]"
+                className="flex text-sm md:text-lg items-center justify-center gap-1 rounded-lg bg-[#16241F] px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-[#23362f]"
               >
                 WhatsApp Bulk
                 <SiWhatsapp size={18} />

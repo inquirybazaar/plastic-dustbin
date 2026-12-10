@@ -37,6 +37,7 @@ import "swiper/css/navigation";
 import Link from "next/link";
 import FooterInquiry from "@/components/Landingpage/FooterInquiry";
 import { handleCallClick, handleWhatsappClick } from "@/lib/track";
+import AdvertisingMarquee from "./AdvertisingMarquee";
 
 export default function Inquiry() {
   const [open, setOpen] = useState(false);
@@ -176,8 +177,10 @@ export default function Inquiry() {
 
   return (
     <>
+      <AdvertisingMarquee />
+
       {/* Nav */}
-      <div className="fixed top-0 z-50 w-full bg-[#e3fff1] lg:bg-white shadow-md">
+      <div className="inquiry-nav fixed top-0 z-50 w-full bg-[#e3fff1] lg:bg-white shadow-md">
         <div className="mx-auto flex items-center justify-between h-18">
           {/* Logo */}
           <div className="flex items-center bg-green-700">
@@ -275,7 +278,7 @@ export default function Inquiry() {
       </div>
 
       {/* Hero Section */}
-      <div className="relative min-h-[100vh] mt-18 hidden md:flex items-center overflow-hidden">
+      <div className="relative min-h-[100vh] mt-[104px] hidden md:flex items-center overflow-hidden">
         <Image
           src="/polywell banner landscape.webp"
           alt="Polywell Banner"
@@ -286,7 +289,7 @@ export default function Inquiry() {
       </div>
 
       {/* hero section form phone  */}
-      <div className="relative bg-gray-50 md:hidden py-1 flex items-center flex-col gap-5 mt-14 ">
+      <div className="relative bg-gray-50 md:hidden  flex items-center flex-col gap-5 mt-[104px]">
         <Image
           src="/garbage image.webp"
           width="1000"

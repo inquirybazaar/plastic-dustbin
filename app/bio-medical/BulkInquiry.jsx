@@ -11,11 +11,13 @@ import WhyChoose from '@/components/bio/WhyChoose'
 import WhyChoose2 from '@/components/bio/WhyChoose2'
 import Certificates from '@/components/Landingpage/Certificates'
 import FooterInquiry from '@/components/Landingpage/FooterInquiry'
+import AdvertisingMarquee from '@/app/inquiry/AdvertisingMarquee'
 import React from 'react'
 
 export default function BulkInquiry() {
   return (
     <>
+    <AdvertisingMarquee />
     <Header/>
     <Hero/>
     <StatsSection/>

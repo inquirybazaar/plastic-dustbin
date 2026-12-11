@@ -1,11 +1,6 @@
-
+"use client"
 import React from "react";
-import { withCanonical } from "@/lib/metadata";
 
-export const metadata = withCanonical("privacy-policy", {
-  title: "Privacy Policy | Polywell",
-  description: "Read the Polywell privacy policy.",
-});
 import {
   ShieldCheck,
   Lock,
@@ -292,7 +287,7 @@ const PrivacyPolicy = () => {
       </section>
 
       {/* Footer */}
-     
+
 
       <style jsx global>{`
         .policy-content p {

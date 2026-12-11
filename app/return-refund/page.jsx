@@ -1,11 +1,6 @@
-
+"use client"
 import React from "react";
-import { withCanonical } from "@/lib/metadata";
 
-export const metadata = withCanonical("return-refund", {
-  title: "Return and Refund Policy | Polywell",
-  description: "Read the Polywell return and refund policy.",
-});
 import {
   ShieldCheck,
   Package,

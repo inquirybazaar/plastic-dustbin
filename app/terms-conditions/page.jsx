@@ -1,11 +1,6 @@
-
+"use client"
 import React from "react";
-import { withCanonical } from "@/lib/metadata";
 
-export const metadata = withCanonical("terms-conditions", {
-  title: "Terms and Conditions | Polywell",
-  description: "Read the Polywell terms and conditions.",
-});
 import {
   ShieldCheck,
   Globe,

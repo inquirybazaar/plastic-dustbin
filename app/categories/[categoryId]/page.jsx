@@ -1,5 +1,6 @@
 import { categories } from "@/Data";
 import CategoryClient from "./CategoryClient";
+import { withCanonical } from "@/lib/metadata";
 
 // ✅ Dynamic metadata for each category
 export async function generateMetadata({ params }) {
@@ -9,13 +10,13 @@ export async function generateMetadata({ params }) {
   const category = categories.find((c) => c.id === categoryId);
 
   if (!category) {
-    return {
+    return withCanonical(`categories/${categoryId}`, {
       title: "Category Not Found",
       description: "The requested category could not be found.",
-    };
+    });
   }
 
-  return {
+  return withCanonical(`categories/${categoryId}`, {
     title: category.metaTitle || category.name,
     description: category.metaDescription || `Explore ${category.name} products.`,
     openGraph: {
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }) {
           ? [category.products[0].image[0].src]
           : [],
     },
-  };
+  });
 }
 
 // ✅ Render client component

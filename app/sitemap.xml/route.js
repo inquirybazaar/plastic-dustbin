@@ -25,6 +25,13 @@ export async function GET() {
     { loc: `${baseUrl}/contact-us`, priority: 0.8, changefreq: "yearly" },
     { loc: `${baseUrl}/products`, priority: 0.8, changefreq: "yearly" },
     { loc: `${baseUrl}/blogs`, priority: 0.9, changefreq: "weekly" },
+    { loc: `${baseUrl}/bio-medical`, priority: 0.8, changefreq: "yearly" },
+    { loc: `${baseUrl}/bulk-inquiry`, priority: 0.7, changefreq: "yearly" },
+    { loc: `${baseUrl}/inquiry`, priority: 0.7, changefreq: "yearly" },
+    { loc: `${baseUrl}/privacy-policy`, priority: 0.3, changefreq: "yearly" },
+    { loc: `${baseUrl}/terms-conditions`, priority: 0.3, changefreq: "yearly" },
+    { loc: `${baseUrl}/shipping-policy`, priority: 0.3, changefreq: "yearly" },
+    { loc: `${baseUrl}/return-refund`, priority: 0.3, changefreq: "yearly" },
   ]
     .map(
       (page) => `
@@ -53,7 +60,7 @@ export async function GET() {
     .map(
       (cat) => `
       <url>
-        <loc>${baseUrl}/category/${cat.id}</loc>
+        <loc>${baseUrl}/categories/${cat.id}</loc>
         <lastmod>${new Date().toISOString()}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -81,7 +88,7 @@ export async function GET() {
     .map(
       (blog) => `
       <url>
-        <loc>${baseUrl}/blog/${blog.slug.current}</loc>
+        <loc>${baseUrl}/blogs/${blog.slug.current}</loc>
         <lastmod>${
           blog.date ? new Date(blog.date).toISOString() : new Date().toISOString()
         }</lastmod>

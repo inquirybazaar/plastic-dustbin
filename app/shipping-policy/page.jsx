@@ -1,7 +1,11 @@
 
-"use client";
-
 import React from "react";
+import { withCanonical } from "@/lib/metadata";
+
+export const metadata = withCanonical("shipping-policy", {
+  title: "Shipping Policy | Polywell",
+  description: "Read the Polywell shipping policy.",
+});
 import {
   ShieldCheck,
   Globe,

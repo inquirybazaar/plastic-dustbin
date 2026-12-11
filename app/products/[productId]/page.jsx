@@ -1,5 +1,6 @@
 import { categories } from "@/Data";
 import ProductPageClient from "./ProductPageClient";
+import { withCanonical } from "@/lib/metadata";
 
 
 export async function generateMetadata({ params }) {
@@ -9,13 +10,13 @@ export async function generateMetadata({ params }) {
   const product = allProducts.find((p) => p.id === productId);
 
   if (!product) {
-    return {
+    return withCanonical(`products/${productId}`, {
       title: "Product Not Found",
       description: "The requested product could not be found.",
-    };
+    });
   }
 
-  return {
+  return withCanonical(`products/${productId}`, {
     title: product.metaTitle || product.name,
     description: product.metaDescription || product.name,
     openGraph: {
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }) {
       description: product.metaDescription || product.name,
       images: [product.image],
     },
-  };
+  });
 }
 
 

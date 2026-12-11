@@ -2,6 +2,7 @@ import { client } from "@/lib/sanity";
 import { groq } from "next-sanity";
 import Image from "next/image";
 import { PortableText } from "@portabletext/react";
+import { withCanonical } from "@/lib/metadata";
 
 // Fetch blog
 async function getBlog(slug) {
@@ -21,15 +22,16 @@ async function getBlog(slug) {
 
 // ✅ SEO
 export async function generateMetadata({ params }) {
-  const blog = await getBlog(params.slug);
+  const { slug } = await params;
+  const blog = await getBlog(slug);
 
-  return {
+  return withCanonical(`blogs/${slug}`, {
     title: blog?.metaTitle || blog?.title || "Blog | SBS Studio",
     description:
       blog?.metaDescription ||
       blog?.excerpt ||
       "Read the latest insights and updates from SBS Studio.",
-  };
+  });
 }
 
 const components = {

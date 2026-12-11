@@ -12,9 +12,13 @@ const outfit = Outfit({
 
 
 export const metadata = {
+  metadataBase: new URL("https://plasticdustbinmanufacturer.com"),
   title: "Plastic Dustbin Manufacturer | Hospital & Plastic Pedal Bins Manufacturer – Polywell",
   description:
     "Sangam Plastic Industries Pvt. Ltd. – Polywell is a trusted Plastic Dustbin and Hospital Dustbin Manufacturer providing premium plastic pedal bins for homes, hospitals, and industries.",
+  alternates: {
+    canonical: "https://plasticdustbinmanufacturer.com",
+  },
   icons: {
     icon: "/logo.webp",
   },

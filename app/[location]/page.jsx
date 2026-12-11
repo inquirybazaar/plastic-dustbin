@@ -1,5 +1,6 @@
 import Clientlocation from "./Clientlocation";
 import notFound from "../not-found";
+import { withCanonical } from "@/lib/metadata";
 
 export async function generateStaticParams() {
   const cities = [
@@ -131,10 +132,10 @@ export async function generateMetadata({ params }) {
     .map(word => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
 
-  return {
+  return withCanonical(slug, {
     title: `Plastic Dustbin Manufacturer in ${city}`,
     description: `Looking for a reliable Plastic Dustbin Manufacturer in ${city}? Sangam Plastic Industries Private Limited offers high-quality, durable, and eco-friendly dustbins for residential, commercial, and industrial use with timely delivery and competitive prices.`
-  };
+  });
 }
 
 /* ✅ PAGE */

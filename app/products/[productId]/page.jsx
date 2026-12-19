@@ -3,6 +3,13 @@ import ProductPageClient from "./ProductPageClient";
 import { withCanonical } from "@/lib/metadata";
 
 
+// Pre-render every product page at build time
+export function generateStaticParams() {
+  return categories.flatMap((c) =>
+    c.products.map((p) => ({ productId: p.id }))
+  );
+}
+
 export async function generateMetadata({ params }) {
   const { productId } = await params;
 

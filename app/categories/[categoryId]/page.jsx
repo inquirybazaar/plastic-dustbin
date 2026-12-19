@@ -2,6 +2,11 @@ import { categories } from "@/Data";
 import CategoryClient from "./CategoryClient";
 import { withCanonical } from "@/lib/metadata";
 
+// Pre-render every category page at build time
+export function generateStaticParams() {
+  return categories.map((c) => ({ categoryId: c.id }));
+}
+
 // ✅ Dynamic metadata for each category
 export async function generateMetadata({ params }) {
   const { categoryId } = await params;

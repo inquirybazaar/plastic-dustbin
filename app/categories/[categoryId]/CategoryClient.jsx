@@ -3,8 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 
-export default function CategoryPage({ params }) {
-  const { categoryId } = params;
+export default async function CategoryPage({ params }) {
+  const { categoryId } = await params;
   const category = categories.find((c) => c.id === categoryId);
 
   if (!category) {

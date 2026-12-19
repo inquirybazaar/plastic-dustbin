@@ -7,6 +7,7 @@ import { toast } from "react-toastify";
 export default function NewForm() {
   const [company, setCompany] = useState("");
   const [businessType, setBusinessType] = useState("");
+  
   const [product, setProduct] = useState("");
   const [quantity, setQuantity] = useState("");
   const [place, setPlace] = useState("");
@@ -33,7 +34,7 @@ export default function NewForm() {
         email: email || "NA",
         place: place,
         product,
-        message: ` Name: ${company || "N/A"},  Quantity: ${quantity} `,
+        message: ` Name: ${company || "N/A"},   `,
       };
       console.log(formData);
 
@@ -105,6 +106,7 @@ export default function NewForm() {
           <div className="flex justify-between items-center mb-6">
             <h3 className="font-semibold text-xl tracking-wide">
               BULK SUPPLY ENQUIRY
+
             </h3>
           </div>
 
@@ -168,28 +170,48 @@ export default function NewForm() {
                   className="w-full mt-1 border rounded-lg px-3 py-2 text-sm"
                 />
               </div>
-              <div>
+           <div>
                 <label className="text-xs text-gray-500">
-                  04 — QUANTITY REQUIRED
+                  03 — PRODUCT REQUIRED
                 </label>
+
                 <select
-                  value={quantity}
-                  onChange={(e) => setQuantity(e.target.value)}
+                  value={product}
+                  onChange={(e) => setProduct(e.target.value)}
                   className="p-3 rounded-md w-full bg-white/95 text-gray-800 outline-none border border-gray-300 focus:ring-2 focus:ring-[#F7C600]"
                   required
                   disabled={loading}
                 >
                   <option value="" disabled>
-                    Select Range
+                    Select Product
                   </option>
 
-                  <option value="100-249">100-249 Units</option>
+                  <option value="Bio Medical Waste Bins">
+                    Bio Medical Waste Bins
+                  </option>
 
-                  <option value="250-499">250-499 Units</option>
+                  <option value="Wheeled Bins">Wheeled Bins</option>
 
-                  <option value="500-999">500-999 Units</option>
+                  <option value="Plastic Pallets">Plastic Pallets</option>
 
-                  <option value="1000+">1000+ Units</option>
+                  <option value="Industrial Plastic Pallets">
+                    Industrial Plastic Pallets
+                  </option>
+
+                  <option value="Pedal Dustbin">Pedal Dustbin</option>
+
+                  <option value="Bio Bins">Bio Bins</option>
+
+                  <option value="Waste Bin">Waste Bin</option>
+
+                  <option value="Litter Bin">Litter Bin</option>
+
+                  <option value="Garbage Dustbin">Garbage Dustbin</option>
+
+                  <option value="Outdoor Dustbin">Outdoor Dustbin</option>
+
+                  <option value="Plastic Dustbin">Plastic Dustbin</option>
+                  <option value="Sharp Container">Sharp Container</option>
                 </select>
               </div>
 

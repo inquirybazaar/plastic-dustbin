@@ -5,6 +5,21 @@ import axios from "axios";
 import { toast } from "react-toastify";
 import NewForm from "./NewForm";
 
+const productList = [
+  "Bio Medical Waste Bins",
+  "Wheeled Bins",
+  "Plastic Pallets",
+  "Industrial Plastic Pallets",
+  "Pedal Dustbin",
+  "Bio Bins",
+  "Waste Bin",
+  "Litter Bin",
+  "Garbage Dustbin",
+  "Outdoor Dustbin",
+  "Plastic Dustbin",
+  "Sharp Container",
+];
+
 export default function EnquiryBulkForm({ isOpen, onClose }) {
   const [submitted, setSubmitted] = useState(false);
   const [successMessage, setSuccessMessage] = useState("");
@@ -14,7 +29,8 @@ export default function EnquiryBulkForm({ isOpen, onClose }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [place, setPlace] = useState("");
-  const [quantity, setQuantity] = useState("");
+  const [product, setProduct] = useState("");
+  const [message, setMessage] = useState("");
 
   if (!isOpen) return null;
 
@@ -23,7 +39,8 @@ export default function EnquiryBulkForm({ isOpen, onClose }) {
     setName("");
     setPhone("");
     setPlace("");
-    setQuantity("");
+    setProduct("");
+    setMessage("");
   };
 
   // SUBMIT FORM
@@ -44,8 +61,9 @@ export default function EnquiryBulkForm({ isOpen, onClose }) {
         phone,
         email: "NA",
         place: place.trim(),
-        product: "Bio Medical Waste Bins",
-        message: `Quantity Required: ${quantity} Units`,
+        product,
+        message:
+          message.trim() || `Bulk Supply Enquiry for ${product}`,
       };
 
       const { data } = await axios.post(
@@ -63,14 +81,15 @@ export default function EnquiryBulkForm({ isOpen, onClose }) {
         toast.success("Form Submitted Successfully");
 
         // WHATSAPP MESSAGE
-        const whatsappText = `Hi, I am ${name}.
+        const whatsappText = `Hi, I am ${name.trim()}.
 
 I would like to enquire about bulk supply.
 
-Name: ${name}
+Name: ${name.trim()}
 Mobile: ${phone}
-Place: ${place}
-Quantity Required: ${quantity} Units`;
+Place: ${place.trim()}
+Product Required: ${product}
+Message: ${message.trim() || "NA"}`;
 
         const waUrl = `https://wa.me/918810422935?text=${encodeURIComponent(
           whatsappText
@@ -115,20 +134,24 @@ Quantity Required: ${quantity} Units`;
 
     if (loading || submitted) return;
 
+    // NAME VALIDATION
     if (!name.trim()) {
       return toast.error("Please enter your name");
     }
 
+    // MOBILE VALIDATION
     if (!/^[0-9]{10}$/.test(phone)) {
       return toast.error("Enter a valid 10-digit mobile number");
     }
 
+    // PLACE VALIDATION
     if (!place.trim()) {
       return toast.error("Please enter your city or state");
     }
 
-    if (!quantity) {
-      return toast.error("Please select required quantity");
+    // PRODUCT VALIDATION
+    if (!productList.includes(product)) {
+      return toast.error("Please select required product");
     }
 
     await submitForm();
@@ -136,20 +159,23 @@ Quantity Required: ${quantity} Units`;
 
   // COMMON INPUT STYLE
   const inputClass =
-    "w-full mt-1.5 border border-gray-300 rounded-lg px-4 py-3 text-sm text-gray-800 bg-white outline-none focus:border-lime-700 focus:ring-2 focus:ring-lime-700/10 transition disabled:opacity-60";
+    "w-full mt-1.5 border border-gray-300 rounded-lg px-4 py-3 md:py-2 text-sm text-gray-800 bg-white outline-none focus:border-lime-700 focus:ring-2 focus:ring-lime-700/10 transition disabled:opacity-60";
+
+  const labelClass =
+    "text-xs font-medium tracking-wide text-gray-600";
 
   return (
     <>
       <div
         onClick={onClose}
-        className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/40 backdrop-blur-sm p-4"
+        className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/40 backdrop-blur-sm p-4 md:p-2"
       >
         <div
           onClick={(e) => e.stopPropagation()}
           role="dialog"
           aria-modal="true"
           aria-labelledby="bulk-enquiry-title"
-          className="relative w-full max-w-lg rounded-2xl bg-white p-5 sm:p-6 md:p-8 shadow-xl max-h-[90dvh] overflow-y-auto"
+          className="relative w-full max-w-lg rounded-2xl bg-white p-5 sm:p-6 shadow-xl max-h-[90dvh] overflow-y-auto"
         >
           {/* CLOSE BUTTON */}
           <button
@@ -162,7 +188,7 @@ Quantity Required: ${quantity} Units`;
           </button>
 
           {/* HEADING */}
-          <div className="mb-6 pr-6">
+          <div className="mb-4 md:mb-2 pr-6">
             <h3
               id="bulk-enquiry-title"
               className="text-xl md:text-2xl font-semibold tracking-wide text-gray-900"
@@ -170,23 +196,23 @@ Quantity Required: ${quantity} Units`;
               BULK SUPPLY ENQUIRY
             </h3>
 
-            <p className="text-sm text-gray-500 mt-2">
+            <p className="text-sm text-gray-500 mt-1">
               Fill in your details to request a bulk supply quote.
             </p>
 
-            <div className="w-16 h-1 bg-lime-800 rounded-full mt-3" />
+            <div className="w-16 h-1 bg-lime-800 rounded-full mt-1" />
           </div>
 
           {/* FORM */}
           <form
-            className="space-y-4"
+            className="space-y-2 md:space-y-2"
             onSubmit={handleSubmit}
           >
             {/* NAME */}
             <div>
               <label
                 htmlFor="bulk-name"
-                className="text-xs font-medium tracking-wide text-gray-600"
+                className={labelClass}
               >
                 01 — YOUR NAME
                 <span className="text-red-500 ml-1">*</span>
@@ -209,7 +235,7 @@ Quantity Required: ${quantity} Units`;
             <div>
               <label
                 htmlFor="bulk-phone"
-                className="text-xs font-medium tracking-wide text-gray-600"
+                className={labelClass}
               >
                 02 — MOBILE NUMBER
                 <span className="text-red-500 ml-1">*</span>
@@ -240,7 +266,7 @@ Quantity Required: ${quantity} Units`;
             <div>
               <label
                 htmlFor="bulk-place"
-                className="text-xs font-medium tracking-wide text-gray-600"
+                className={labelClass}
               >
                 03 — PLACE / CITY / STATE
                 <span className="text-red-500 ml-1">*</span>
@@ -251,51 +277,64 @@ Quantity Required: ${quantity} Units`;
                 type="text"
                 value={place}
                 onChange={(e) => setPlace(e.target.value)}
-                placeholder="e.g. Pune, Maharashtra"
+                placeholder="Enter your city or state"
                 className={inputClass}
                 required
                 disabled={loading || submitted}
               />
             </div>
 
-            {/* QUANTITY REQUIRED */}
+            {/* PRODUCT REQUIRED */}
             <div>
               <label
-                htmlFor="bulk-quantity"
-                className="text-xs font-medium tracking-wide text-gray-600"
+                htmlFor="bulk-product"
+                className={labelClass}
               >
-                04 — QUANTITY REQUIRED
+                04 — PRODUCT REQUIRED
                 <span className="text-red-500 ml-1">*</span>
               </label>
 
               <select
-                id="bulk-quantity"
-                value={quantity}
-                onChange={(e) => setQuantity(e.target.value)}
+                id="bulk-product"
+                value={product}
+                onChange={(e) => setProduct(e.target.value)}
                 className={`${inputClass} cursor-pointer`}
                 required
                 disabled={loading || submitted}
               >
                 <option value="" disabled>
-                  Select Quantity Range
+                  Select Product
                 </option>
 
-                <option value="100-249">
-                  100–249 Units
-                </option>
-
-                <option value="250-499">
-                  250–499 Units
-                </option>
-
-                <option value="500-999">
-                  500–999 Units
-                </option>
-
-                <option value="1000+">
-                  1000+ Units
-                </option>
+                {productList.map((item) => (
+                  <option key={item} value={item}>
+                    {item}
+                  </option>
+                ))}
               </select>
+            </div>
+
+            {/* MESSAGE / REQUIREMENT */}
+            <div>
+              <label
+                htmlFor="bulk-message"
+                className={labelClass}
+              >
+                05 — MESSAGE / REQUIREMENT
+                <span className="ml-1 text-gray-400">
+                  (Optional)
+                </span>
+              </label>
+
+              <textarea
+                id="bulk-message"
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
+                placeholder="Enter your quantity or specific requirements..."
+                rows={2.5}
+                className={`${inputClass} resize-none`}
+                disabled={loading || submitted}
+              />
             </div>
 
             {/* SUBMIT BUTTON */}
@@ -314,7 +353,9 @@ Quantity Required: ${quantity} Units`;
             {/* MINIMUM ORDER INFORMATION */}
             <p className="text-xs text-center text-gray-500 leading-relaxed">
               Minimum order quantity:{" "}
-              <strong className="text-gray-700">100 units.</strong>
+              <strong className="text-gray-700">
+                100 units.
+              </strong>
               <br />
               Our team responds within one business day.
             </p>

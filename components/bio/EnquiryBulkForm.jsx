@@ -1,9 +1,9 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import axios from "axios";
 import { toast } from "react-toastify";
-
+import NewForm from "./NewForm";
 
 export default function EnquiryBulkForm({ isOpen, onClose }) {
   const [submitted, setSubmitted] = useState(false);
@@ -13,94 +13,97 @@ export default function EnquiryBulkForm({ isOpen, onClose }) {
   // FORM STATES
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [email, setEmail] = useState("");
-  const [product, setProduct] = useState("");
   const [place, setPlace] = useState("");
-  const [message, setMessage] = useState("");
-  const [company, setCompany] = useState("");
-
-  const [businessType, setBusinessType] = useState("");
   const [quantity, setQuantity] = useState("");
-
-
 
   if (!isOpen) return null;
 
+  // RESET FORM
+  const resetForm = () => {
+    setName("");
+    setPhone("");
+    setPlace("");
+    setQuantity("");
+  };
 
   // SUBMIT FORM
   const submitForm = async () => {
     try {
       setLoading(true);
+      setSuccessMessage("");
 
-      const webisteUrl = window.location.hostname + window.location.pathname;
+      const websiteUrl =
+        window.location.hostname + window.location.pathname;
 
       const formData = {
         supplierToken: "6a2faa24c9554d0a6b20f87e",
-        platform: webisteUrl || "Plastic Dustbin Manufacturer Popup Form",
+        platform:
+          websiteUrl || "Plastic Dustbin Manufacturer Popup Form",
         platformEmail: "shaanpolywell@gmail.com",
-        name: company,
+        name: name.trim(),
         phone,
-        email: email || "NA",
-        place: place,
-        product,
-        message: `Company Name: ${company || "N/A"}, Bussiness Type : ${businessType} , Quantity: ${quantity} `,
+        email: "NA",
+        place: place.trim(),
+        product: "Bio Medical Waste Bins",
+        message: `Quantity Required: ${quantity} Units`,
       };
-      console.log(formData);
 
       const { data } = await axios.post(
         "https://brandbnalo.com/api/form/add",
-        formData,
+        formData
       );
 
       if (data?.success) {
         setSubmitted(true);
 
-        setSuccessMessage("✅ Your enquiry has been submitted successfully!");
+        setSuccessMessage(
+          "✅ Your enquiry has been submitted successfully!"
+        );
 
         toast.success("Form Submitted Successfully");
 
+        // WHATSAPP MESSAGE
         const whatsappText = `Hi, I am ${name}.
-  Email: ${email}
-  Product: ${product}
-  
-  Message: ${message}
-  
-  Contact: ${phone}`;
 
-        const waUrl = `https://wa.me/+918810422935?text=${encodeURIComponent(
-          whatsappText,
+I would like to enquire about bulk supply.
+
+Name: ${name}
+Mobile: ${phone}
+Place: ${place}
+Quantity Required: ${quantity} Units`;
+
+        const waUrl = `https://wa.me/918810422935?text=${encodeURIComponent(
+          whatsappText
         )}`;
 
         setTimeout(() => {
-          window.open(waUrl, "_blank");
+          window.open(waUrl, "_blank", "noopener,noreferrer");
         }, 1000);
 
-        // RESET
-        setName("");
-        setPhone("");
-        setEmail("");
-        setProduct("");
-        setMessage("");
-        setPlace("");
-        setCompany("");
-        setBusinessType("")
-        setQuantity("")
-        // setOtp("");
+        // RESET FORM
+        resetForm();
 
-        // setShowOtpBox(false);
-        // setIsPhoneVerified(false);
-
+        // CLOSE POPUP
         setTimeout(() => {
           setSubmitted(false);
+          setSuccessMessage("");
           onClose();
         }, 4000);
       } else {
-        setSuccessMessage("❌ Failed to send. Please try again.");
+        setSuccessMessage(
+          "❌ Failed to send. Please try again."
+        );
+
+        toast.error("Failed to submit enquiry");
       }
     } catch (error) {
-      console.log(error);
+      console.error("Form submission error:", error);
 
-      setSuccessMessage("❌ Server error. Try again later.");
+      setSuccessMessage(
+        "❌ Server error. Try again later."
+      );
+
+      toast.error("Something went wrong");
     } finally {
       setLoading(false);
     }
@@ -110,226 +113,230 @@ export default function EnquiryBulkForm({ isOpen, onClose }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (!phone || phone.length !== 10) {
-      return toast.error("Enter Valid Phone Number");
+    if (loading || submitted) return;
+
+    if (!name.trim()) {
+      return toast.error("Please enter your name");
     }
 
+    if (!/^[0-9]{10}$/.test(phone)) {
+      return toast.error("Enter a valid 10-digit mobile number");
+    }
+
+    if (!place.trim()) {
+      return toast.error("Please enter your city or state");
+    }
+
+    if (!quantity) {
+      return toast.error("Please select required quantity");
+    }
 
     await submitForm();
   };
 
-  return (
-    <div onClick={onClose} className="fixed inset-0  flex items-center justify-center bg-black/40 backdrop-blur-sm z-9999">
-      <div onClick={(e) => { e.stopPropagation() }} className="bg-white max-w-90 md:max-w-3xl rounded-2xl p-6 md:p-8 shadow-lg">
-        <div className="relative flex justify-between items-center mb-6">
-          <h3 className="font-semibold text-xl text-center tracking-wide">
-            BULK SUPPLY ENQUIRY
-          </h3>
+  // COMMON INPUT STYLE
+  const inputClass =
+    "w-full mt-1.5 border border-gray-300 rounded-lg px-4 py-3 text-sm text-gray-800 bg-white outline-none focus:border-lime-700 focus:ring-2 focus:ring-lime-700/10 transition disabled:opacity-60";
 
+  return (
+    <>
+      <div
+        onClick={onClose}
+        className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/40 backdrop-blur-sm p-4"
+      >
+        <div
+          onClick={(e) => e.stopPropagation()}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="bulk-enquiry-title"
+          className="relative w-full max-w-lg rounded-2xl bg-white p-5 sm:p-6 md:p-8 shadow-xl max-h-[90dvh] overflow-y-auto"
+        >
+          {/* CLOSE BUTTON */}
           <button
-            className=" absolute top-0 right-5 text-black hover:text-red-500 text-xl transition"
+            type="button"
             onClick={onClose}
+            aria-label="Close enquiry form"
+            className="absolute top-4 right-4 flex h-8 w-8 items-center justify-center rounded-full bg-gray-100 text-gray-700 hover:bg-red-50 hover:text-red-500 text-lg transition"
           >
             ✕
           </button>
 
+          {/* HEADING */}
+          <div className="mb-6 pr-6">
+            <h3
+              id="bulk-enquiry-title"
+              className="text-xl md:text-2xl font-semibold tracking-wide text-gray-900"
+            >
+              BULK SUPPLY ENQUIRY
+            </h3>
 
-        </div>
+            <p className="text-sm text-gray-500 mt-2">
+              Fill in your details to request a bulk supply quote.
+            </p>
 
-        <form
-          className="space-y-4"
-          onSubmit={(e) => {
-            e.preventDefault();
-            submitForm();
-          }}
-        >
-
-
-          {/* Company */}
-          <div>
-            <label className="text-xs text-gray-500">
-              01 — COMPANY / ORGANISATION NAME
-            </label>
-            <input
-              value={company}
-              onChange={(e) => setCompany(e.target.value)}
-              required
-              disabled={loading}
-              type="text"
-              placeholder="e.g. Nagar Nigam, Apollo Hospitals"
-              className="w-full mt-1 border rounded-lg px-3 py-2 text-sm"
-            />
+            <div className="w-16 h-1 bg-lime-800 rounded-full mt-3" />
           </div>
 
-          {/* Row 2 */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {/* FORM */}
+          <form
+            className="space-y-4"
+            onSubmit={handleSubmit}
+          >
+            {/* NAME */}
             <div>
-              <label className="text-xs text-gray-500">
-                02 — BUSINESS TYPE
-              </label>
-              <select
-                value={businessType}
-                onChange={(e) => setBusinessType(e.target.value)}
-                className="p-3 rounded-md w-full bg-white/95 text-gray-800 outline-none border border-gray-300 focus:ring-2 focus:ring-[#F7C600]"
-                required
-                disabled={loading}
+              <label
+                htmlFor="bulk-name"
+                className="text-xs font-medium tracking-wide text-gray-600"
               >
-                <option value="" disabled>
-                  Select Range
-                </option>
-
-                <option value="Hospital / Clinic">Hospital / Clinic</option>
-
-                <option value="Municipal Corporation / Govt. Department">
-                  Municipal Corporation / Govt. Department
-                </option>
-
-                <option value="Distributor / Wholesaler">
-                  Distributor / Wholesaler
-                </option>
-
-                <option value="Retailer">Retailer</option>
-                <option value="Factory / Industrial Unit">
-                  Factory / Industrial Unit
-                </option>
-                <option value="Housing Society / Facility Management">
-                  Housing Society / Facility Management
-                </option>
-                <option value="Other">Other</option>
-              </select>
-            </div>
-
-            <div>
-              <label className="text-xs text-gray-500">
-                03 — PRODUCT REQUIRED
+                01 — YOUR NAME
+                <span className="text-red-500 ml-1">*</span>
               </label>
 
-              <select
-                value={product}
-                onChange={(e) => setProduct(e.target.value)}
-                className="p-3 rounded-md w-full bg-white/95 text-gray-800 outline-none border border-gray-300 focus:ring-2 focus:ring-[#F7C600]"
-                required
-                disabled={loading}
-              >
-                <option value="" disabled>
-                  Select Product
-                </option>
-
-                <option value="Bio Medical Waste Bins">
-                  Bio Medical Waste Bins
-                </option>
-
-                <option value="Wheeled Bins">Wheeled Bins</option>
-
-                <option value="Plastic Pallets">Plastic Pallets</option>
-
-                <option value="Industrial Plastic Pallets">
-                  Industrial Plastic Pallets
-                </option>
-
-                <option value="Pedal Dustbin">Pedal Dustbin</option>
-
-                <option value="Bio Bins">Bio Bins</option>
-
-                <option value="Waste Bin">Waste Bin</option>
-
-                <option value="Litter Bin">Litter Bin</option>
-
-                <option value="Garbage Dustbin">Garbage Dustbin</option>
-
-                <option value="Outdoor Dustbin">Outdoor Dustbin</option>
-
-                <option value="Plastic Dustbin">Plastic Dustbin</option>
-                <option value="Sharp Container">Sharp Container</option>
-              </select>
-            </div>
-          </div>
-
-          {/* Row 3 */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div>
-              <label className="text-xs text-gray-500">
-                04 — QUANTITY REQUIRED
-              </label>
-              <select
-                value={quantity}
-                onChange={(e) => setQuantity(e.target.value)}
-                className="p-3 rounded-md w-full bg-white/95 text-gray-800 outline-none border border-gray-300 focus:ring-2 focus:ring-[#F7C600]"
-                required
-                disabled={loading}
-              >
-                <option value="" disabled>
-                  Select Range
-                </option>
-
-                <option value="100-249">100-249 Units</option>
-
-                <option value="250-499">250-499 Units</option>
-
-                <option value="500-999">500-999 Units</option>
-
-                <option value="1000+">1000+ Units</option>
-              </select>
-            </div>
-
-            <div>
-              <label className="text-xs text-gray-500">
-                05 — CITY / STATE
-              </label>
               <input
-                value={place}
-                onChange={(e) => setPlace(e.target.value)}
-                required
-                disabled={loading}
+                id="bulk-name"
                 type="text"
-                placeholder="e.g. Pune, Maharashtra"
-                className="w-full mt-1 border rounded-lg px-3 py-2 text-sm"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                placeholder="Enter your full name"
+                autoComplete="name"
+                className={inputClass}
+                required
+                disabled={loading || submitted}
               />
             </div>
-          </div>
 
-          {/* Phone */}
-          <div>
-            <label className="text-xs text-gray-500">06 — PHONE NUMBER</label>
-            <input
-              value={phone}
-              onChange={(e) => {
-                const value = e.target.value.replace(/\D/g, ""); // remove non-numbers
-                if (value.length <= 10) {
-                  setPhone(value);
+            {/* MOBILE NUMBER */}
+            <div>
+              <label
+                htmlFor="bulk-phone"
+                className="text-xs font-medium tracking-wide text-gray-600"
+              >
+                02 — MOBILE NUMBER
+                <span className="text-red-500 ml-1">*</span>
+              </label>
+
+              <input
+                id="bulk-phone"
+                type="tel"
+                inputMode="numeric"
+                autoComplete="tel-national"
+                value={phone}
+                onChange={(e) =>
+                  setPhone(
+                    e.target.value.replace(/\D/g, "").slice(0, 10)
+                  )
                 }
-              }}
-              required
-              disabled={loading}
-              type="tel"
-              inputMode="numeric"
-              placeholder="10-digit mobile number"
-              className="w-full mt-1 border rounded-lg px-3 py-2 text-sm"
-            />
-          </div>
+                maxLength={10}
+                minLength={10}
+                pattern="[0-9]{10}"
+                placeholder="Enter 10-digit mobile number"
+                className={inputClass}
+                required
+                disabled={loading || submitted}
+              />
+            </div>
 
-          {/* Button */}
-          <button
-            type="submit"
-            className="w-full bg-lime-800 text-white py-3 rounded-lg mt-2 hover:bg-[#0f5d3f] transition"
-          >
-            {loading ? " SUBMITTING BULK ENQUIRY..." : "REQUEST BULK QUOTE →"}
-          </button>
+            {/* PLACE */}
+            <div>
+              <label
+                htmlFor="bulk-place"
+                className="text-xs font-medium tracking-wide text-gray-600"
+              >
+                03 — PLACE / CITY / STATE
+                <span className="text-red-500 ml-1">*</span>
+              </label>
 
-          <p className="text-xs text-center text-gray-500 mt-2">
-            Minimum order quantity: <strong>100 units</strong>. Our team
-            responds within one business day.
-          </p>
-        </form>
+              <input
+                id="bulk-place"
+                type="text"
+                value={place}
+                onChange={(e) => setPlace(e.target.value)}
+                placeholder="e.g. Pune, Maharashtra"
+                className={inputClass}
+                required
+                disabled={loading || submitted}
+              />
+            </div>
 
-        {submitted && (
-          <p className="text-green-600 text-sm text-center mt-2 font-medium">
-            {successMessage}
-          </p>
-        )}
+            {/* QUANTITY REQUIRED */}
+            <div>
+              <label
+                htmlFor="bulk-quantity"
+                className="text-xs font-medium tracking-wide text-gray-600"
+              >
+                04 — QUANTITY REQUIRED
+                <span className="text-red-500 ml-1">*</span>
+              </label>
+
+              <select
+                id="bulk-quantity"
+                value={quantity}
+                onChange={(e) => setQuantity(e.target.value)}
+                className={`${inputClass} cursor-pointer`}
+                required
+                disabled={loading || submitted}
+              >
+                <option value="" disabled>
+                  Select Quantity Range
+                </option>
+
+                <option value="100-249">
+                  100–249 Units
+                </option>
+
+                <option value="250-499">
+                  250–499 Units
+                </option>
+
+                <option value="500-999">
+                  500–999 Units
+                </option>
+
+                <option value="1000+">
+                  1000+ Units
+                </option>
+              </select>
+            </div>
+
+            {/* SUBMIT BUTTON */}
+            <button
+              type="submit"
+              disabled={loading || submitted}
+              className="w-full bg-lime-800 hover:bg-[#0f5d3f] text-white py-3.5 rounded-lg mt-2 font-medium text-sm tracking-wide transition disabled:opacity-60 disabled:cursor-not-allowed"
+            >
+              {loading
+                ? "SUBMITTING ENQUIRY..."
+                : submitted
+                  ? "ENQUIRY SUBMITTED"
+                  : "REQUEST BULK QUOTE →"}
+            </button>
+
+            {/* MINIMUM ORDER INFORMATION */}
+            <p className="text-xs text-center text-gray-500 leading-relaxed">
+              Minimum order quantity:{" "}
+              <strong className="text-gray-700">100 units.</strong>
+              <br />
+              Our team responds within one business day.
+            </p>
+
+            {/* STATUS MESSAGE */}
+            {successMessage && (
+              <p
+                role="status"
+                className={`text-sm text-center font-medium ${
+                  submitted
+                    ? "text-green-600"
+                    : "text-red-600"
+                }`}
+              >
+                {successMessage}
+              </p>
+            )}
+          </form>
+        </div>
       </div>
 
-
-    </div>
+      <NewForm onClick={onClose} />
+    </>
   );
 }

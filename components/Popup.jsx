@@ -2,19 +2,34 @@
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import axios from "axios";
 import { toast } from "react-toastify";
 
-// import {
-//   RecaptchaVerifier,
-//   signInWithPhoneNumber,
-// } from "firebase/auth";
-
-// import { auth } from "@/utils/firebase";
+const productList = [
+  "Bio Medical Waste Bins",
+  "Wheeled Bins",
+  "Plastic Pallets",
+  "Industrial Plastic Pallets",
+  "Pedal Dustbin",
+  "Bio Bins",
+  "Waste Bin",
+  "Litter Bin",
+  "Garbage Dustbin",
+  "Outdoor Dustbin",
+  "Plastic Dustbin",
+  "Wheeled Dustbin",
+  "Plastic Waste Bin",
+  "Sharp Container",
+];
 
 export default function ContactForm() {
-  const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
 
+  // DISABLE POPUP ON BIO MEDICAL PAGE
+  const isExcludedPage = pathname === "/bio-medical";
+
+  const [isOpen, setIsOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState("");
 
@@ -26,30 +41,26 @@ export default function ContactForm() {
   const [product, setProduct] = useState("");
   const [message, setMessage] = useState("");
 
-  // OTP STATES
-  // const [otp, setOtp] = useState("");
-  // const [showOtpBox, setShowOtpBox] = useState(false);
-  // const [confirmationResult, setConfirmationResult] =
-  //   useState(null);
-
-  // // CAPTCHA ID
-  // const recaptchaId = "popup-contact-recaptcha";
-
-  // OPEN POPUP
+  // OPEN POPUP AFTER 30% SCROLL
   useEffect(() => {
-    // Don't show again during this browser session
-    
+    // Disable popup on excluded page
+    if (isExcludedPage) {
+      setIsOpen(false);
+      return;
+    }
+
+    setIsOpen(false);
 
     const handleScroll = () => {
       const scrollableHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
+        document.documentElement.scrollHeight -
+        window.innerHeight;
 
-      // If page isn't scrollable enough
       if (scrollableHeight <= 0) return;
 
       const scrolled = window.scrollY;
 
-      // Show popup after 30% of total scrollable page
+      // Show popup after 30% scrolling
       if (scrolled >= scrollableHeight * 0.3) {
         setIsOpen(true);
 
@@ -63,101 +74,49 @@ export default function ContactForm() {
       passive: true,
     });
 
-    // Check once in case the page is already scrolled
+    // Check if page is already scrolled
     handleScroll();
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
-  }, []);
-
-  // INITIALIZE RECAPTCHA
-  // useEffect(() => {
-  //   if (!isOpen) return;
-
-  //   const setupRecaptcha = async () => {
-  //     try {
-  //       if (
-  //         typeof window !== "undefined" &&
-  //         !window.recaptchaVerifier
-  //       ) {
-  //         window.recaptchaVerifier =
-  //           new RecaptchaVerifier(auth, recaptchaId, {
-  //             size: "invisible",
-  //           });
-
-  //         await window.recaptchaVerifier.render();
-  //       }
-  //     } catch (error) {
-  //       console.log(error);
-  //     }
-  //   };
-
-  //   setupRecaptcha();
-  // }, [isOpen]);
-
-  if (!isOpen) return null;
+  }, [pathname, isExcludedPage]);
 
   // CLOSE POPUP
   const handleClose = () => {
     setIsOpen(false);
+    setStatus("");
   };
 
-  // SEND OTP
-  // const sendOTP = async () => {
-  //   try {
-  //     setLoading(true);
-
-  //     if (!phone || phone.length !== 10) {
-  //       toast.error("Enter Valid Phone Number");
-  //       return;
-  //     }
-
-  //     const appVerifier = window.recaptchaVerifier;
-
-  //     if (!appVerifier) {
-  //       toast.error("Captcha not ready. Try again.");
-  //       return;
-  //     }
-
-  //     const result = await signInWithPhoneNumber(
-  //       auth,
-  //       `+91${phone}`,
-  //       appVerifier
-  //     );
-
-  //     setConfirmationResult(result);
-
-  //     setShowOtpBox(true);
-
-  //     toast.success("OTP Sent Successfully");
-  //   } catch (error) {
-  //     console.log(error);
-
-  //     toast.error(
-  //       error?.message || "Failed To Send OTP"
-  //     );
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
+  // RESET FORM
+  const resetForm = () => {
+    setName("");
+    setPhone("");
+    setEmail("");
+    setPlace("");
+    setProduct("");
+    setMessage("");
+  };
 
   // SUBMIT FORM
   const submitForm = async () => {
     try {
       setLoading(true);
-      const webisteUrl = window.location.hostname + window.location.pathname;
+      setStatus("");
+
+      const websiteUrl =
+        window.location.hostname + window.location.pathname;
 
       const formData = {
         supplierToken: "6a2faa24c9554d0a6b20f87e",
-        platform: webisteUrl || "Plastic Dustbin Popup Form",
+        platform: websiteUrl || "Plastic Dustbin Popup Form",
         platformEmail: "shaanpolywell@gmail.com",
-        name,
+        name: name.trim(),
         phone,
-        email,
-        place: place || "Delhi",
+        email: email.trim(),
+        place: place.trim() || "Delhi",
         product,
-        message,
+        message: message.trim(),
       };
 
       const { data } = await axios.post(
@@ -172,144 +131,162 @@ export default function ContactForm() {
 
         toast.success("Form Submitted Successfully");
 
+        // WHATSAPP MESSAGE
         const whatsappText = `Hi, I am ${name}.
 
 Email: ${email}
 
 Product: ${product}
 
+Place: ${place}
+
 Message: ${message}
 
 Contact: ${phone}`;
 
-        const waUrl = `https://wa.me/+918810422935?text=${encodeURIComponent(
+        const waUrl = `https://wa.me/918810422935?text=${encodeURIComponent(
           whatsappText
         )}`;
 
         setTimeout(() => {
-          window.open(waUrl, "_blank");
+          window.open(waUrl, "_blank", "noopener,noreferrer");
         }, 1000);
 
         // RESET FORM
-        setName("");
-        setPhone("");
-        setEmail("");
-        setProduct("");
-        setMessage("");
-        // setOtp("");
+        resetForm();
 
-        // setShowOtpBox(false);
-
+        // CLOSE POPUP AFTER SUCCESS
         setTimeout(() => {
           setIsOpen(false);
+          setStatus("");
         }, 3000);
       } else {
-        setStatus(
-          "❌ Failed to send. Please try again."
-        );
+        setStatus("❌ Failed to send. Please try again.");
+
+        toast.error("Failed to submit enquiry");
       }
     } catch (error) {
-      console.log(error);
+      console.error("Form submission error:", error);
 
-      setStatus(
-        "❌ Server error. Try again later."
-      );
+      setStatus("❌ Server error. Try again later.");
+
+      toast.error("Something went wrong. Please try again.");
     } finally {
       setLoading(false);
     }
   };
 
-  // VERIFY OTP
-  // const verifyOTP = async () => {
-  //   try {
-  //     setLoading(true);
-
-  //     if (!otp) {
-  //       toast.error("Enter OTP");
-  //       return;
-  //     }
-
-  //     await confirmationResult.confirm(otp);
-
-  //     toast.success("Phone Verified Successfully");
-
-  //     // DIRECT SUBMIT
-  //     await submitForm();
-  //   } catch (error) {
-  //     console.log(error);
-
-  //     toast.error("Invalid OTP");
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
-
   // HANDLE SUBMIT
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (!phone || phone.length !== 10) {
-      toast.error("Enter Valid Phone Number");
+    if (loading || isExcludedPage) return;
+
+    if (!name.trim()) {
+      toast.error("Please enter your name");
       return;
     }
 
-    // await sendOTP();
+    if (!/^[0-9]{10}$/.test(phone)) {
+      toast.error("Enter a valid 10-digit phone number");
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      toast.error("Please enter a valid email address");
+      return;
+    }
+
+    if (!product) {
+      toast.error("Please select a product");
+      return;
+    }
+
+    if (!place.trim()) {
+      toast.error("Please enter your place");
+      return;
+    }
+
+    if (!message.trim()) {
+      toast.error("Please enter your message");
+      return;
+    }
+
     await submitForm();
   };
 
-  return (
-    <div className="fixed inset-0 flex items-center justify-center bg-black/50 z-[99999] backdrop-blur-sm p-4">
-      <div className="relative w-full max-w-3xl md:max-w-5xl h-auto flex flex-col md:flex-row rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-white/90 to-white/80">
+  // DO NOT RENDER ON BIO MEDICAL PAGE
+  if (isExcludedPage || !isOpen) return null;
 
+  // COMMON INPUT STYLE
+  const inputClass =
+    "w-full min-w-0 p-3 rounded-lg text-black text-sm border border-gray-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none bg-white/90 shadow-sm transition disabled:opacity-60";
+
+  return (
+    <div className="fixed inset-0 z-[99999] flex items-center justify-center bg-black/50 backdrop-blur-sm p-3 sm:p-4">
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="contact-popup-title"
+        className="relative flex w-full max-w-3xl md:max-w-5xl max-h-[92dvh] flex-col md:flex-row rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-white/90 to-white/80"
+      >
+        {/* CLOSE BUTTON */}
         <button
-          className="absolute top-4 right-4 text-gray-800 hover:text-red-500 text-2xl z-50"
+          type="button"
+          aria-label="Close contact form"
+          className="absolute top-3 right-3 md:top-4 md:right-4 flex items-center justify-center w-9 h-9 rounded-full bg-gray-100 text-gray-800 hover:bg-red-50 hover:text-red-500 text-xl z-50 transition"
           onClick={handleClose}
         >
           ✕
         </button>
 
-        <div className="hidden md:block w-full md:w-1/2 h-64 md:h-auto relative">
+        {/* LEFT IMAGE SECTION */}
+        <div className="hidden md:block relative w-1/2 bg-white">
           <Image
             src="/formbg.webp"
             alt="Contact Us"
             fill
-            className="object-contain bg-white w-full h-full"
+            sizes="(min-width: 768px) 50vw, 0px"
+            className="object-contain w-full h-full"
           />
         </div>
 
-        <div className="w-full md:w-1/2 p-6 md:p-10 flex flex-col justify-center bg-white/90 backdrop-blur-sm relative z-30 overflow-y-auto">
+        {/* RIGHT FORM SECTION */}
+        <div className="relative z-30 w-full md:w-1/2 p-5 sm:p-6 md:p-10 bg-white/90 backdrop-blur-sm overflow-y-auto">
 
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-2">
+          {/* HEADING */}
+          <h2
+            id="contact-popup-title"
+            className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800 text-center mb-2 mt-3 md:mt-0"
+          >
             Get In Touch With Us
           </h2>
 
-          <div className="w-20 h-[3px] bg-[#F7C600] mx-auto mb-6 rounded-full"></div>
+          <div className="w-20 h-[3px] bg-[#F7C600] mx-auto mb-5 md:mb-6 rounded-full" />
 
+          {/* CONTACT FORM */}
           <form
-            className="space-y-4"
+            className="space-y-3 md:space-y-4"
             onSubmit={handleSubmit}
           >
-
-            <div className="flex flex-col sm:flex-row gap-3">
-
+            {/* NAME AND PRODUCT */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <input
                 type="text"
                 placeholder="Your Name"
-                className="flex-1 p-3 rounded-lg text-black text-sm border border-gray-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none bg-white/90 shadow-sm transition"
+                aria-label="Your Name"
+                className={inputClass}
                 required
                 value={name}
-                onChange={(e) =>
-                  setName(e.target.value)
-                }
+                onChange={(e) => setName(e.target.value)}
                 disabled={loading}
               />
 
               <select
                 value={product}
-                onChange={(e) =>
-                  setProduct(e.target.value)
-                }
-                className="p-3 rounded-md w-full bg-white/95 text-gray-800 outline-none border border-gray-300 focus:ring-2 focus:ring-[#F7C600]"
+                aria-label="Select Product"
+                onChange={(e) => setProduct(e.target.value)}
+                className={inputClass}
                 required
                 disabled={loading}
               >
@@ -317,163 +294,92 @@ Contact: ${phone}`;
                   Select Product
                 </option>
 
-                <option value="Bio Medical Waste Bins">
-                  Bio Medical Waste Bins
-                </option>
-
-                <option value="Wheeled Bins">
-                  Wheeled Bins
-                </option>
-
-                <option value="Plastic Pallets">
-                  Plastic Pallets
-                </option>
-
-                <option value="Industrial Plastic Pallets">
-                  Industrial Plastic Pallets
-                </option>
-
-                <option value="Pedal Dustbin">
-                  Pedal Dustbin
-                </option>
-
-                <option value="Bio Bins">
-                  Bio Bins
-                </option>
-
-                <option value="Waste Bin">
-                  Waste Bin
-                </option>
-
-                <option value="Litter Bin">
-                  Litter Bin
-                </option>
-
-                <option value="Garbage Dustbin">
-                  Garbage Dustbin
-                </option>
-
-                <option value="Outdoor Dustbin">
-                  Outdoor Dustbin
-                </option>
-
-                <option value="Plastic Dustbin">
-                  Plastic Dustbin
-                </option>
-
-                <option value="Wheeled Dustbin">
-                  Wheeled Dustbin
-                </option>
-
-                <option value="Plastic Waste Bin">
-                  Plastic Waste Bin
-                </option>
-                <option value="Sharp Container">Sharp Container</option>
+                {productList.map((item) => (
+                  <option key={item} value={item}>
+                    {item}
+                  </option>
+                ))}
               </select>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-3">
-
+            {/* PHONE AND EMAIL */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <input
                 type="tel"
+                inputMode="numeric"
                 maxLength={10}
                 minLength={10}
                 pattern="[0-9]{10}"
-                placeholder="08123456789"
-                className="w-full p-3 rounded-lg text-black text-sm border border-gray-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none bg-white/90 shadow-sm transition"
+                placeholder="Phone Number"
+                aria-label="Phone Number"
+                className={inputClass}
                 required
                 value={phone}
                 onChange={(e) =>
                   setPhone(
-                    e.target.value.replace(/\D/g, "")
+                    e.target.value.replace(/\D/g, "").slice(0, 10)
                   )
                 }
                 disabled={loading}
               />
 
-              {/* RECAPTCHA */}
-              {/* <div id={recaptchaId}></div> */}
-
-              {/* OTP BOX */}
-              {/* {showOtpBox && (
-              <div className="space-y-3">
-
-                <input
-                  type="text"
-                  placeholder="Enter OTP"
-                  value={otp}
-                  onChange={(e) =>
-                    setOtp(e.target.value)
-                  }
-                  className="w-full p-3 rounded-lg text-black text-sm border border-gray-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none bg-white/90 shadow-sm transition"
-                />
-
-                <button
-                  type="button"
-                  onClick={verifyOTP}
-                  className="w-full py-3 bg-green-600 hover:bg-green-700 transition rounded-lg font-semibold text-white text-sm shadow-lg"
-                >
-                  {loading
-                    ? "Verifying..."
-                    : "Verify OTP"}
-                </button>
-              </div>
-            )} */}
-
               <input
                 type="email"
                 placeholder="Email"
-                className="w-full p-3 rounded-lg text-black text-sm border border-gray-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none bg-white/90 shadow-sm transition"
+                aria-label="Email"
+                className={inputClass}
                 required
                 value={email}
-                onChange={(e) =>
-                  setEmail(e.target.value)
-                }
+                onChange={(e) => setEmail(e.target.value)}
                 disabled={loading}
               />
-
             </div>
 
+            {/* PLACE */}
             <input
-              type="place"
+              type="text"
               placeholder="Place"
-              className="w-full p-3 rounded-lg text-black text-sm border border-gray-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none bg-white/90 shadow-sm transition"
+              aria-label="Place"
+              className={inputClass}
               required
               value={place}
               onChange={(e) => setPlace(e.target.value)}
               disabled={loading}
             />
 
+            {/* MESSAGE */}
             <textarea
               placeholder="Message"
-              className="w-full p-3 rounded-lg text-black text-sm border border-gray-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none bg-white/90 shadow-sm transition h-28 resize-none"
+              aria-label="Message"
+              className={`${inputClass} h-24 md:h-28 resize-none`}
               required
               value={message}
-              onChange={(e) =>
-                setMessage(e.target.value)
-              }
+              onChange={(e) => setMessage(e.target.value)}
               disabled={loading}
-            ></textarea>
+            />
 
+            {/* SUBMIT BUTTON */}
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 bg-gradient-to-r from-[#F7C600] to-[#F7A400] hover:opacity-90 transition rounded-lg font-semibold text-white text-sm shadow-lg"
+              className="w-full py-3 bg-gradient-to-r from-[#F7C600] to-[#F7A400] hover:opacity-90 transition rounded-lg font-semibold text-white text-sm shadow-lg disabled:opacity-60 disabled:cursor-not-allowed"
             >
-              {loading ? "Loading..." : "Submit Enquiry"}
+              {loading ? "Submitting..." : "Submit Enquiry"}
             </button>
 
+            {/* STATUS MESSAGE */}
             {status && (
               <p
-                className={`text-center text-sm mt-2 font-medium ${status.startsWith("✅")
-                  ? "text-green-600"
-                  : "text-red-600"
-                  }`}
+                role="status"
+                className={`text-center text-sm mt-2 font-medium ${
+                  status.startsWith("✅")
+                    ? "text-green-600"
+                    : "text-red-600"
+                }`}
               >
                 {status}
               </p>
             )}
-
           </form>
         </div>
       </div>

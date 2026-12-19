@@ -24,6 +24,7 @@ import { Pagination, Autoplay } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/pagination";
+import NewForm from "./NewForm";
 
 // ================= PRODUCT DATA =================
 
@@ -309,6 +310,7 @@ export default function BioWasteBins({
   };
 
   return (
+    <>
     <section
       id="bio-waste-bins"
       className="relative overflow-hidden bg-[#f4f7f4] pt-8 pb-4 sm:py-14 lg:py-16"
@@ -420,7 +422,7 @@ export default function BioWasteBins({
           viewport={{ once: true }}
           variants={fadeUp}
           transition={{ duration: 0.6 }}
-          className="mt-5 grid grid-cols-1 gap-2 border-t border-[#104f38]/10 pt-2 sm:mt-8 sm:grid-cols-3 sm:gap-5 sm:pt-7"
+          className="mt-5 hidden md:grid  grid-cols-1 gap-2 border-t border-[#104f38]/10 pt-2 sm:mt-8 sm:grid-cols-3 sm:gap-5 sm:pt-7"
         >
           {benefits.map((benefit) => {
             const Icon = benefit.icon;
@@ -451,5 +453,7 @@ export default function BioWasteBins({
         onClose={() => setIsEnquiryOpen(false)}
       />
     </section>
+    <NewForm/>
+    </>
   );
 }

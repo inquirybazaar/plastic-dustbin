@@ -13,6 +13,12 @@ import {
   Mail,
   Phone,
 } from "lucide-react";
+import { withCanonical } from "@/lib/metadata";
+
+export const metadata = withCanonical("return-refund", {
+  title: "Return & Refund Policy | Polywell – Returns and Refunds",
+  description: "Read Polywell's Return & Refund Policy to understand product return eligibility, refund conditions, replacement guidelines, and the process for resolving order-related issues.",
+});
 
 const ReturnRefundPolicy = () => {
   const sections = [

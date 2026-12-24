@@ -13,6 +13,12 @@ import {
   Mail,
   Phone,
 } from "lucide-react";
+import { withCanonical } from "@/lib/metadata";
+
+export const metadata = withCanonical("terms-conditions", {
+  title: "Terms & Conditions | Polywell – Website Usage Policy",
+  description: "Read Polywell's Terms & Conditions to understand website usage guidelines, product information, pricing, orders, payments, and the terms governing your use of our services.",
+});
 
 const TermsConditions = () => {
   const sections = [

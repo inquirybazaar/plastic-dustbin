@@ -10,6 +10,12 @@ import {
   Mail,
   Phone,
 } from "lucide-react";
+import { withCanonical } from "@/lib/metadata";
+
+export const metadata = withCanonical("privacy-policy", {
+  title: "Privacy Policy | Polywell – Data Protection & Privacy",
+  description: "Read Polywell's Privacy Policy to learn how we collect, use, store, and protect your personal information when browsing our website, placing orders, or contacting us.",
+});
 
 const PrivacyPolicy = () => {
   const sections = [

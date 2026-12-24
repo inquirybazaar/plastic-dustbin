@@ -13,6 +13,12 @@ import {
   Phone,
   ClipboardCheck,
 } from "lucide-react";
+import { withCanonical } from "@/lib/metadata";
+
+export const metadata = withCanonical("shipping-policy", {
+  title: "Shipping Policy | Polywell – Delivery & Shipping Information",
+  description: "Learn about Polywell's shipping policy, order processing, delivery timelines, shipping charges, and dispatch information for plastic and hospital dustbins.",
+});
 
 const ShippingPolicy = () => {
   const sections = [

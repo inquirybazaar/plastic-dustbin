@@ -1,3 +1,4 @@
+
 import React from 'react'
 import BulkInquiry from './BulkInquiry'
 import { withCanonical } from "@/lib/metadata";

@@ -1,3 +1,4 @@
+
 import AboutClient from "./AboutClient";
 import { withCanonical } from "@/lib/metadata";
 

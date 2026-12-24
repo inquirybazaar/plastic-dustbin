@@ -176,44 +176,7 @@ const Trust = () => {
       {/* =================================================
           SWIPER NAVIGATION STYLE
       ================================================= */}
-      <style jsx global>{`
-        .about-swiper .swiper-button-prev,
-        .about-swiper .swiper-button-next {
-          width: 36px;
-          height: 36px;
-          border-radius: 9999px;
-          background: rgba(255, 255, 255, 0.95);
-          color: #25834b;
-          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-        }
 
-        .about-swiper .swiper-button-prev:after,
-        .about-swiper .swiper-button-next:after {
-          font-size: 12px;
-          font-weight: 600;
-        }
-
-        .about-swiper .swiper-button-prev {
-          left: 16px;
-        }
-
-        .about-swiper .swiper-button-next {
-          right: 16px;
-        }
-
-        @media (max-width: 640px) {
-          .about-swiper .swiper-button-prev,
-          .about-swiper .swiper-button-next {
-            width: 30px;
-            height: 30px;
-          }
-
-          .about-swiper .swiper-button-prev:after,
-          .about-swiper .swiper-button-next:after {
-            font-size: 10px;
-          }
-        }
-      `}</style>
     </section>
   );
 };

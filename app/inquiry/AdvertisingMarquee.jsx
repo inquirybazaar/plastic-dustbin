@@ -52,43 +52,6 @@ export default function AdvertisingMarquee() {
         ))}
       </div>
 
-      <style jsx>{`
-        .advertising-marquee-section {
-          border-top: 2px solid #c5a45d;
-          border-bottom: 2px solid #c5a45d;
-        }
-
-        .advertising-marquee {
-          animation: advertising-marquee-scroll 40s linear infinite;
-          will-change: transform;
-        }
-
-        section:hover .advertising-marquee {
-          animation-play-state: paused;
-        }
-
-        @keyframes advertising-marquee-scroll {
-          from {
-            transform: translateX(0);
-          }
-          to {
-            transform: translateX(-50%);
-          }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-          .advertising-marquee {
-            animation: none;
-          }
-        }
-      `}</style>
-
-      <style jsx global>{`
-        body:has(.advertising-marquee) header,
-        body:has(.advertising-marquee) .inquiry-nav {
-          top: 2rem;
-        }
-      `}</style>
     </section>
   );
 }

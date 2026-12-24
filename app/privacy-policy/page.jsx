@@ -1,4 +1,3 @@
-"use client"
 import React from "react";
 
 import {
@@ -295,34 +294,6 @@ const PrivacyPolicy = () => {
       {/* Footer */}
 
 
-      <style jsx global>{`
-        .policy-content p {
-          margin-bottom: 12px;
-        }
-
-        .policy-content ul {
-          list-style: none;
-          padding: 0;
-          margin: 12px 0;
-        }
-
-        .policy-content li {
-          position: relative;
-          padding-left: 20px;
-          margin-bottom: 8px;
-        }
-
-        .policy-content li::before {
-          content: "";
-          position: absolute;
-          left: 0;
-          top: 12px;
-          width: 5px;
-          height: 5px;
-          border-radius: 50%;
-          background: #397ba8;
-        }
-      `}</style>
 
     </main>
   );

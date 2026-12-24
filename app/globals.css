@@ -71,3 +71,118 @@ ol {
 }
 
 
+        .policy-content p {
+          margin-bottom: 12px;
+          line-height: 1.8;
+        }
+
+        .policy-content ul {
+          list-style: none;
+          padding: 0;
+          margin: 12px 0;
+        }
+
+        .policy-content li {
+          position: relative;
+          padding-left: 20px;
+          margin-bottom: 8px;
+          line-height: 1.8;
+        }
+
+        .policy-content li::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 12px;
+          width: 5px;
+          height: 5px;
+          border-radius: 50%;
+          background: #397ba8;
+        }
+
+
+
+
+
+        .about-swiper .swiper-button-prev,
+        .about-swiper .swiper-button-next {
+          width: 36px;
+          height: 36px;
+          border-radius: 9999px;
+          background: rgba(255, 255, 255, 0.95);
+          color: #25834b;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .about-swiper .swiper-button-prev:after,
+        .about-swiper .swiper-button-next:after {
+          font-size: 12px;
+          font-weight: 600;
+        }
+
+        .about-swiper .swiper-button-prev {
+          left: 16px;
+        }
+
+        .about-swiper .swiper-button-next {
+          right: 16px;
+        }
+
+        @media (max-width: 640px) {
+          .about-swiper .swiper-button-prev,
+          .about-swiper .swiper-button-next {
+            width: 30px;
+            height: 30px;
+          }
+
+          .about-swiper .swiper-button-prev:after,
+          .about-swiper .swiper-button-next:after {
+            font-size: 10px;
+          }
+        }
+
+
+
+
+        .policy-content ol {
+          line-height: 1.8;
+          margin: 12px 0;
+        }
+
+
+
+
+        
+        .advertising-marquee-section {
+          border-top: 2px solid #c5a45d;
+          border-bottom: 2px solid #c5a45d;
+        }
+
+        .advertising-marquee {
+          animation: advertising-marquee-scroll 40s linear infinite;
+          will-change: transform;
+        }
+
+        section:hover .advertising-marquee {
+          animation-play-state: paused;
+        }
+
+        @keyframes advertising-marquee-scroll {
+          from {
+            transform: translateX(0);
+          }
+          to {
+            transform: translateX(-50%);
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .advertising-marquee {
+            animation: none;
+          }
+        }
+
+        body:has(.advertising-marquee) header,
+        body:has(.advertising-marquee) .inquiry-nav {
+          top: 2rem;
+        }

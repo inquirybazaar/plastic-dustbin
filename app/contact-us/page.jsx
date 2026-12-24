@@ -9,3 +9,4 @@ export const metadata = withCanonical("contact-us", {
 export default function AboutUsPage() {
   return <ContactClient />;
 }
+ 

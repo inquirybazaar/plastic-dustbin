@@ -24,9 +24,9 @@ export default async function CategoryPage({ params }) {
 
             {/* Left Content */}
             <div>
-              <h1 className="text-3xl sm:text-3xl md:text-5xl font-bold mt-10 md:mt-0 text-[#0B2545]">
-                Our Product Catalog
-              </h1>
+            <h1 className="text-3xl sm:text-3xl md:text-5xl font-bold mt-10 md:mt-0 text-[#0B2545]">
+  {category.name}
+</h1>
 
               <p className="mt-3 text-gray-800 text-base sm:text-lg md:text-2xl max-w-3xl">
                 Discover our comprehensive range of high-quality plastic waste

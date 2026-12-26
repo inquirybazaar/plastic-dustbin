@@ -64,7 +64,7 @@ export default function Hero2() {
               <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-white/30 bg-white/20 px-3 py-2 shadow-sm backdrop-blur-md sm:mb-6 sm:px-4">
                 <span className="h-2 w-2 shrink-0 rounded-full bg-[#63D58C]" />
 
-                <span className="text-xs font-medium text-[#13513e] sm:text-sm">
+                <span className="text-xs font-medium text-[#13513e] sm:text-sm mt-2">
                   Trusted Plastic Dustbin Manufacturer
                 </span>
               </div>

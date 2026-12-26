@@ -1,111 +1,265 @@
-"use client";
-import { Phone, MessageCircle, ArrowDown } from "lucide-react";
-import { SiWhatsapp } from "react-icons/si";
-import { useState } from "react";
-import ContactForm from "../Enquiry";
-import EnquiryBulkForm from "./EnquiryBulkForm";
 
-export default function Hero() {
-  const [isOpen, setIsOpen] = useState(false);
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { useState } from "react";
+
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, EffectFade } from "swiper/modules";
+
+import "swiper/css";
+import "swiper/css/effect-fade";
+
+import Enquiry from "@/components/Enquiry";
+
+export default function Hero2() {
+  const [isFormOpen, setIsFormOpen] = useState(false);
+
+  const backgroundImages = [
+    "/hero/newhos.jpeg",
+    "/hero/park2.jpeg",
+    "/hero/bul.png",
+  ];
 
   return (
-    <section className="bg-[#F5F6EF] py-8 mt-[95px] md:mt-[135px] lg:py-14">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="grid items-center gap-5 md:gap-14 lg:grid-cols-2">
-          {/* Left Content */}
-          <div>
-            {/* Top Label */}
-            <div className="hidden md:block mb-6 flex items-center gap-3 text-sm uppercase tracking-[0.3em] text-amber-700">
-              <span className="h-[2px] w-10 bg-amber-700"></span>
-              <span>Plastic Dustbin Manufacturer • Est. 1988</span>
-            </div>
+    <>
+      <section className="relative mt-16 sm:mt-20 min-h-0 lg:min-h-[620px] overflow-hidden">
 
-            {/* Heading */}
-            <h1 className="text-3xl font-black lg:leading-12 text-[#16241F]  lg:text-5xl">
-              Bulk Bio Medical Bins.
-              <br />
-              <span className="text-lime-700">Factory-Direct</span>{" "}
-              <span className="text-[#16241F]">Pricing.</span>
-            </h1>
+        {/* BACKGROUND SWIPER */}
+        <div className="absolute inset-0 z-0">
+          <Swiper
+            modules={[Autoplay, EffectFade]}
+            autoplay={{
+              delay: 4000,
+              disableOnInteraction: false,
+            }}
+            speed={1200}
+            loop={true}
+            allowTouchMove={false}
+            className="h-full w-full"
+          >
+            {backgroundImages.map((image, index) => (
+              <SwiperSlide key={index} className="h-full w-full">
+                <div
+                  className="h-full min-h-full w-full bg-cover bg-center bg-no-repeat"
+                  style={{
+                    backgroundImage: `url("${image}")`,
+                  }}
+                />
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
 
-            {/* Description */}
-            <p className="mt-4 lg:mt-6 max-w-xl leading-6 text-lg md:leading-9 text-slate-600">
-              We manufacture high-grade, color-coded bio-medical waste bins for hospitals, clinics, diagnostic labs, and healthcare distributors across India. GeM-approved and ready for large-scale bulk supply.
-            </p>
+        {/* HERO CONTENT */}
+        <div className="relative z-10 mx-auto flex min-h-0 w-full items-center px-4 py-8 sm:px-6 sm:py-12 lg:min-h-[620px] lg:px-20 lg:py-5">
 
-            {/* Notice Card */}
-            <div className="hidden md:block mt-5 md:mt-10 rounded-xl border border-neutral-300 bg-white shadow-sm">
-              <div className="border-l-4 border-lime-700 p-4 lg:p-6">
-                <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 items-center p-2 justify-center rounded-lg bg-amber-100 text-xl">
-                    📦
-                  </div>
+          <div className="grid w-full items-center gap-8 lg:grid-cols-2 lg:gap-10">
 
-                  <div>
-                    <p className="text-lg font-bold text-[#16241F]">
-                      Minimum order: 100 units
-                    </p>
+            {/* LEFT CONTENT */}
+            <div className="relative z-10 mx-auto w-full max-w-xl lg:mx-0">
 
-                    <p className="mt-2 text-slate-600">
-                      Bulk & institutional supply only. Not available for
-                      single-piece retail purchase.
-                    </p>
-                  </div>
+              {/* BADGE */}
+              <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-white/30 bg-white/20 px-3 py-2 shadow-sm backdrop-blur-md sm:mb-6 sm:px-4">
+                <span className="h-2 w-2 shrink-0 rounded-full bg-[#63D58C]" />
+
+                <span className="text-xs font-medium text-[#13513e] sm:text-sm">
+                  Trusted Plastic Dustbin Manufacturer
+                </span>
+              </div>
+
+              {/* HEADING */}
+              <h1 className="text-[36px] font-bold leading-[1.08] tracking-tight text-[#13513e] sm:text-5xl lg:text-5xl xl:text-6xl">
+               Bulk Bio Medical Bins              
+                <br />
+                Factory-Direct Pricing.
+              </h1>
+
+              {/* STATS */}
+              <div className="mt-5 flex flex-wrap gap-x-6 gap-y-4 border-t border-white/30 pt-4 sm:mt-6 sm:gap-x-8 sm:pt-5">
+
+                <div>
+                  <p className="text-lg font-bold text-[#13513e] sm:text-xl">
+                    100%
+                  </p>
+                  <p className="mt-1 text-[11px] text-[#13513e] sm:text-xs">
+                    Quality Focused
+                  </p>
                 </div>
+
+                <div>
+                  <p className="text-lg font-bold text-[#13513e] sm:text-xl">
+                    Durable
+                  </p>
+                  <p className="mt-1 text-[11px] text-[#13513e] sm:text-xs">
+                    Built for Daily Use
+                  </p>
+                </div>
+
+                <div>
+                  <p className="text-lg font-bold text-[#13513e] sm:text-xl">
+                    Bulk
+                  </p>
+                  <p className="mt-1 text-[11px] text-[#13513e] sm:text-xs">
+                    Manufacturing
+                  </p>
+                </div>
+
+              </div>
+
+              {/* DESCRIPTION */}
+              <p className="mt-5 max-w-lg text-sm leading-6 text-black sm:mt-6 sm:text-lg sm:leading-7">
+                We manufacture high-grade, color-coded bio-medical waste bins for hospitals, clinics, diagnostic labs, and healthcare distributors across India. GeM-approved and ready for large-scale bulk supply.
+
+
+              </p>
+
+              {/* BUTTONS */}
+              <div className="mt-5 flex flex-wrap gap-3 sm:gap-4">
+
+                <Link
+                  href="/products"
+                  className="rounded-full bg-[#23834A] px-5 py-3 text-xs font-semibold text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#1B6D3D] sm:px-7 sm:py-3.5 sm:text-sm"
+                >
+                  Explore Products
+                </Link>
+
+                <button
+                  onClick={() => setIsFormOpen(true)}
+                  className="rounded-full border border-[#13513e] bg-white/20 px-5 py-3 text-xs font-semibold text-[#13513e] backdrop-blur-sm transition hover:bg-white hover:text-[#24382C] sm:px-7 sm:py-3.5 sm:text-sm"
+                >
+                  Get a Quote
+                </button>
+
               </div>
             </div>
 
+            {/* RIGHT PRODUCT AREA */}
+            <div className="relative mx-auto flex min-h-[350px] w-full max-w-[480px] items-center justify-center overflow-hidden sm:min-h-[480px] lg:min-h-[540px]">
 
-             <div className="relative md:hidden! mt-4">
-            {/* Shadow Card */}
-            <div className="absolute inset-4   lg:w-[590px] right-2  lg:h-[505px] top-6 rounded-2xl bg-[#24443A]"></div>
-
-            <div className="relative overflow-hidden rounded-3xl bg-white shadow-2xl">
-              <img
-                src="/realimg2.webp"
-                alt="Plastic Dustbins"
-                className="h-[300px] w-full object-contain sm:h-[450px] lg:h-[500px]"
+              {/* SOFT CIRCLE */}
+              <div
+                className="
+                  absolute
+                  h-[270px] w-[270px]
+                  rounded-full
+                  bg-[#E2F0E7]/90
+                  sm:h-[400px] sm:w-[400px]
+                  lg:h-[430px] lg:w-[430px]
+                  xl:h-[500px] xl:w-[500px]
+                "
               />
-            </div>
-          </div>
 
-            {/* Buttons */}
-            <div className="mt-5 md:mt-10 flex md:flex-row! justify-between md:justify-around gap-2 md:gap-4 sm:flex-row">
-              <button
-                onClick={() => setIsOpen(true)}
-                className="flex text-sm md:text-lg items-center justify-center gap-1 rounded-lg bg-lime-700 px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-lime-900"
-              >
-                Get Bulk Pricing
-                <ArrowDown size={18} />
-              </button>
-
-              <a
-                href="https://wa.me/918810422935"
-                className="flex text-sm md:text-lg items-center justify-center gap-1 rounded-lg bg-[#16241F] px-2 md:px-8 py-4 font-semibold uppercase tracking-wider text-white transition hover:bg-[#23362f]"
-              >
-                WhatsApp Bulk
-                <SiWhatsapp size={18} />
-              </a>
-            </div>
-          </div>
-
-          {/* Right Image */}
-          <div className="relative hidden md:block">
-            {/* Shadow Card */}
-            <div className="absolute inset-4   lg:w-[590px] right-2  lg:h-[505px] top-6 rounded-2xl bg-[#24443A]"></div>
-
-            <div className="relative overflow-hidden rounded-3xl bg-white shadow-2xl">
-              <img
-                src="/realimg2.webp"
-                alt="Plastic Dustbins"
-                className="h-[300px] w-full object-contain sm:h-[450px] lg:h-[500px]"
+              {/* DECORATIVE RING */}
+              <div
+                className="
+                  absolute
+                  h-[320px] w-[320px]
+                  rounded-full
+                  border border-white/50
+                  sm:h-[450px] sm:w-[450px]
+                  lg:h-[500px] lg:w-[500px]
+                  xl:h-[570px] xl:w-[570px]
+                "
               />
+
+              {/* PRODUCT IMAGE */}
+              <div
+                className="
+                  relative z-20
+                  flex
+                  h-[340px] w-[90%]
+                  items-center justify-center
+                  transition-all duration-700
+                  hover:-translate-y-3
+                  sm:h-[470px] sm:w-[440px]
+                  lg:h-[500px] lg:w-[480px]
+                  xl:h-[540px] xl:w-[520px]
+                "
+              >
+                <Image
+                  src="/hero2323.webp"
+                  alt="Plastic Dustbin"
+                  width={900}
+                  height={1000}
+                  priority
+                  unoptimized
+                  className="
+                    h-full w-full
+                    object-contain
+                    drop-shadow-[0_30px_30px_rgba(30,60,40,0.20)]
+                  "
+                />
+              </div>
+
+              {/* BOTTOM INFO CARD */}
+              <div
+                className="
+                  absolute bottom-2 left-1/2 z-40
+                  flex max-w-[95%]
+                  -translate-x-1/2
+                  items-center gap-2
+                  whitespace-nowrap
+                  rounded-xl
+                  border border-white/80
+                  bg-white/90
+                  px-3 py-2
+                  shadow-xl
+                  backdrop-blur-md
+                  sm:bottom-4 sm:gap-3 sm:rounded-2xl sm:px-5 sm:py-3
+                "
+              >
+
+                {/* ICON */}
+                <div
+                  className="
+                    flex h-8 w-8 shrink-0
+                    items-center justify-center
+                    rounded-lg bg-[#E5F3E9]
+                    sm:h-10 sm:w-10 sm:rounded-xl
+                  "
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    className="h-4 w-4 text-[#23834A] sm:h-5 sm:w-5"
+                  >
+                    <path d="M12 3v18" />
+                    <path d="M3 12h18" />
+                    <path d="M5 7h14" />
+                    <path d="M5 17h14" />
+                  </svg>
+                </div>
+
+                {/* TEXT */}
+                <div>
+                  <p className="text-xs font-semibold text-[#1B2921] sm:text-sm">
+                    Built for Every Space
+                  </p>
+
+                  <p className="text-[9px] text-[#78847D] sm:text-xs">
+                    Home • Office • Commercial • Industrial
+                  </p>
+                </div>
+
+              </div>
             </div>
           </div>
         </div>
-      </div>
+      </section>
 
-      <EnquiryBulkForm isOpen={isOpen} onClose={() => setIsOpen(false)} />
-    </section>
+      {/* ENQUIRY POPUP */}
+      {isFormOpen && (
+        <Enquiry
+          isOpen={isFormOpen}
+          onClose={() => setIsFormOpen(false)}
+        />
+      )}
+    </>
   );
 }

@@ -11,7 +11,7 @@ import Enquiry from "@/components/Enquiry";
 import TranslateButton from "../GoogleTranslate";
 import { usePathname } from "next/navigation";
 
-export default function Header2() {
+export default function Header2({ isSticky = false }) {
   const pathname = usePathname();
 
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false);
@@ -65,11 +65,11 @@ export default function Header2() {
 
   return (
     <>
-      <header
-        className={`fixed top-0 left-0 z-[9999] w-full transition-all duration-300 ${
-          scrolled ? "shadow-lg bg-white" : "bg-white"
-        }`}
-      >
+     <header
+  className={`${isSticky ? "sticky" : "fixed"} top-0 left-0 z-[9999] w-full bg-white transition-all duration-300 ${
+    scrolled ? "shadow-lg" : ""
+  }`}
+>
         <div className="w-full mx-auto lg:grid lg:grid-cols-[220px_1fr] xl:grid-cols-[260px_1fr]">
 
           {/* LOGO SECTION */}
